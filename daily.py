@@ -18,6 +18,7 @@ import urllib.parse, urllib.request, xml.etree.ElementTree as ET
 os.environ.setdefault("OUT", "work")
 import render_photo as RP
 import render_anim as RA
+import cards as CD
 from PIL import Image, ImageStat
 
 KST = dt.timezone(dt.timedelta(hours=9))
@@ -349,6 +350,7 @@ def make_video(scenes, date_label):
             prep.append((li, line, tag, voice, dur, n, photos))
         # 2) 사진이 없는 문장은 같은 뉴스의 다른 문장 사진을 나눠 씀 (이모지는 최후 수단)
         pool = [p for x in prep for p in x[6]]
+        scene["_photos"] = list(pool)  # 카드뉴스·표지에도 같은 사진 사용
         for li, line, tag, voice, dur, n, photos in prep:
             if not photos and pool:
                 photos = [pool[(li + j) % len(pool)] for j in range(min(n, len(pool)))]
@@ -470,16 +472,22 @@ def already_posted_today():
     return False
 
 
-def host_on_pages(path):
-    """GitHub Pages(무료)에 오늘 영상 한 개만 올려 공개 주소 만들기. 매번 덮어써서 용량이 쌓이지 않음"""
+def host_on_pages(paths):
+    """GitHub Pages(무료)에 오늘 파일들(영상·표지·카드)만 올려 공개 주소 만들기. 매번 덮어써서 용량이 쌓이지 않음
+    paths: 로컬 파일 목록 → 같은 순서의 공개 주소 목록 (실패하면 None)"""
     repo, token = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
     if not repo or not token:
         return None
     owner, name = repo.split("/")
-    fname = f"news_{now_kst():%Y%m%d_%H%M%S}.mp4"
+    stamp = f"{now_kst():%Y%m%d_%H%M%S}"
     d = os.path.abspath("pages_out")
     shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
-    shutil.copy(path, os.path.join(d, fname))
+    names = []
+    for i, pth in enumerate(paths):
+        ext = os.path.splitext(pth)[1]
+        fname = f"news_{stamp}{ext}" if ext == ".mp4" else f"img_{stamp}_{i:02d}{ext}"
+        shutil.copy(pth, os.path.join(d, fname)); names.append(fname)
+    fname = names[0]
     open(os.path.join(d, ".nojekyll"), "w").close()
     open(os.path.join(d, "index.html"), "w").write("<meta charset=utf-8>news9am")
     cmds = [["git", "init", "-q"], ["git", "checkout", "-q", "-b", "gh-pages"],
@@ -490,24 +498,30 @@ def host_on_pages(path):
         r = subprocess.run(c, cwd=d, capture_output=True, text=True)
         if r.returncode:
             log("  Pages 업로드 실패:", r.stderr.replace(token, "***")[:200]); return None
-    url = f"https://{owner.lower()}.github.io/{name}/{fname}"
-    size = os.path.getsize(path)
+    base = f"https://{owner.lower()}.github.io/{name}/"
+    urls = [base + n for n in names]
+    pending = list(zip(urls, paths))
     for i in range(40):  # Pages 반영까지 보통 1~3분
         time.sleep(15)
-        head = subprocess.run(["curl", "-sI", url], capture_output=True, text=True).stdout
-        first = head.splitlines()[0] if head else ""
-        if " 200" in first and "video/mp4" in head.lower() and str(size) in head:
-            log("[업로드] 공개 주소(GitHub Pages):", url)
-            return url
+        left = []
+        for url, pth in pending:
+            head = subprocess.run(["curl", "-sI", url], capture_output=True, text=True).stdout
+            first = head.splitlines()[0] if head else ""
+            if not (" 200" in first and str(os.path.getsize(pth)) in head):
+                left.append((url, pth))
+        pending = left
+        if not pending:
+            log(f"[업로드] 공개 주소(GitHub Pages) {len(urls)}개:", urls[0])
+            return urls
     log("  Pages 반영 시간 초과")
     return None
 
 
 def host_video(path):
     """인스타가 가져갈 수 있는 공개 주소: GitHub Pages 우선, 안 되면 임시 업로드 서비스"""
-    url = host_on_pages(path)
-    if url:
-        return url
+    urls = host_on_pages([path])
+    if urls:
+        return urls[0]
     tries = [("https://litterbox.catbox.moe/resources/internals/api.php", {"reqtype": "fileupload", "time": "72h"}, "fileToUpload"),
              ("https://catbox.moe/user/api.php", {"reqtype": "fileupload"}, "fileToUpload")]
     for url, fields, fname in tries:
@@ -527,10 +541,14 @@ def host_video(path):
     raise RuntimeError("임시 공개 주소 업로드 실패")
 
 
-def prepare_container(video_url, caption):
+def prepare_container(video_url, caption, cover_url=None):
     uid = os.environ["IG_USER_ID"]
     for attempt in range(3):
-        c = ig("POST", f"{uid}/media", {"media_type": "REELS", "video_url": video_url, "caption": caption, "share_to_feed": "true"})
+        prm = {"media_type": "REELS", "video_url": video_url, "caption": caption,
+               "share_to_feed": "false"}  # 릴스는 릴스 탭에만 (피드 격자에는 사진 게시물)
+        if cover_url:
+            prm["cover_url"] = cover_url  # 날마다 다른 표지
+        c = ig("POST", f"{uid}/media", prm)
         cid = c["id"]
         for _ in range(90):
             s = ig("GET", cid, {"fields": "status_code,status"})
@@ -541,6 +559,85 @@ def prepare_container(video_url, caption):
                 log("  인스타 처리 오류:", s.get("status")); break
             time.sleep(10)
     raise RuntimeError("인스타 게시 준비 실패")
+
+
+def prepare_carousel(image_urls, caption):
+    """사진 여러 장을 넘겨보는 게시물 준비"""
+    uid = os.environ["IG_USER_ID"]
+    kids = []
+    for u in image_urls[:10]:
+        for attempt in range(3):
+            try:
+                kids.append(ig("POST", f"{uid}/media", {"image_url": u, "is_carousel_item": "true"})["id"]); break
+            except Exception as e:
+                log(f"  카드 준비 재시도 {attempt + 1}: {str(e)[:120]}"); time.sleep(10)
+        else:
+            raise RuntimeError("카드 이미지 준비 실패")
+    for k in kids:
+        for _ in range(30):
+            if ig("GET", k, {"fields": "status_code"}).get("status_code") in ("FINISHED", None):
+                break
+            time.sleep(5)
+    c = ig("POST", f"{uid}/media", {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": caption})
+    cid = c["id"]
+    for _ in range(60):
+        s = ig("GET", cid, {"fields": "status_code,status"})
+        if s.get("status_code") == "FINISHED":
+            log(f"[인스타] 카드뉴스 게시 준비 완료 ({len(kids)}장):", cid)
+            return cid
+        if s.get("status_code") == "ERROR":
+            raise RuntimeError(f"카드뉴스 처리 오류: {s.get('status')}")
+        time.sleep(5)
+    raise RuntimeError("카드뉴스 게시 준비 시간 초과")
+
+
+def posted_today():
+    """오늘 이미 올라간 것: {'reel': bool, 'carousel': bool}"""
+    r = ig("GET", f"{os.environ['IG_USER_ID']}/media", {"fields": "timestamp,caption,media_type", "limit": 10})
+    today, out = now_kst().date(), {"reel": False, "carousel": False}
+    for m in r.get("data", []):
+        t = dt.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z").astimezone(KST)
+        if t.date() == today and "아침 뉴스" in (m.get("caption") or ""):
+            out["carousel" if m.get("media_type") == "CAROUSEL_ALBUM" else "reel"] = True
+    return out
+
+
+def make_carousel_caption(data, date_label):
+    nums = "①②③④⑤⑥⑦⑧"
+    lines = [f"📰 {date_label} 아침 뉴스 한눈에 보기",
+             f"옆으로 넘기면서 오늘 꼭 알아야 할 소식 {len(data['stories'])}가지를 확인하세요 👉", ""]
+    for i, s in enumerate(data["stories"][:8]):
+        lines.append(f"{nums[i]} [{s.get('tag') or '뉴스'}] {s['title'].replace(chr(10), ' ').replace(chr(92) + 'n', ' ')}")
+    lines += ["", "🎬 1분 영상 요약은 릴스 탭에서 볼 수 있어요. 매일 아침 9시에 올라옵니다.", "",
+              "※ 기사 제목을 바탕으로 자동 정리했습니다. 자세한 내용은 원문 기사를 확인해 주세요.",
+              "사진: Wikimedia Commons (각 장 아래 저작자·라이선스 표기)", "",
+              "#아침뉴스 #뉴스요약 #오늘의뉴스 #카드뉴스 #시사"]
+    return "\n".join(lines)[:2100]
+
+
+THUMBS = "thumbs.json"
+
+
+def make_images(data, scenes, start, date_label):
+    """릴스 표지 + 카드뉴스. 전에 쓴 표지와 겹치면 사진 순서를 바꿔 다시 만듦"""
+    photos = [sc.get("_photos", []) for sc in scenes[1:1 + len(data["stories"])]]
+    try:
+        seen = set(json.load(open(THUMBS)))
+    except Exception:
+        seen = set()
+    for turn in range(6):
+        ph = [p[turn % len(p):] + p[:turn % len(p)] if p else p for p in photos]
+        if turn:
+            ph = ph[turn % len(ph):] + ph[:turn % len(ph)]
+        cover = CD.reel_cover(data, ph, start.date(), date_label, f"{WORK}/cover.jpg")
+        cards = CD.make_cards(data, ph, start.date(), date_label, WORK)
+        fps = [CD.fingerprint(cover), CD.fingerprint(cards[0])]
+        if fps[0] != fps[1] and not (set(fps) & seen):
+            break
+        log("  표지가 전에 쓴 것과 같아서 다시 만듦")
+    json.dump(sorted(seen | set(fps))[-400:], open(THUMBS, "w"))
+    log(f"[표지·카드] 릴스 표지 1장, 카드뉴스 {len(cards)}장")
+    return cover, cards
 
 
 def wait_until(hh, mm):
@@ -588,6 +685,8 @@ def main():
     ap.add_argument("--now", action="store_true", help="9시까지 기다리지 않고 바로 게시")
     ap.add_argument("--at", default="09:00", help="게시 시각 (KST)")
     ap.add_argument("--prepare-only", action="store_true", help="게시 직전(인스타 준비)까지만 시험하고 게시 안 함")
+    ap.add_argument("--reuse-script", action="store_true", help="오늘 저장된 대본이 있으면 그대로 사용")
+    ap.add_argument("--force", action="store_true", help="오늘 이미 올라갔어도 다시 게시")
     a = ap.parse_args()
     start = now_kst()
     days = "월화수목금토일"
@@ -602,13 +701,19 @@ def main():
     VET_DEADLINE = post_at - dt.timedelta(minutes=30) \
         if (not a.dry_run and not a.now and post_at > start) else start + dt.timedelta(minutes=60)
 
-    if not a.dry_run and not a.prepare_only and already_posted_today():
-        log("오늘 이미 게시됨 → 종료"); return
+    if not a.dry_run and not a.prepare_only and not a.force and all(posted_today().values()):
+        log("오늘 릴스·카드뉴스 모두 이미 게시됨 → 종료"); return
 
-    news = fetch_news()
+    saved = f"script_{start:%Y%m%d}.json"
+    if a.reuse_script and os.path.exists(saved):
+        data = json.load(open(saved, encoding="utf-8"))
+        log(f"[대본] 저장된 오늘 대본 사용 ({len(data['stories'])}개)")
+    else:
+        data = None
+    news = fetch_news() if data is None else []
     # 무료 AI가 붐빌 때가 있어서 최대 30분 동안 몇 번이고 다시 시도
     script_deadline = now_kst() + dt.timedelta(minutes=30)
-    data, rnd = None, 0
+    rnd = 0
     while data is None:
         rnd += 1
         try:
@@ -639,19 +744,42 @@ def main():
             raise RuntimeError(f"영상 점검 실패: {problems}")
     caption = make_caption(data, date_label)
     open(f"{WORK}/caption.txt", "w", encoding="utf-8").write(caption)
+    try:  # 표지·카드가 실패해도 릴스는 올라가게
+        cover, card_files = make_images(data, scenes, start, date_label)
+        cap2 = make_carousel_caption(data, date_label)
+        open(f"{WORK}/caption_cards.txt", "w", encoding="utf-8").write(cap2)
+    except Exception as e:
+        log("  표지·카드 만들기 실패:", str(e)[:200]); cover, card_files, cap2 = None, [], ""
     if a.dry_run:
         log("[dry-run] 게시하지 않고 종료"); return
 
-    url = host_video(video)
-    cid = prepare_container(url, caption)
+    files = [video] + ([cover] if cover else []) + card_files
+    urls = host_on_pages(files)
+    if urls:
+        v_url = urls[0]
+        c_url = urls[1] if cover else None
+        card_urls = urls[2 if cover else 1:]
+    else:  # Pages 실패 시 영상만 임시 주소로
+        v_url, c_url, card_urls = host_video(video), None, []
+    cid = prepare_container(v_url, caption, c_url)
+    kid = None
+    if card_urls:
+        try:
+            kid = prepare_carousel(card_urls, cap2)
+        except Exception as e:
+            log("  카드뉴스 준비 실패 (릴스만 게시):", str(e)[:200])
     if a.prepare_only:
         log("[시험] 게시 직전 단계까지 성공 → 게시하지 않고 종료 (준비된 게시물은 24시간 뒤 자동 삭제)"); return
     if not a.now:
         hh, mm = map(int, a.at.split(":"))
         wait_until(hh, mm)
-    if already_posted_today():
-        log("다른 실행에서 이미 게시됨 → 종료"); return
-    publish(cid)
+    done = {"reel": False, "carousel": False} if a.force else posted_today()
+    if done["reel"]:
+        log("다른 실행에서 릴스 이미 게시됨")
+    else:
+        publish(cid)
+    if kid and not done["carousel"]:
+        publish(kid)
 
 
 if __name__ == "__main__":
