@@ -5,7 +5,7 @@
 """
 import hashlib
 from PIL import Image, ImageDraw, ImageFilter, ImageEnhance
-from fonts import font
+from fonts import font, serif
 
 ACCENT = [(235, 64, 52), (255, 149, 0), (52, 168, 83), (0, 122, 255), (138, 80, 220), (230, 0, 118), (0, 168, 168)]
 TAG_COLOR = {"경제": (0, 122, 255), "사회": (255, 149, 0), "생활": (255, 120, 60), "사건사고": (235, 64, 52),
@@ -83,7 +83,8 @@ def reel_cover(data, photos, date, date_label, path):
     W, H = 1080, 1920
     acc = accent_for(date)
     first = next((p for p in photos if p), None)
-    bg = fill(first[0][0], W, H) if first else gradient(W, H, acc, (15, 20, 40))
+    # 게시물 첫 장과 겹치지 않게: 사진이 여러 장이면 마지막 사진 사용
+    bg = fill(first[-1][0], W, H) if first else gradient(W, H, acc, (15, 20, 40))
     bg = ImageEnhance.Brightness(bg).enhance(0.85)
     im = shade(bg, top=700, bottom=1100, a_top=210, a_bot=245)
     d = ImageDraw.Draw(im)
@@ -211,14 +212,106 @@ def card_end(data, date, date_label, path):
     return path
 
 
+def _fit(d, text, fnt, maxw):
+    while d.textlength(text, font=fnt) > maxw and len(text) > 2:
+        text = text[:-2] + "…"
+    return text
+
+
+def card_topic(s, pics, i, n, date, date_label, path, first=False):
+    """주제 장: 사진을 크게 + 가벼운 글씨로 주제만"""
+    acc = TAG_COLOR.get(s.get("tag"), accent_for(date))
+    bg = fill(pics[0][0], CW, CH) if pics else gradient(CW, CH, acc, (18, 22, 36))
+    im = shade(bg, top=260 if not first else 520, bottom=560, a_top=170, a_bot=225)
+    d = ImageDraw.Draw(im)
+    if first:  # 게시물 첫 장(썸네일): 날짜를 크게
+        pill(d, 60, 70, "아침 뉴스", font(40), accent_for(date))
+        d.text((60, 160), date_label, font=font(84), fill="white", stroke_width=3, stroke_fill=(0, 0, 0))
+        d.text((60, 270), f"오늘의 소식 {n}가지", font=font(48, False), fill=(235, 235, 240))
+    else:
+        d.text((60, 60), date_label, font=font(34, False), fill=(240, 240, 245))
+    d.text((CW - 150, 60), f"{i} / {n}", font=font(34), fill=(240, 240, 245))
+    tf = font(80)
+    lines = wrap(_title(s), tf, CW - 120, d)[:3]
+    y = CH - 150 - len(lines) * 100
+    pill(d, 60, y - 90, s.get("tag") or "뉴스", font(38), acc)
+    for line in lines:
+        d.text((60, y), line, font=tf, fill="white", stroke_width=3, stroke_fill=(0, 0, 0))
+        y += 100
+    d.text((60, CH - 110), "넘겨서 기사로 보기  →", font=font(34, False), fill=(225, 225, 232))
+    if pics:
+        cf = font(20, False)
+        d.text((60, CH - 45), _fit(d, "사진: " + pics[0][1], cf, CW - 120), font=cf, fill=(190, 190, 200))
+    im.convert("RGB").save(path, "JPEG", quality=92)
+    return path
+
+
+def card_paper(s, pics, i, n, date, date_label, path):
+    """신문 장: 제호·날짜·제목·사진·본문 2단"""
+    INK, PAPER, GRAY = (28, 26, 24), (246, 242, 233), (110, 104, 96)
+    im = Image.new("RGB", (CW, CH), PAPER)
+    d = ImageDraw.Draw(im)
+    M = 64
+    # 제호
+    d.text((M, 46), "아침 9시 뉴스", font=serif(58), fill=INK)
+    d.text((CW - M - d.textlength(date_label, font=serif(30, False)), 70), date_label, font=serif(30, False), fill=INK)
+    d.line([(M, 128), (CW - M, 128)], fill=INK, width=4)
+    d.line([(M, 136), (CW - M, 136)], fill=INK, width=1)
+    sec = f"{s.get('tag') or '뉴스'}  ·  {i}면"
+    d.text((M, 150), sec, font=font(28), fill=TAG_COLOR.get(s.get("tag"), accent_for(date)))
+    # 제목
+    hf = serif(68)
+    y = 200
+    for line in wrap(_title(s).replace("\n", " "), hf, CW - 2 * M, d)[:2]:
+        d.text((M, y), line, font=hf, fill=INK); y += 84
+    d.line([(M, y + 14), (CW - M, y + 14)], fill=GRAY, width=1)
+    y += 36
+    # 사진 (뉴스 사진 두 번째가 있으면 그걸로, 같은 사진 반복 방지)
+    pic = pics[1] if len(pics) > 1 else (pics[0] if pics else None)
+    PH = 440
+    if pic:
+        ph = fill(pic[0], CW - 2 * M, PH)
+        im.paste(ph, (M, y))
+        y += PH + 8
+        cf = font(20, False)
+        d.text((M, y), _fit(d, "사진: " + pic[1], cf, CW - 2 * M), font=cf, fill=GRAY)
+        y += 40
+    else:
+        y += 10
+    # 본문 2단
+    bf = serif(40, False)
+    colw = (CW - 2 * M - 40) / 2
+    body = [ln["text"] for ln in s["lines"]]
+    words = []
+    for k, t in enumerate(body):
+        words += wrap(t, bf, colw, d) + ([""] if k < len(body) - 1 else [])
+    top, lh = y, 60
+    per = max(1, (CH - 120 - top) // lh)
+    half = min(per, (len(words) + 1) // 2) if len(words) > 4 else len(words)
+    cols = [words[:half], words[half:half + per]]
+    for c, col in enumerate(cols):
+        x = M + c * (colw + 40)
+        for r, w in enumerate(col):
+            d.text((x, top + r * lh), w, font=bf, fill=INK)
+    if cols[1]:
+        d.line([(M + colw + 20, top), (M + colw + 20, top + max(len(cols[0]), len(cols[1])) * lh)], fill=GRAY, width=1)
+    # 아래
+    d.line([(M, CH - 92), (CW - M, CH - 92)], fill=INK, width=1)
+    d.text((M, CH - 76), "※ 기사 제목을 바탕으로 자동 정리했습니다. 자세한 내용은 원문 기사를 확인해 주세요.",
+           font=font(22, False), fill=GRAY)
+    d.text((CW - M - 70, CH - 76), f"{i}/{n}", font=font(22), fill=GRAY)
+    im.save(path, "JPEG", quality=92)
+    return path
+
+
 def make_cards(data, photos, date, date_label, out_dir):
-    """게시물용 이미지 목록 (최대 10장: 표지 + 뉴스 + 마무리)"""
-    stories = data["stories"][:8]
-    files = [card_cover(data, photos, date, date_label, f"{out_dir}/card_00.jpg")]
+    """게시물용 이미지 (주제마다 2장: 주제 사진 장 + 신문 장, 최대 5주제 = 10장)"""
+    stories = data["stories"][:5]
+    n, files = len(stories), []
     for i, s in enumerate(stories):
-        files.append(card_story(s, photos[i] if i < len(photos) else [], i + 1, len(stories), date,
-                                f"{out_dir}/card_{i + 1:02d}.jpg"))
-    files.append(card_end(data, date, date_label, f"{out_dir}/card_{len(stories) + 1:02d}.jpg"))
+        pics = photos[i] if i < len(photos) else []
+        files.append(card_topic(s, pics, i + 1, n, date, date_label, f"{out_dir}/card_{2 * i:02d}.jpg", first=(i == 0)))
+        files.append(card_paper(s, pics, i + 1, n, date, date_label, f"{out_dir}/card_{2 * i + 1:02d}.jpg"))
     return files
 
 

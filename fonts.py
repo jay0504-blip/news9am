@@ -18,3 +18,16 @@ def font(size, bold=True):
                 return ImageFont.truetype(path, size, index=bi)
             return ImageFont.truetype(path, size, index=ri)
     raise RuntimeError("한글 글꼴을 찾을 수 없음")
+
+
+SERIF = [("/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc", 1, "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc", 1),
+         ("/System/Library/Fonts/Supplemental/AppleMyungjo.ttf", 0, "/System/Library/Fonts/Supplemental/AppleMyungjo.ttf", 0)]
+
+
+def serif(size, bold=True):
+    """신문 느낌 명조체 (없으면 고딕)"""
+    for bp, bi, rp, ri in SERIF:
+        p, i = (bp, bi) if bold else (rp, ri)
+        if os.path.exists(p):
+            return ImageFont.truetype(p, size, index=i)
+    return font(size, bold)

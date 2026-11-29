@@ -605,8 +605,8 @@ def posted_today():
 def make_carousel_caption(data, date_label):
     nums = "①②③④⑤⑥⑦⑧"
     lines = [f"📰 {date_label} 아침 뉴스 한눈에 보기",
-             f"옆으로 넘기면서 오늘 꼭 알아야 할 소식 {len(data['stories'])}가지를 확인하세요 👉", ""]
-    for i, s in enumerate(data["stories"][:8]):
+             f"옆으로 넘기면서 오늘 꼭 알아야 할 소식 {min(5, len(data['stories']))}가지를 확인하세요 👉 (주제 사진 → 기사)", ""]
+    for i, s in enumerate(data["stories"][:5]):
         lines.append(f"{nums[i]} [{s.get('tag') or '뉴스'}] {s['title'].replace(chr(10), ' ').replace(chr(92) + 'n', ' ')}")
     lines += ["", "🎬 1분 영상 요약은 릴스 탭에서 볼 수 있어요. 매일 아침 9시에 올라옵니다.", "",
               "※ 기사 제목을 바탕으로 자동 정리했습니다. 자세한 내용은 원문 기사를 확인해 주세요.",
