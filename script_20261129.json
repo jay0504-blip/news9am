@@ -1,0 +1,171 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        7
+      ],
+      "tag": "날씨",
+      "title": "주말 반짝 추위\n체감온도 '뚝'",
+      "lines": [
+        {
+          "text": "주말 동안 초겨울 날씨가 기온 변화를 보이며 일요일 아침 영하권 추위가 찾아왔어요.",
+          "image_queries": [
+            "winter snow mountain",
+            "thermometer cold weather"
+          ],
+          "emojis": [
+            "❄️",
+            "🌡️",
+            "🧥"
+          ]
+        },
+        {
+          "text": "제주와 전남 광주 등 곳곳에 눈 비 소식이 있고 바람이 강해 체감온도가 더 낮습니다.",
+          "image_queries": [
+            "snowy street view",
+            "strong wind trees"
+          ],
+          "emojis": [
+            "🌧️",
+            "💨",
+            "☃️"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        14
+      ],
+      "tag": "경제",
+      "title": "기준금리 3.25%\n자산 관리 전략",
+      "lines": [
+        {
+          "text": "기준금리가 3.25%에 들어서며 금리 인상기 속 새로운 자산 관리 전략이 주목받고 있습니다.",
+          "image_queries": [
+            "Bank of Korea building",
+            "Korean Won money bank notes"
+          ],
+          "emojis": [
+            "🏦",
+            "📉",
+            "💵"
+          ]
+        },
+        {
+          "text": "기준금리 3.25% 시대를 맞아 빚을 줄이고 현금을 늘리라는 대응 전략이 조언으로 나왔어요.",
+          "image_queries": [
+            "calculator credit card",
+            "piggy bank coins"
+          ],
+          "emojis": [
+            "💳",
+            "💰",
+            "📊"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        4,
+        5
+      ],
+      "tag": "사회",
+      "title": "시험장 커닝 비상\nAI 부정행위 단속",
+      "lines": [
+        {
+          "text": "수능에서 스마트기기 적발이 급증하고 대학 논술고사에서도 전자기기 소지 사례가 적발되었어요.",
+          "image_queries": [
+            "university exam hall classroom",
+            "test paper pencil answer sheet"
+          ],
+          "emojis": [
+            "📝",
+            "📱",
+            "🏫"
+          ]
+        },
+        {
+          "text": "내년부터 국가자격시험에 전파탐지기가 도입되고 논술고사에서도 금속 탐지기 등으로 감독을 강화하고 있어요.",
+          "image_queries": [
+            "radio wave detector device",
+            "security scanner equipment"
+          ],
+          "emojis": [
+            "🔍",
+            "📡",
+            "🚫"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        12
+      ],
+      "tag": "국제",
+      "title": "미 추수감사절\n이상기후 대혼란",
+      "lines": [
+        {
+          "text": "미국 추수감사절 연휴 기간 발생한 이상기후로 대규모 정전과 항공편 운항 차질이 잇따랐어요.",
+          "image_queries": [
+            "snowstorm airport runway",
+            "airplane grounded snow storm"
+          ],
+          "emojis": [
+            "🇺🇸",
+            "✈️",
+            "🌩️"
+          ]
+        },
+        {
+          "text": "미국 전역에서 90만 가구가 정전되었고, 항공편 3천여 편이 운항에 차질을 겪었습니다.",
+          "image_queries": [
+            "electric power lines dark",
+            "flooded street sea level"
+          ],
+          "emojis": [
+            "🔌",
+            "⚡",
+            "🌊"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        16
+      ],
+      "tag": "IT",
+      "title": "엔비디아 AI 칩\n중국 반입 확인",
+      "lines": [
+        {
+          "text": "미국 정부가 수출을 막은 엔비디아의 최첨단 AI 칩 '블랙웰'이 중국에서 발견되었습니다.",
+          "image_queries": [
+            "semiconductor microchip silicon wafer",
+            "data center server room rack"
+          ],
+          "emojis": [
+            "💻",
+            "🤖",
+            "🇨🇳"
+          ]
+        },
+        {
+          "text": "미국이 막은 최첨단 블랙웰 칩이 중국 데이터센터에 설치된 사실이 확인되었어요.",
+          "image_queries": [
+            "stock market board screen",
+            "computer circuit board green"
+          ],
+          "emojis": [
+            "📈",
+            "⚡",
+            "🌐"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "일요일 아침 영하권 추위와 강한 바람으로 체감온도가 많이 낮아졌어요."
+}
