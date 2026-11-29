@@ -8,10 +8,10 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "test = 영상만 / prepare = 게시 직전까지 시험 / now = 지금 바로 게시 / normal = 9시에 게시"
+        description: "test = 영상·카드만 / prepare = 게시 직전까지 시험 / now = 지금 바로 게시 / normal = 9시에 게시 / repost-today = 오늘 대본으로 다시 만들어 바로 게시"
         default: "test"
         type: choice
-        options: [test, prepare, now, normal]
+        options: [test, prepare, now, normal, repost-today]
 
 concurrency:
   group: daily-news
@@ -60,6 +60,7 @@ jobs:
           if [ "$MODE" = "test" ]; then python daily.py --dry-run
           elif [ "$MODE" = "prepare" ]; then python daily.py --prepare-only
           elif [ "$MODE" = "now" ]; then python daily.py --now
+          elif [ "$MODE" = "repost-today" ]; then python daily.py --now --reuse-script --force
           else python daily.py --at 09:00
           fi
 
@@ -70,7 +71,9 @@ jobs:
           name: news-${{ github.run_id }}
           path: |
             work/news.mp4
-            work/caption.txt
+            work/caption*.txt
+            work/cover.jpg
+            work/card_*.jpg
           retention-days: 7
           if-no-files-found: ignore
 
@@ -79,6 +82,6 @@ jobs:
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git add logs script_*.json 2>/dev/null || true
+          git add logs script_*.json thumbs.json 2>/dev/null || true
           git commit -m "log: $(date +%F)" || true
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done || true
