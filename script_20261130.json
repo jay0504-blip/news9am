@@ -1,0 +1,172 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        2
+      ],
+      "tag": "사회",
+      "title": "여당의 정년 연장\n2037년까지 65세",
+      "lines": [
+        {
+          "text": "여당이 정년을 2037년까지 65살로 늘리는 방안을 추진하고 있어요.",
+          "image_queries": [
+            "National Assembly of South Korea",
+            "office building"
+          ],
+          "emojis": [
+            "🏢",
+            "📅",
+            "⏳"
+          ]
+        },
+        {
+          "text": "1년 재고용 병행도 논의되자 경영계는 청년 채용 위축 등을 우려하고 있대요.",
+          "image_queries": [
+            "job fair",
+            "handshake business"
+          ],
+          "emojis": [
+            "💼",
+            "🤝",
+            "📉"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        6,
+        17
+      ],
+      "tag": "경제",
+      "title": "집값 급락 대비\n공공 매입 검토",
+      "lines": [
+        {
+          "text": "핵심지 아파트 가격이 하락세를 보이자 정부가 급락 대비 공공 매입을 검토한대요.",
+          "image_queries": [
+            "Seoul apartment complex",
+            "real estate office"
+          ],
+          "emojis": [
+            "🏢",
+            "📉",
+            "🏘️"
+          ]
+        },
+        {
+          "text": "서울 주요 단지 매물이 늘어나는 가운데 전월세 시장 안정도 함께 챙길 계획이에요.",
+          "image_queries": [
+            "Gangnam cityscape",
+            "residential building"
+          ],
+          "emojis": [
+            "📊",
+            "📑",
+            "🏠"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        7,
+        8
+      ],
+      "tag": "사회",
+      "title": "토익·국시 시험장\nAI 부정행위 차단",
+      "lines": [
+        {
+          "text": "토익 시험장에선 안경과 단추에 스티커를 붙이는 등 부정행위 방지책이 나왔어요.",
+          "image_queries": [
+            "eyeglasses",
+            "test room classroom"
+          ],
+          "emojis": [
+            "👓",
+            "🏷️",
+            "📝"
+          ]
+        },
+        {
+          "text": "보건의료인 국가시험에서도 전자기기 미제출 사례가 적발돼 관리가 대폭 강화됐대요.",
+          "image_queries": [
+            "tablet computer desk",
+            "examination room"
+          ],
+          "emojis": [
+            "📱",
+            "🚨",
+            "⚠️"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        14
+      ],
+      "tag": "경제",
+      "title": "증시안정펀드 가동\n최대 20조 검토",
+      "lines": [
+        {
+          "text": "금융시장의 변동성에 대응해 증시안정펀드 가동 채비가 본격화되고 있어요.",
+          "image_queries": [
+            "Korea Exchange stock ticker",
+            "financial district"
+          ],
+          "emojis": [
+            "📈",
+            "📊",
+            "🏛️"
+          ]
+        },
+        {
+          "text": "펀드 규모를 과거의 두 배 수준인 20조 원대까지 확대하는 방안도 검토 중이래요.",
+          "image_queries": [
+            "Korean currency won banknotes",
+            "stock market chart"
+          ],
+          "emojis": [
+            "💵",
+            "🛡️",
+            "💼"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        12
+      ],
+      "tag": "국제",
+      "title": "영세중립국 스위스\n무기 수출 완화",
+      "lines": [
+        {
+          "text": "영세중립국인 스위스에서 무기 수출 규제를 완화하는 국민투표가 가결되었어요.",
+          "image_queries": [
+            "Federal Palace of Switzerland",
+            "ballot box vote"
+          ],
+          "emojis": [
+            "🇨🇭",
+            "🗳️",
+            "📜"
+          ]
+        },
+        {
+          "text": "찬성률 54.3%를 기록하며 오랜 중립국 정책의 시험대가 되고 있대요.",
+          "image_queries": [
+            "Swiss flag Bern",
+            "voting booth"
+          ],
+          "emojis": [
+            "🌍",
+            "⚖️",
+            "🕊️"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "아침엔 쌀쌀하지만 낮 기온은 최고 20도까지 포근하게 오르겠고 일교차가 크겠어요."
+}

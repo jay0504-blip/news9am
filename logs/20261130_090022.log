@@ -1,0 +1,40 @@
+시작 2026-11-30 07:37:30 KST, dry_run=False
+[수집] 뉴스 묶음 25개
+  사용할 Gemini 모델 순서: ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash']
+  Gemini 재시도(gemini-3.8-flash, 1): The read operation timed out
+  Gemini 오류(gemini-3.8-flash): 503
+[대본] 뉴스 5개 작성
+  Gemini 재시도(gemini-3.8-flash, 1): The read operation timed out
+  Gemini 오류(gemini-3.8-flash): 503
+  Gemini 재시도(gemini-3.7-flash, 1): The read operation timed out
+  Gemini 재시도(gemini-3.7-flash, 2): The read operation timed out
+[검수] 문제 문장 0개 처리, 남은 뉴스 5개
+== [1/7] 11월 30일 월요일 핵심만 빠르게
+   사진 후보 5 → 통과 5 → 사용 2
+== [2/7] 여당의 정년 연장 2037년까지 65세
+   사진 후보 5 → 통과 1 → 사용 1
+   사진 후보 5 → 통과 2 → 사용 1
+== [3/7] 집값 급락 대비 공공 매입 검토
+   사진 후보 5 → 통과 4 → 사용 2
+   사진 후보 5 → 통과 5 → 사용 2
+== [4/7] 토익·국시 시험장 AI 부정행위 차단
+   사진 후보 5 → 통과 0 → 사용 0
+   사진 후보 5 → 통과 0 → 사용 0
+== [5/7] 증시안정펀드 가동 최대 20조 검토
+   사진 후보 5 → 통과 1 → 사용 1
+   사진 후보 5 → 통과 2 → 사용 2
+== [6/7] 영세중립국 스위스 무기 수출 완화
+   사진 후보 5 → 통과 3 → 사용 2
+   사진 후보 5 → 통과 1 → 사용 1
+== [7/7] 오늘 하루도 좋은 하루 보내세요
+   사진 후보 5 → 통과 4 → 사용 2
+   사진 후보 5 → 통과 3 → 사용 1
+[영상] 완료 61.5초 (사진 장면 19, 이모지 장면 4)
+[점검] 길이 61.5초, 용량 30.1MB, 문제 0개 []
+[표지·카드] 릴스 표지 1장, 카드뉴스 10장
+[업로드] 공개 주소(GitHub Pages) 12개: https://jay0504-blip.github.io/news9am/news_20261130_080041.mp4
+[인스타] 게시 준비 완료: 17877622716661444
+[인스타] 카드뉴스 게시 준비 완료 (10장): 17877623106661444
+[대기] 09:00:00까지 56.5분 기다림
+[게시 완료] https://www.instagram.com/reel/DgV9nn8hSSS/ (09:00:12)
+[게시 완료] https://www.instagram.com/p/DgV9zNTDWQe/ (09:00:22)
