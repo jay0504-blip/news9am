@@ -1,0 +1,231 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        4
+      ],
+      "tag": "사건사고",
+      "title": "강릉 산불 확산\n주민 대피령 발령",
+      "lines": [
+        {
+          "text": "강원도 강릉에서 산불이 크게 확산하며 주민 대피 명령이 내려졌어요.",
+          "image_queries": [
+            "forest fire mountain",
+            "firefighters forest"
+          ],
+          "emojis": [
+            "🔥",
+            "🌲",
+            "🚨"
+          ]
+        },
+        {
+          "text": "강풍을 타고 불이 번지면서 소방청은 국가동원령까지 발령했어요.",
+          "image_queries": [
+            "fire engine trucks",
+            "strong wind trees"
+          ],
+          "emojis": [
+            "💨",
+            "🚒",
+            "⚠️"
+          ]
+        },
+        {
+          "text": "강릉IC 진출입로와 국도 일부가 통제되고 진화 헬기가 투입되었어요.",
+          "image_queries": [
+            "firefighting helicopter",
+            "highway traffic control"
+          ],
+          "emojis": [
+            "🚁",
+            "🛣️",
+            "🚫"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        17
+      ],
+      "tag": "IT",
+      "title": "인터넷우체국 해킹\n73만 명 정보 유출",
+      "lines": [
+        {
+          "text": "인터넷우체국 보안망이 해킹당해 이용자 개인정보가 유출됐어요.",
+          "image_queries": [
+            "post office building",
+            "cyber security breach"
+          ],
+          "emojis": [
+            "📮",
+            "💻",
+            "🔓"
+          ]
+        },
+        {
+          "text": "확인된 유출 규모는 73만여 명의 이름과 주소, 전화번호 등이에요.",
+          "image_queries": [
+            "data security concept",
+            "mail envelope"
+          ],
+          "emojis": [
+            "📋",
+            "📞",
+            "📦"
+          ]
+        },
+        {
+          "text": "등기 배송 정보가 노출되면서 개인정보 보호에 비상이 걸렸어요.",
+          "image_queries": [
+            "personal data safety",
+            "server room"
+          ],
+          "emojis": [
+            "🛡️",
+            "❗",
+            "📁"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        14,
+        15
+      ],
+      "tag": "경제",
+      "title": "증안펀드 투입에\n코스피 6% 급등",
+      "lines": [
+        {
+          "text": "증권시장 안정펀드의 자금 납입 소식에 코스피가 6% 넘게 올랐어요.",
+          "image_queries": [
+            "stock market graph up",
+            "korea exchange building"
+          ],
+          "emojis": [
+            "📈",
+            "📊",
+            "💵"
+          ]
+        },
+        {
+          "text": "외국인 매수세에 힘입어 매수 사이드카가 발동되기도 했어요.",
+          "image_queries": [
+            "financial district stock exchange",
+            "trading screen green"
+          ],
+          "emojis": [
+            "🟢",
+            "💻",
+            "🏛️"
+          ]
+        },
+        {
+          "text": "증안펀드는 우선 10% 자금을 납입하며 증시 수급 회복을 돕고 있어요.",
+          "image_queries": [
+            "banknotes fund investment",
+            "finance growth chart"
+          ],
+          "emojis": [
+            "💰",
+            "📉",
+            "🔄"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        0
+      ],
+      "tag": "안보",
+      "title": "김정은 전용열차 방중\n중국 밀착 과시",
+      "lines": [
+        {
+          "text": "북한 김정은 위원장이 전용열차를 타고 중국을 방문했다고 해요.",
+          "image_queries": [
+            "armored train tracks",
+            "great hall of the people beijing"
+          ],
+          "emojis": [
+            "🚆",
+            "🇨🇳",
+            "🇰🇵"
+          ]
+        },
+        {
+          "text": "미중 경쟁 속에서 중국과의 경제협력을 강화하겠다는 뜻으로 보여요.",
+          "image_queries": [
+            "china national flag",
+            "diplomacy meeting hall"
+          ],
+          "emojis": [
+            "🤝",
+            "🌐",
+            "🏭"
+          ]
+        },
+        {
+          "text": "이번 방중에는 리설주 여사와 조용원, 최선희 등이 동행했어요.",
+          "image_queries": [
+            "beijing railway station",
+            "diplomatic delegation"
+          ],
+          "emojis": [
+            "📄",
+            "👥",
+            "🏛️"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        7
+      ],
+      "tag": "사회",
+      "title": "마약범죄 전면전\n전 부처 총력 대응",
+      "lines": [
+        {
+          "text": "정부가 마약 없는 대한민국을 위해 마약범죄와의 전면전을 선포했어요.",
+          "image_queries": [
+            "blue house korea",
+            "police department building"
+          ],
+          "emojis": [
+            "🚨",
+            "🇰🇷",
+            "⚔️"
+          ]
+        },
+        {
+          "text": "이재명 대통령은 범정부 회의를 열고 모든 부처가 한몸처럼 대응하라고 지시했어요.",
+          "image_queries": [
+            "government conference room",
+            "korea government complex"
+          ],
+          "emojis": [
+            "🏛️",
+            "🗣️",
+            "📢"
+          ]
+        },
+        {
+          "text": "마약 범죄를 뿌리뽑기 위해 국가 역량을 총투입하기로 했어요.",
+          "image_queries": [
+            "police law enforcement",
+            "justice scales lock"
+          ],
+          "emojis": [
+            "⚖️",
+            "🛑",
+            "🔒"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "12월 첫날인 오늘은 낮 최고기온이 20도까지 올라 포근하겠지만, 동해안은 강풍과 건조 특보가 내려져 있어 산불을 주의해야 해요."
+}
