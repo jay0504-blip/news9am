@@ -2,165 +2,92 @@
   "stories": [
     {
       "source_ids": [
-        1
-      ],
-      "tag": "법원",
-      "title": "조희대 탄핵 추진\n판사들 대응 논의",
-      "lines": [
-        {
-          "text": "대법원장 탄핵안 추진에 대해 전국 법원 판사들이 강경한 대응을 논의하고 있대요.",
-          "image_queries": [
-            "Supreme Court of Korea",
-            "gavel scale of justice"
-          ],
-          "emojis": [
-            "⚖️",
-            "🏛️",
-            "📜"
-          ]
-        },
-        {
-          "text": "국제법관협회도 판결을 이유로 한 탄핵에 큰 충격을 표명하며 논란이 이어지고 있어요.",
-          "image_queries": [
-            "courtroom interior",
-            "law books library"
-          ],
-          "emojis": [
-            "⚖️",
-            "📢",
-            "🏛️"
-          ]
-        }
-      ]
-    },
-    {
-      "source_ids": [
         0
       ],
+      "tag": "경제",
+      "title": "내년도 예산안\n여야 극적 합의",
+      "lines": [
+        {
+          "text": "여야가 내년도 예산안 협의를 타결하고 오늘 오후 본회의에서 처리하기로 했어요.",
+          "image_queries": [
+            "National Assembly building",
+            "South Korea parliament"
+          ]
+        },
+        {
+          "text": "정부안에서 4조 1천억 원을 증액했으며 국채 발행을 줄이기로 합의했대요.",
+          "image_queries": [
+            "Korean Won banknote",
+            "budget balance sheet"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        1
+      ],
       "tag": "안보",
-      "title": "북중 정상 만남\n국경 교역 확대",
+      "title": "북중 정상회담\n안보 공동 수호",
       "lines": [
         {
-          "text": "북한과 중국 정상이 6개월 만에 만나 양국의 확고한 지지와 협력을 재확인했대요.",
+          "text": "북한과 중국의 정상회담에서 주권과 안보를 공동 수호하기로 합의했대요.",
           "image_queries": [
-            "Yalu River bridge",
-            "China North Korea border bridge"
-          ],
-          "emojis": [
-            "🤝",
-            "🌐",
-            "🌉"
+            "Great Hall of the People Beijing",
+            "Chinese flag"
           ]
         },
         {
-          "text": "이번 만남에서는 비핵화 언급 없이 국경 인프라와 교역 확대를 중점적으로 강조했어요.",
+          "text": "중국 인민일보는 김정은 부부 사진을 크게 게재하며 최고 수준의 예우를 표했대요.",
           "image_queries": [
-            "cargo trucks border point",
-            "trade port logistics"
-          ],
-          "emojis": [
-            "🚛",
-            "📦",
-            "📈"
+            "diplomatic meeting room",
+            "national flags"
           ]
         }
       ]
     },
     {
       "source_ids": [
-        8
+        15
       ],
       "tag": "경제",
-      "title": "고금리 부담 완화\n민생 대책 주문",
+      "title": "11월 물가 2.7%\n근원물가는 상승",
       "lines": [
         {
-          "text": "정부가 고금리로 인한 국민들의 생활비 부담을 줄이기 위한 대책 마련에 나섰어요.",
+          "text": "지난달 소비자물가 상승률이 2.7%로 7개월 만에 가장 낮게 나타났어요.",
           "image_queries": [
-            "Bank of Korea building",
-            "Korean Won banknotes"
-          ],
-          "emojis": [
-            "💳",
-            "📉",
-            "🛒"
+            "supermarket grocery store",
+            "price tag receipt"
           ]
         },
         {
-          "text": "성장의 온기를 함께 누릴 수 있도록 양극화 해소와 민생 안정 대책을 강조했대요.",
+          "text": "하지만 반도체 가격 상승 여파로 근원물가는 2.9%로 높은 오름세를 이어갔대요.",
           "image_queries": [
-            "shopping cart supermarket",
-            "calculator receipt finance"
-          ],
-          "emojis": [
-            "📊",
-            "💵",
-            "🤝"
+            "semiconductor silicon wafer",
+            "graph rising trend"
           ]
         }
       ]
     },
     {
       "source_ids": [
-        17
+        16
       ],
-      "tag": "경제",
-      "title": "미 관세 조치 대응\n민관합동 TF 개최",
+      "tag": "생활",
+      "title": "일 비만치료제\n원정 구매 제동",
       "lines": [
         {
-          "text": "미국의 과잉생산 관세 조치에 대응하기 위해 정부와 기업이 민관합동 회의를 열었어요.",
+          "text": "일본에서 비만 치료제를 처방받아 들여오는 원정 구매에 제동이 걸렸어요.",
           "image_queries": [
-            "cargo container ship",
-            "port terminal harbor"
-          ],
-          "emojis": [
-            "🚢",
-            "📦",
-            "📊"
+            "Tokyo pharmacy street",
+            "medicine pill bottle"
           ]
         },
         {
-          "text": "한국 기업에 적용될 관세율을 낮추고 피해를 최소화하는 데 집중할 방침이에요.",
+          "text": "과열 양상이 이어지자 일본 정부와 제약사가 외국인 공급 차단에 나선 거예요.",
           "image_queries": [
-            "manufacturing factory line",
-            "shipping containers dock"
-          ],
-          "emojis": [
-            "🏭",
-            "📉",
-            "🛡️"
-          ]
-        }
-      ]
-    },
-    {
-      "source_ids": [
-        23
-      ],
-      "tag": "IT",
-      "title": "AI 노래 1위 등극\n가요계 기준 논란",
-      "lines": [
-        {
-          "text": "인공지능이 만든 노래가 음악방송 1위를 차지하면서 가요계에 큰 화제가 되고 있어요.",
-          "image_queries": [
-            "artificial intelligence music synth",
-            "microphone broadcasting studio"
-          ],
-          "emojis": [
-            "🤖",
-            "🎵",
-            "📻"
-          ]
-        },
-        {
-          "text": "방송사 측은 특정 음원을 무작정 제외할 수 없어 합리적인 기준을 고민 중이라고 밝혔어요.",
-          "image_queries": [
-            "audio mixing console studio",
-            "sound wave graphic display"
-          ],
-          "emojis": [
-            "🎶",
-            "🎙️",
-            "💡"
+            "airport customs control",
+            "pharmaceutical factory"
           ]
         }
       ]
@@ -169,35 +96,48 @@
       "source_ids": [
         22
       ],
-      "tag": "사회",
-      "title": "영화 가능한 사랑\n전도연 여우주연상",
+      "tag": "스포츠",
+      "title": "노시환 MLB 무산\n한화 11년 계약",
       "lines": [
         {
-          "text": "영화 '가능한 사랑'이 미국 뉴욕비평가협회상에서 2관왕을 차지하는 쾌거를 이뤘어요.",
+          "text": "프로야구 노시환 선수의 미국 메이저리그 진출이 끝내 무산되었어요.",
           "image_queries": [
-            "film camera trophy",
-            "red carpet theater"
-          ],
-          "emojis": [
-            "🎬",
-            "🏆",
-            "✨"
+            "baseball stadium field",
+            "baseball gloves"
           ]
         },
         {
-          "text": "배우 전도연 씨가 아시아 최초로 여우주연상을 받으며 오스카 레이스에 기대감을 높였어요.",
+          "text": "이에 따라 한화 이글스와 맺은 11년 307억 원의 장기 계약이 시작된대요.",
           "image_queries": [
-            "cinema projector spotlight",
-            "award trophy gold"
-          ],
-          "emojis": [
-            "⭐",
-            "📽️",
-            "🎉"
+            "baseball home plate",
+            "baseball player shadow"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        6
+      ],
+      "tag": "사건사고",
+      "title": "포르쉐 들이받고\n심야 도주 추적",
+      "lines": [
+        {
+          "text": "경남 창원에서 심야에 포르쉐 차량이 가드레일을 들이받고 도주했어요.",
+          "image_queries": [
+            "police car night",
+            "traffic accident cone"
+          ]
+        },
+        {
+          "text": "경찰은 차를 버리고 달아난 20대 운전자와 탑승자를 추적하고 있대요.",
+          "image_queries": [
+            "police flashing lights",
+            "road night surveillance"
           ]
         }
       ]
     }
   ],
-  "weather": "전국적으로 일교차가 크고 포근하다가, 밤부터 수도권과 중부지방에 비가 시작될 전망이에요."
+  "weather": "오늘 밤부터 수도권과 강원도에 비 소식이 있고 일교차가 크겠어요."
 }
