@@ -1,0 +1,672 @@
+{
+ "경제": [
+  {
+   "file": "economy_00.jpg",
+   "credit": "hyolee2 · CC BY-SA 3.0 · Wikimedia Commons",
+   "title": "File:Korea exchange.JPG"
+  },
+  {
+   "file": "economy_01.jpg",
+   "credit": "Kakidai · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:The Tokyo Stock Exchange - main room 3.jpg"
+  },
+  {
+   "file": "economy_02.jpg",
+   "credit": "Mk2010 · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Stock Price Listing Numbers on a Korean Newspaper.jpg"
+  },
+  {
+   "file": "economy_03.jpg",
+   "credit": "Niels Johannes · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Busan Container Terminal 2006.jpg"
+  },
+  {
+   "file": "economy_04.jpg",
+   "credit": "Martin Pueschel Eastberliner · CC BY-SA 3.0 · Wikimedia Commons",
+   "title": "File:Korea busan pusan harbour cargo container terminal.JPG"
+  },
+  {
+   "file": "economy_05.jpg",
+   "credit": "Ox1997cow · CC BY-SA 3.0 · Wikimedia Commons",
+   "title": "File:Yeouido Skyscrapers from Yongsan Station.jpg"
+  },
+  {
+   "file": "economy_06.jpg",
+   "credit": "Ox1997cow · CC BY 3.0 · Wikimedia Commons",
+   "title": "File:Yeouido Skyscrapers 2019.jpg"
+  },
+  {
+   "file": "economy_07.jpg",
+   "credit": "kallerna · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Yeouido 14.jpg"
+  },
+  {
+   "file": "economy_08.jpg",
+   "credit": "lazy fri13th · CC BY 2.0 · Wikimedia Commons",
+   "title": "File:Yeouido September 2021.jpg"
+  }
+ ],
+ "사회": [
+  {
+   "file": "society_00.jpg",
+   "credit": "Monotaxism · CC0 · Wikimedia Commons",
+   "title": "File:An Example of Raised Crosswalks near Sogang University 1.jpg"
+  },
+  {
+   "file": "society_01.jpg",
+   "credit": "Mtattrain · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Seoul Metro Line 1 train leaving Geumjeong.jpg"
+  },
+  {
+   "file": "society_02.jpg",
+   "credit": "kallerna · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Gwanghwamun Square 4.jpg"
+  },
+  {
+   "file": "society_03.jpg",
+   "credit": "Republic of Korea · CC BY-SA 2.0 · Wikimedia Commons",
+   "title": "File:Gwanghwamun Square 20220806 06.jpg"
+  },
+  {
+   "file": "society_04.jpg",
+   "credit": "Richard Mortel from Riyadh, Saud · CC BY 2.0 · Wikimedia Commons",
+   "title": "File:Gwanghwamun Square, Seoul (26259210037).jpg"
+  },
+  {
+   "file": "society_05.jpg",
+   "credit": "DtSeoul · CC0 · Wikimedia Commons",
+   "title": "File:Seoul Metropolitan Library and Seoul City Hall during Seoul Spring Festa in May 2025.jpg"
+  },
+  {
+   "file": "society_06.jpg",
+   "credit": "by ddol-mang (a flickr user) · Public domain · Wikimedia Commons",
+   "title": "File:Seoul-City.Hall-02.jpg"
+  },
+  {
+   "file": "society_07.jpg",
+   "credit": "SJ Yang · Public domain · Wikimedia Commons",
+   "title": "File:Seoul City Hall 01.jpg"
+  }
+ ],
+ "생활": [
+  {
+   "file": "life_00.jpg",
+   "credit": "Bgag · CC0 · Wikimedia Commons",
+   "title": "File:Gwangjang Market, Seoul 02.jpg"
+  },
+  {
+   "file": "life_01.jpg",
+   "credit": "Bgag · CC0 · Wikimedia Commons",
+   "title": "File:Gwangjang Market, Seoul 01.jpg"
+  },
+  {
+   "file": "life_02.jpg",
+   "credit": "MonasteryInwang · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Inwangsan IPark (cropped).jpg"
+  },
+  {
+   "file": "life_03.jpg",
+   "credit": "kallerna · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Daechi Dongbo Centreville Apartment Complex 2.jpg"
+  },
+  {
+   "file": "life_04.jpg",
+   "credit": "kallerna · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Daechi Dongbo Centreville Apartment Complex 3.jpg"
+  },
+  {
+   "file": "life_05.jpg",
+   "credit": "Adbar · CC BY-SA 3.0 · Wikimedia Commons",
+   "title": "File:Namdaemun Market Alley.jpg"
+  },
+  {
+   "file": "life_06.jpg",
+   "credit": "Sgroey · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Namdaemun shopping street.jpg"
+  },
+  {
+   "file": "life_07.jpg",
+   "credit": "Sgroey · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Namdaemun shopping street 2.jpg"
+  },
+  {
+   "file": "life_08.jpg",
+   "credit": "Wilfredor · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Aisle in L Intermarche supermarket in Quebec City.jpg"
+  },
+  {
+   "file": "life_09.jpg",
+   "credit": "Tessa Bury · CC BY 4.0 · Wikimedia Commons",
+   "title": "File:Grocery Store Aisle, vermont.jpg"
+  }
+ ],
+ "사건사고": [
+  {
+   "file": "incident_00.jpg",
+   "credit": "Stephen Hucker from Ulsan, South · CC BY 2.0 · Wikimedia Commons",
+   "title": "File:South Korean police car in Ulsan, 2004.jpg"
+  },
+  {
+   "file": "incident_01.jpg",
+   "credit": "Piotrus · CC BY-SA 3.0 · Wikimedia Commons",
+   "title": "File:Fire department vehicles in Ansan, South Korea 07.jpg"
+  },
+  {
+   "file": "incident_02.jpg",
+   "credit": "Piotrus · CC BY-SA 3.0 · Wikimedia Commons",
+   "title": "File:Fire department vehicles in Ansan, South Korea 10.jpg"
+  },
+  {
+   "file": "incident_03.jpg",
+   "credit": "MPD01605 · CC BY-SA 2.0 · Wikimedia Commons",
+   "title": "File:Ambulance of South Korea Red Cross responding.jpg"
+  },
+  {
+   "file": "incident_04.jpg",
+   "credit": "Matsujima · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Korean ambulance.jpg"
+  },
+  {
+   "file": "incident_05.jpg",
+   "credit": "Piotrus · CC BY-SA 3.0 · Wikimedia Commons",
+   "title": "File:Ambulance in Ansan, South Korea.jpg"
+  }
+ ],
+ "국제": [
+  {
+   "file": "world_00.jpg",
+   "credit": "Basil D Soufi · CC BY-SA 3.0 · Wikimedia Commons",
+   "title": "File:United Nations General Assembly Hall (3).jpg"
+  },
+  {
+   "file": "world_01.jpg",
+   "credit": "Mojnsen · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:United Nations General Assembly 2024.jpg"
+  },
+  {
+   "file": "world_02.jpg",
+   "credit": "Basil D Soufi · CC BY-SA 3.0 · Wikimedia Commons",
+   "title": "File:United Nations General Assembly Hall (2).jpg"
+  },
+  {
+   "file": "world_03.jpg",
+   "credit": "Basil D Soufi · CC BY-SA 3.0 · Wikimedia Commons",
+   "title": "File:United Nations General Assembly Hall - Closeup of Emblem.jpg"
+  },
+  {
+   "file": "world_04.jpg",
+   "credit": "Arne Müseler · CC BY-SA 3.0 de · Wikimedia Commons",
+   "title": "File:Incheon International Airport Terminal 1 Departure.jpg"
+  },
+  {
+   "file": "world_05.jpg",
+   "credit": "dave souza · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Container ship Helga nearing Greenock Ocean Terminal.jpg"
+  },
+  {
+   "file": "world_06.jpg",
+   "credit": "Syced · CC0 · Wikimedia Commons",
+   "title": "File:Ocean Network Express container ship entering Tokyo harbor.jpg"
+  },
+  {
+   "file": "world_07.jpg",
+   "credit": "David Martin · CC BY-SA 2.0 · Wikimedia Commons",
+   "title": "File:Container ship at Greenock Ocean Terminal - geograph.org.uk - 8421455.jpg"
+  },
+  {
+   "file": "world_08.jpg",
+   "credit": "Paul Harrison · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Seaboard Ocean Container Vessel in Antigua.jpg"
+  },
+  {
+   "file": "world_09.jpg",
+   "credit": "MediaSociety · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Palais des Nations, United Nations, Geneva.jpg"
+  },
+  {
+   "file": "world_10.jpg",
+   "credit": "EGilham · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:United Nations Parade of Nations.jpg"
+  }
+ ],
+ "안보": [
+  {
+   "file": "defense_00.jpg",
+   "credit": "U.S. Navy · Public domain · Wikimedia Commons",
+   "title": "File:ROKS Sejong the Great (DDG 991).jpg"
+  },
+  {
+   "file": "defense_01.jpg",
+   "credit": "Logistics-sam · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:DDG-991-ROKS-Sejong-the-Great-24.jpg"
+  },
+  {
+   "file": "defense_02.jpg",
+   "credit": "U.S. Navy photo by Mass Communic · Public domain · Wikimedia Commons",
+   "title": "File:ROKS Sejong the Great (DDG-991), broadside view in July 2010.jpg"
+  },
+  {
+   "file": "defense_03.jpg",
+   "credit": "https://www.mod.go.jp/msdf/ 海上自衛 · CC BY 4.0 · Wikimedia Commons",
+   "title": "File:JS Atago（DDG-177）(left) and ROKS Sejong the Great（DDG-991）(right), centering on the USS Barry（DDG-52）. In the Sea of Japan (Feb 22, 2023).jpg"
+  },
+  {
+   "file": "defense_04.jpg",
+   "credit": "대한민국 국군 Republic of Korea Armed  · CC BY-SA 2.0 · Wikimedia Commons",
+   "title": "File:2013.12 공군 F-15K Republic of Korea Air Force (11697991453).jpg"
+  },
+  {
+   "file": "defense_05.jpg",
+   "credit": "대한민국 국군 Republic of Korea Armed  · CC BY-SA 2.0 · Wikimedia Commons",
+   "title": "File:2014.1 공군 11전투비행단 F-15K Republic of Korea Air Force 11th Fighter Wing (11827617385).jpg"
+  },
+  {
+   "file": "defense_06.jpg",
+   "credit": "대한민국 국군 Republic of Korea Armed  · CC BY-SA 2.0 · Wikimedia Commons",
+   "title": "File:2013.8 공군 F-15K 레드 플래그 알래스카 훈련 F-15K in Alaska, Republic of Korea Air Force (9489320727).jpg"
+  },
+  {
+   "file": "defense_07.jpg",
+   "credit": "Simta · CC BY-SA 3.0 · Wikimedia Commons",
+   "title": "File:K2 black panther3.jpg"
+  },
+  {
+   "file": "defense_08.jpg",
+   "credit": "KBS VIEW – theDEEP · CC BY 3.0 · Wikimedia Commons",
+   "title": "File:K2 Black Panther 20161106.jpg"
+  }
+ ],
+ "법원": [
+  {
+   "file": "court_00.jpg",
+   "credit": "Canmenwalker · CC BY 4.0 · Wikimedia Commons",
+   "title": "File:Osgoode Hall Level 2 Courtroom Interior 2023.jpg"
+  },
+  {
+   "file": "court_01.jpg",
+   "credit": "Blogtrepreneur · CC BY 2.0 · Wikimedia Commons",
+   "title": "File:Legal Gavel (27571702173).jpg"
+  },
+  {
+   "file": "court_02.jpg",
+   "credit": "Santeri Viinamäki · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Wooden gavel 20170417.jpg"
+  },
+  {
+   "file": "court_03.jpg",
+   "credit": "Jonathunder · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:CourtGavel.JPG"
+  }
+ ],
+ "정치": [
+  {
+   "file": "politics_00.jpg",
+   "credit": "Cjb8293 · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Republic of Korea capitol.jpg"
+  },
+  {
+   "file": "politics_01.jpg",
+   "credit": "Cjb8293 · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Pond of the National Assembly in South Korea.jpg"
+  },
+  {
+   "file": "politics_02.jpg",
+   "credit": "AnbyG · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Fountain in National Assembly Building of South Korea.jpg"
+  },
+  {
+   "file": "politics_03.jpg",
+   "credit": "Kimhs5400 · CC BY 4.0 · Wikimedia Commons",
+   "title": "File:Yeouido2025.jpg"
+  },
+  {
+   "file": "politics_04.jpg",
+   "credit": "kallerna · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Blue House Seoul 3.jpg"
+  },
+  {
+   "file": "politics_05.jpg",
+   "credit": "Bohao Zhao · CC BY 3.0 · Wikimedia Commons",
+   "title": "File:대통령궁 앞에 동상 Sculptures Besides Cheong Wa Dae - panoramio.jpg"
+  },
+  {
+   "file": "politics_06.jpg",
+   "credit": "kallerna · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Cheong Wa Dae Yeongbingwan.jpg"
+  },
+  {
+   "file": "politics_07.jpg",
+   "credit": "Republic of Korea · CC BY-SA 2.0 · Wikimedia Commons",
+   "title": "File:CheongWaDae 청와대 14.jpg"
+  },
+  {
+   "file": "politics_08.jpg",
+   "credit": "Pinterpandai · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Gwanghwamun is the main gate to the south of Gyeongbokgung Palace.jpg"
+  },
+  {
+   "file": "politics_09.jpg",
+   "credit": "Huntsmanleader · CC0 · Wikimedia Commons",
+   "title": "File:Gwanghwamun December 2023.jpg"
+  },
+  {
+   "file": "politics_10.jpg",
+   "credit": "*Youngjin · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Gwanghwamun 20240413.jpg"
+  }
+ ],
+ "IT": [
+  {
+   "file": "it_00.jpg",
+   "credit": "YouTube — Purdue Engineering · CC BY 4.0 · Wikimedia Commons",
+   "title": "File:A semiconductor wafer being removed from processing equipment.jpg"
+  },
+  {
+   "file": "it_01.jpg",
+   "credit": "DrHughManning · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Semiconductor Wafer of Microelectronics.jpg"
+  },
+  {
+   "file": "it_02.jpg",
+   "credit": "Retro-Computing Society of Rhode · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:V11-wafer-dc328.jpg"
+  },
+  {
+   "file": "it_03.jpg",
+   "credit": "BalticServers.com · CC BY-SA 3.0 · Wikimedia Commons",
+   "title": "File:BalticServers data center.jpg"
+  },
+  {
+   "file": "it_04.jpg",
+   "credit": "Christopher Bowns · CC BY-SA 2.0 · Wikimedia Commons",
+   "title": "File:Virginia Tech - data center.jpg"
+  },
+  {
+   "file": "it_05.jpg",
+   "credit": "Ingo Dierking · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Macro circuit board.JPG"
+  },
+  {
+   "file": "it_06.jpg",
+   "credit": "Tobias Hanf · CC BY-SA 3.0 · Wikimedia Commons",
+   "title": "File:Circuit Board (260854457).jpeg"
+  },
+  {
+   "file": "it_07.jpg",
+   "credit": "Peter Shanks from Hobart, Austra · CC BY 2.0 · Wikimedia Commons",
+   "title": "File:Green circuit board II (2389301870).jpg"
+  },
+  {
+   "file": "it_08.jpg",
+   "credit": "quapan · CC BY 2.0 · Wikimedia Commons",
+   "title": "File:Labyrinthine circuit board lines - Flickr - quapan.jpg"
+  }
+ ],
+ "과학": [
+  {
+   "file": "science_00.jpg",
+   "credit": "ImpMK · CC0 · Wikimedia Commons",
+   "title": "File:KSLV-II replica.jpg"
+  },
+  {
+   "file": "science_01.jpg",
+   "credit": "Whyistheskyblue1 · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:William Herschel Telescope and Comet Tsuchinshan–ATLAS.jpg"
+  },
+  {
+   "file": "science_02.jpg",
+   "credit": "ESO/B. Tafreshi (twanight.org) · CC BY 4.0 · Wikimedia Commons",
+   "title": "File:Very Large Telescope against a beautiful twilight on Cerro Paranal.jpg"
+  },
+  {
+   "file": "science_03.jpg",
+   "credit": "KPNO/NOIRLab/NSF/AURA/P. Marenfe · CC BY 4.0 · Wikimedia Commons",
+   "title": "File:Night sky over the WIYN 0 9-meter Telescope on Kitt Peak National Observatory (noirlab-img-4497).jpg"
+  },
+  {
+   "file": "science_04.jpg",
+   "credit": "NASA · Public domain · Wikimedia Commons",
+   "title": "File:STS-135 final flyaround of ISS 1.jpg"
+  },
+  {
+   "file": "science_05.jpg",
+   "credit": "NASA / Kayla Barron · Public domain · Wikimedia Commons",
+   "title": "File:ISS-66 Atmospheric plume from 2022 Hunga Tonga eruption - edited.jpg"
+  },
+  {
+   "file": "science_06.jpg",
+   "credit": "NASA · Public domain · Wikimedia Commons",
+   "title": "File:ISS-38 Hawaiian Island chain.jpg"
+  },
+  {
+   "file": "science_07.jpg",
+   "credit": "National Aeronautics and Space A · Public domain · Wikimedia Commons",
+   "title": "File:ISS March 2009.jpg"
+  }
+ ],
+ "날씨": [
+  {
+   "file": "weather_00.jpg",
+   "credit": "Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Gyedong-gil street with climbing plants at golden hour in Seoul South Korea.jpg"
+  },
+  {
+   "file": "weather_01.jpg",
+   "credit": "dlducks123 · CC0 · Wikimedia Commons",
+   "title": "File:Red sky over Seoul along with Lotte World.jpg"
+  },
+  {
+   "file": "weather_02.jpg",
+   "credit": "Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Water reflection of stringy gray and white clouds in a pond on a sand beach of Don Khon at sunrise in Laos.jpg"
+  },
+  {
+   "file": "weather_03.jpg",
+   "credit": "Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Red clouds over Mekong banks with dwellings and pirogues at sunrise in Don Det Laos.jpg"
+  }
+ ],
+ "연예": [
+  {
+   "file": "culture_00.jpg",
+   "credit": "Chevsapher · CC0 · Wikimedia Commons",
+   "title": "File:Mayan Theater (Denver), Main Screen, 2025.jpg"
+  },
+  {
+   "file": "culture_01.jpg",
+   "credit": "Gnangarra · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Cygnet Revival Cinema 20250222 - GN 03.jpg"
+  },
+  {
+   "file": "culture_02.jpg",
+   "credit": "Projjal Moitra · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Nazrul Tirtha screen 1 interior 01.jpg"
+  },
+  {
+   "file": "culture_03.jpg",
+   "credit": "Projjal Moitra · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Nazrul Tirtha screen 1 interior 02.jpg"
+  },
+  {
+   "file": "culture_04.jpg",
+   "credit": "PinkBeachPlanet · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Beach-Please-2022-crowd-stage-lights-night-performance.jpg"
+  },
+  {
+   "file": "culture_05.jpg",
+   "credit": "Petar Milošević · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Used 135 film cartridges.jpg"
+  },
+  {
+   "file": "culture_06.jpg",
+   "credit": "Franz van Duns · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Ensign Midget - model 22 camera in comparison to a type 135 film roll.jpg"
+  },
+  {
+   "file": "culture_07.jpg",
+   "credit": "Elyot Boudart · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Camera on the set of The White Lotus Season 4 at the Cannes Film Festival.jpg"
+  },
+  {
+   "file": "culture_08.jpg",
+   "credit": "Katie Gieratz, U.S. Air Force · Public domain · Wikimedia Commons",
+   "title": "File:Camera set - Army wives.JPG"
+  },
+  {
+   "file": "culture_09.jpg",
+   "credit": "Alan Light · CC BY 2.0 · Wikimedia Commons",
+   "title": "File:Red carpet (2086731832) (2).jpg"
+  }
+ ],
+ "스포츠": [
+  {
+   "file": "sports_00.jpg",
+   "credit": "JukoFF · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Seoul World Cup Stadium (2018) 07.jpg"
+  },
+  {
+   "file": "sports_01.jpg",
+   "credit": "JukoFF · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Seoul World Cup Stadium (2018) 04.jpg"
+  },
+  {
+   "file": "sports_02.jpg",
+   "credit": "Arne Müseler · CC BY-SA 3.0 de · Wikimedia Commons",
+   "title": "File:Jamsil Baseball Stadium Seoul.jpg"
+  },
+  {
+   "file": "sports_03.jpg",
+   "credit": "Cyberdoomslayer · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Jamsil Baseball Stadium panorama (April 28 2017).jpg"
+  },
+  {
+   "file": "sports_04.jpg",
+   "credit": "Christophe95 · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Jamsil Baseball Stadium in 2018.jpg"
+  },
+  {
+   "file": "sports_05.jpg",
+   "credit": "User 앤드류 on Flickr · CC BY 2.0 · Wikimedia Commons",
+   "title": "File:Jamsil Baseball Stadium 2.jpg"
+  },
+  {
+   "file": "sports_06.jpg",
+   "credit": "jon smith · CC BY-SA 2.0 · Wikimedia Commons",
+   "title": "File:London Olympics 2012 Basketball Arena.jpg"
+  }
+ ],
+ "아침 뉴스": [
+  {
+   "file": "morning_00.jpg",
+   "credit": "mauveine.kim · CC0 · Wikimedia Commons",
+   "title": "File:Seoul Skyline Night 2018.jpg"
+  },
+  {
+   "file": "morning_01.jpg",
+   "credit": "Jimmy McIntyre - Editor HDR One  · CC BY-SA 2.0 · Wikimedia Commons",
+   "title": "File:Seoul Skyline (6907571755).jpg"
+  },
+  {
+   "file": "morning_02.jpg",
+   "credit": "Flickr - Laurie Nevay https://ww · CC BY-SA 2.0 · Wikimedia Commons",
+   "title": "File:Skyline view from Seoul City (South Korea).jpg"
+  },
+  {
+   "file": "morning_03.jpg",
+   "credit": "Matthew T Rader · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Seoul, South Korea skyline with Building 63, 2001.jpg"
+  },
+  {
+   "file": "morning_04.jpg",
+   "credit": "TurnOnTheNight · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Bicycles along Han River at night 20240430191634.jpg"
+  },
+  {
+   "file": "morning_05.jpg",
+   "credit": "Rtflakfizer · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Namsan Tower sunset, Seoul.jpg"
+  },
+  {
+   "file": "morning_06.jpg",
+   "credit": "Republic of Korea · CC BY-SA 2.0 · Wikimedia Commons",
+   "title": "File:Seoul Aerial Shot 07.jpg"
+  },
+  {
+   "file": "morning_07.jpg",
+   "credit": "Republic of Korea · CC BY-SA 2.0 · Wikimedia Commons",
+   "title": "File:Seoul Aerial Shot 08.jpg"
+  },
+  {
+   "file": "morning_08.jpg",
+   "credit": "Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Cheonggyecheon stream at sunrise with trees in Seoul.jpg"
+  },
+  {
+   "file": "morning_09.jpg",
+   "credit": "Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Bukchon-ro 11-gil street with hanok houses at sunrise in Bukchon Hanok Village Seoul.jpg"
+  },
+  {
+   "file": "morning_10.jpg",
+   "credit": "Jeon Han - Republic of Korea · CC BY-SA 2.0 · Wikimedia Commons",
+   "title": "File:First sunrise of 2018 in Seoul, South Korea (24550246547).jpg"
+  }
+ ],
+ "뉴스": [
+  {
+   "file": "morning_00.jpg",
+   "credit": "mauveine.kim · CC0 · Wikimedia Commons",
+   "title": "File:Seoul Skyline Night 2018.jpg"
+  },
+  {
+   "file": "morning_01.jpg",
+   "credit": "Jimmy McIntyre - Editor HDR One  · CC BY-SA 2.0 · Wikimedia Commons",
+   "title": "File:Seoul Skyline (6907571755).jpg"
+  },
+  {
+   "file": "morning_02.jpg",
+   "credit": "Flickr - Laurie Nevay https://ww · CC BY-SA 2.0 · Wikimedia Commons",
+   "title": "File:Skyline view from Seoul City (South Korea).jpg"
+  },
+  {
+   "file": "morning_03.jpg",
+   "credit": "Matthew T Rader · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Seoul, South Korea skyline with Building 63, 2001.jpg"
+  },
+  {
+   "file": "morning_04.jpg",
+   "credit": "TurnOnTheNight · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Bicycles along Han River at night 20240430191634.jpg"
+  },
+  {
+   "file": "morning_05.jpg",
+   "credit": "Rtflakfizer · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Namsan Tower sunset, Seoul.jpg"
+  },
+  {
+   "file": "morning_06.jpg",
+   "credit": "Republic of Korea · CC BY-SA 2.0 · Wikimedia Commons",
+   "title": "File:Seoul Aerial Shot 07.jpg"
+  },
+  {
+   "file": "morning_07.jpg",
+   "credit": "Republic of Korea · CC BY-SA 2.0 · Wikimedia Commons",
+   "title": "File:Seoul Aerial Shot 08.jpg"
+  },
+  {
+   "file": "morning_08.jpg",
+   "credit": "Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Cheonggyecheon stream at sunrise with trees in Seoul.jpg"
+  },
+  {
+   "file": "morning_09.jpg",
+   "credit": "Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "File:Bukchon-ro 11-gil street with hanok houses at sunrise in Bukchon Hanok Village Seoul.jpg"
+  },
+  {
+   "file": "morning_10.jpg",
+   "credit": "Jeon Han - Republic of Korea · CC BY-SA 2.0 · Wikimedia Commons",
+   "title": "File:First sunrise of 2018 in Seoul, South Korea (24550246547).jpg"
+  }
+ ]
+}
