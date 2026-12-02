@@ -1,10 +1,10 @@
 """매일 아침 뉴스 릴스 자동 제작 + 검수 + 오전 9시 정각 게시
 
 흐름
- 1. 구글 뉴스에서 주요 뉴스 수집 (관련 기사 제목 묶음 포함)
- 2. Gemini(무료)로 대본 작성 → 다른 호출로 사실 검수(출처에 없는 문장 삭제)
+ 1. 구글 뉴스에서 전날 21시~당일 아침 기사만 수집 (관련 기사 제목 묶음 포함)
+ 2. Gemini(무료)로 대본 작성 → 사실 검수(출처에 없는 문장 삭제) → 날짜 검수(며칠 전 일의 재탕 기사 제외)
  3. 위키미디어 공용 사진 후보 → Gemini가 사진을 직접 보고 검수(인물 얼굴·엉뚱한 사진 제외)
-    맞는 사진이 없으면 움직이는 이모지 장면으로 대체
+    맞는 사진이 없으면 미리 검수한 분야별 실사 사진(stock/) 사용 — 애니메이션은 쓰지 않음
  4. 음성(Edge TTS) + 영상 합성
  5. 영상 자동 점검(길이·소리·화면·용량)
  6. 임시 공개 주소에 올리고 인스타 컨테이너 준비 → 오전 9:00:00(KST)에 게시 → 게시 확인
@@ -17,7 +17,6 @@ import urllib.parse, urllib.request, xml.etree.ElementTree as ET
 
 os.environ.setdefault("OUT", "work")
 import render_photo as RP
-import render_anim as RA
 import cards as CD
 from PIL import Image, ImageStat
 
@@ -54,16 +53,51 @@ def http(url, data=None, headers=None, timeout=60, method=None):
 
 
 # ───────────────────────── 1. 뉴스 수집 ─────────────────────────
-def fetch_news(n=25):
-    raw = http("https://news.google.com/rss?hl=ko&gl=KR&ceid=KR:ko", headers={"User-Agent": "Mozilla/5.0"})
-    items = []
-    for it in ET.fromstring(raw).iter("item"):
-        d = html.unescape(it.findtext("description") or "")
-        rel = [re.sub(r"<[^>]+>", "", x).strip() for x in re.findall(r"<li>(.*?)</li>", d)]
-        items.append({"id": len(items), "title": it.findtext("title"), "related": rel[:6], "date": it.findtext("pubDate")})
-        if len(items) >= n:
-            break
-    log(f"[수집] 뉴스 묶음 {len(items)}개")
+FEEDS = [  # 주요 뉴스 + 분야별 (분야별 피드는 그날 새 기사가 더 많이 잡힘)
+    "https://news.google.com/rss?hl=ko&gl=KR&ceid=KR:ko",
+    *[f"https://news.google.com/rss/headlines/section/topic/{t}?hl=ko&gl=KR&ceid=KR:ko"
+      for t in ("NATION", "WORLD", "BUSINESS", "TECHNOLOGY", "SCIENCE", "ENTERTAINMENT", "SPORTS", "HEALTH")],
+]
+
+
+def news_window(now):
+    """규칙: 전날 21:00(KST) ~ 지금(당일 아침) 사이에 나온 뉴스만 사용"""
+    return (now - dt.timedelta(days=1)).replace(hour=21, minute=0, second=0, microsecond=0), now
+
+
+def fetch_news(n=30, now=None):
+    from email.utils import parsedate_to_datetime
+    now = now or now_kst()
+    w0, w1 = news_window(now)
+    items, seen, old = [], set(), 0
+    for url in FEEDS:
+        try:
+            raw = http(url, headers={"User-Agent": "Mozilla/5.0"})
+        except Exception as e:
+            log("  피드 실패:", url.split("/")[-1][:30], str(e)[:60]); continue
+        for it in ET.fromstring(raw).iter("item"):
+            title = (it.findtext("title") or "").strip()
+            key = re.sub(r"\s+-\s+[^-]+$", "", title)[:40]
+            if not title or key in seen:
+                continue
+            try:
+                pub = parsedate_to_datetime(it.findtext("pubDate")).astimezone(KST)
+            except Exception:
+                continue
+            if not (w0 <= pub <= w1 + dt.timedelta(minutes=10)):
+                old += 1; continue
+            seen.add(key)
+            d = html.unescape(it.findtext("description") or "")
+            rel = [re.sub(r"<[^>]+>", "", x).strip() for x in re.findall(r"<li>(.*?)</li>", d)]
+            items.append({"id": len(items), "title": title, "related": rel[:6], "pub": pub,
+                          "date": pub.strftime("%m/%d %H:%M")})
+    # 주요 뉴스 피드 순서를 우선하되 개수 제한
+    items = items[:n]
+    for i, x in enumerate(items):
+        x["id"] = i
+    log(f"[수집] {w0:%m/%d %H:%M}~{w1:%m/%d %H:%M} 사이 뉴스 {len(items)}개 (기간 밖 {old}개 제외)")
+    if len(items) < 5:
+        raise RuntimeError("기간 안의 뉴스가 너무 적음")
     return items
 
 
@@ -138,9 +172,8 @@ SCRIPT_SCHEMA = {
             "tag": {"type": "STRING"}, "title": {"type": "STRING"},
             "lines": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
                 "text": {"type": "STRING"},
-                "image_queries": {"type": "ARRAY", "items": {"type": "STRING"}},
-                "emojis": {"type": "ARRAY", "items": {"type": "STRING"}}},
-                "required": ["text", "image_queries", "emojis"]}}},
+                "image_queries": {"type": "ARRAY", "items": {"type": "STRING"}}},
+                "required": ["text", "image_queries"]}}},
             "required": ["source_ids", "tag", "title", "lines"]}},
         "weather": {"type": "STRING"},
     },
@@ -149,22 +182,23 @@ SCRIPT_SCHEMA = {
 
 
 def write_script(news, today):
-    src = "\n".join(f"[{n['id']}] {n['title']}\n" + "\n".join(f"    - {r}" for r in n["related"]) for n in news)
+    src = "\n".join(f"[{n['id']}] ({n.get('date', '')}) {n['title']}\n" + "\n".join(f"    - {r}" for r in n["related"]) for n in news)
+    w0, w1 = news_window(now_kst())
     prompt = f"""너는 인스타그램 아침 뉴스 릴스의 대본 작가야. 오늘은 {today}.
-아래는 오늘 구글 뉴스 주요 뉴스 묶음이야 (각 묶음 = 같은 사건을 다룬 기사 제목들).
+아래는 어제 저녁 {w0:%m월 %d일 %H시}부터 오늘 아침 {w1:%H시 %M분} 사이에 나온 뉴스 묶음이야 (괄호 안은 기사 시각, 각 묶음 = 같은 사건을 다룬 기사 제목들).
 
 {src}
 
 규칙:
-- 가장 크고 사람들이 많이 관심 가질 뉴스 5~6개를 골라. 사건사고·생활·경제·국제·안보 이슈를 우선하고, 같은 사건은 하나로 합쳐. 정당 간 말싸움 위주 기사는 피하고, 큰 판결·정책·사건은 포함해도 돼.
+- **가장 중요: 어제 저녁~오늘 아침 사이에 새로 일어났거나 새로 발표된 일만 골라.** 기사가 최근에 올라왔어도 며칠 전 일(지난주 시상식·지난달 발표 등)을 다시 다루는 후속·회고·인터뷰·리뷰 기사, 칼럼·사설·기획 기사는 절대 고르지 마. 날짜가 애매하면 고르지 마.
+- 가장 크고 사람들이 많이 관심 가질 뉴스 6~7개를 골라. 사건사고·생활·경제·국제·안보 이슈를 우선하고, 같은 사건은 하나로 합쳐. 정당 간 말싸움 위주 기사는 피하고, 큰 판결·정책·사건은 포함해도 돼.
 - 개인의 사망·자살·성범죄 피해 등 선정적이거나 피해자가 특정될 수 있는 사건, 확인 안 된 의혹 폭로는 고르지 마.
 - 위 기사 제목들에 **적힌 사실만** 써. 숫자·이름·날짜를 지어내지 마. 확실하지 않으면 빼.
 - 낯선 용어(예: 기준금리, 전술핵)는 누구나 아는 일반 상식 수준으로 아주 짧게 풀어줘도 돼. 단, 이번 사건에 대한 새로운 사실을 추가하면 안 돼.
 - 말투: 친근한 해요체("~했대요", "~거예요"). 한 문장(line)은 25~60자. 뉴스당 2~3문장.
 - 혐의 단계인 사건은 단정하지 말고 "혐의", "의혹"이라고 써.
-- tag: 경제/사회/생활/사건사고/국제/안보/법원/IT/날씨 중 하나. title: 화면 제목 2줄, 줄바꿈은 \\n, 한 줄 14자 이내.
+- tag: 경제/사회/생활/사건사고/국제/안보/법원/정치/IT/과학/연예/스포츠/날씨 중 하나. title: 화면 제목 2줄, 줄바꿈은 \\n, 한 줄 14자 이내.
 - image_queries: 위키미디어 공용에서 찾을 **영어** 검색어 2~3개. 사람 얼굴이 아닌 건물·사물·장소 위주(예: "Bank of Korea building", "oil refinery"). 특정 인물 이름 금지.
-- emojis: 이 문장을 표현할 이모지 3개(사람 얼굴 이모지 지양).
 - 날씨 기사가 있으면 weather에 한 문장(해요체)으로, 없으면 빈 문자열.
 - source_ids: 그 뉴스의 근거가 된 묶음 번호들.
 JSON으로만 답해."""
@@ -214,6 +248,40 @@ def verify_script(data, news):
     return data
 
 
+FRESH_SCHEMA = {"type": "OBJECT", "properties": {"results": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
+    "story": {"type": "INTEGER"}, "fresh": {"type": "BOOLEAN"}, "reason": {"type": "STRING"}},
+    "required": ["story", "fresh"]}}}, "required": ["results"]}
+
+
+def check_freshness(data, news, today):
+    """날짜 검수: 어제 21시~오늘 아침에 새로 생긴 소식인지 따로 확인, 아니면 빼기"""
+    byid = {n["id"]: n for n in news}
+    w0, w1 = news_window(now_kst())
+    # 1) 근거 기사가 기간 안인지 코드로 확인
+    for s in data["stories"]:
+        s["source_ids"] = [i for i in s.get("source_ids", []) if i in byid]
+    data["stories"] = [s for s in data["stories"] if s["source_ids"]]
+    # 2) AI가 내용 기준으로 '며칠 전 일의 재탕'인지 확인
+    blocks = []
+    for si, s in enumerate(data["stories"]):
+        srcs = "\n".join(f"  · ({byid[i]['date']}) {t}" for i in s["source_ids"] for t in [byid[i]["title"]] + byid[i]["related"])
+        blocks.append(f"뉴스 {si}: {s['title'].replace(chr(10), ' ')} / " + " ".join(l["text"] for l in s["lines"]) + f"\n출처:\n{srcs}")
+    prompt = (f"오늘은 {today}. 아침 9시 뉴스에는 어제 저녁 {w0:%m월 %d일 %H시} ~ 오늘 아침 사이에 새로 일어났거나 새로 발표된 일만 넣어야 해.\n"
+              "각 뉴스가 그 기간에 새로 생긴 소식이면 fresh=true. 며칠 전에 이미 일어난 일(지난주 시상식·수상, 지난달 발표, 이미 보도된 사건)을 "
+              "다시 다룬 후속·회고·인터뷰·리뷰·정리 기사, 칼럼·사설·기획 기사면 fresh=false. 해외 발표는 한국 시각으로 어제 저녁~오늘 아침에 발표됐으면 true. 출처 제목에 '지난', '앞서', '최근 ~한' 같은 표현이 있거나 "
+              "날짜가 애매하면 fresh=false. reason에 짧게 이유.\n\n" + "\n\n".join(blocks) + "\n\nJSON으로만 답해.")
+    res = gemini([{"text": prompt}], FRESH_SCHEMA, temp=0, timeout=120, attempts=2, max_models=8)
+    stale = {r["story"] for r in res["results"] if not r.get("fresh", False)}
+    checked = {r["story"] for r in res["results"]}
+    for si, s in enumerate(data["stories"]):
+        if si in stale or si not in checked:
+            why = next((r.get("reason", "") for r in res["results"] if r["story"] == si), "검수 결과 없음")
+            log(f"  [날짜 검수] 제외: {s['title'].replace(chr(10), ' ')} ({why})")
+    data["stories"] = [s for si, s in enumerate(data["stories"]) if si in checked and si not in stale]
+    log(f"[날짜 검수] 남은 뉴스 {len(data['stories'])}개")
+    return data
+
+
 def fallback_script(news):
     """Gemini를 못 쓸 때: 기사 제목만으로 안전한 대본"""
     stories = []
@@ -239,7 +307,7 @@ def fallback_script(news):
 IMG_SCHEMA = {"type": "OBJECT", "properties": {"ok": {"type": "ARRAY", "items": {"type": "INTEGER"}}}, "required": ["ok"]}
 
 
-VET_DEADLINE = None   # 이 시각이 지나면 사진 검수를 멈추고 이모지 장면 사용
+VET_DEADLINE = None   # 이 시각이 지나면 사진 검수를 멈추고 분야별 실사 사진 사용
 _last_vet = [0.0]
 _vet_fail = [0]
 
@@ -249,7 +317,7 @@ def vet_images(sentence, cands):
     if not cands or not os.environ.get("GEMINI_API_KEY"):
         return []
     if VET_DEADLINE and now_kst() > VET_DEADLINE:
-        log("  사진 검수 마감 시간 지남 → 이모지 장면 사용")
+        log("  사진 검수 마감 시간 지남 → 분야별 실사 사진 사용")
         return []
     if _vet_fail[0] >= 8:  # 연속 실패가 많으면 오늘은 사진 검수 중단
         return []
@@ -273,7 +341,7 @@ def vet_images(sentence, cands):
         return ok
     except Exception as e:
         _vet_fail[0] += 1
-        log("  사진 검수 실패 → 이 장면은 이모지:", str(e)[:80])
+        log("  사진 검수 실패 → 같은 뉴스 사진·분야별 실사 사진 사용:", str(e)[:80])
         return []
 
 
@@ -311,11 +379,11 @@ def pick_images(line, tag, n, scene_tag=""):
 # ───────────────────────── 4. 영상 만들기 ─────────────────────────
 def build_scenes(data, today_label):
     scenes = [{"tag": "아침 뉴스", "title": f"{today_label}\n핵심만 빠르게",
-               "lines": [{"text": f"좋은 아침이에요! {today_label}, 꼭 알아야 할 뉴스 빠르게 정리해 드릴게요.",
+               "lines": [{"text": f"{today_label} 아침 뉴스예요.",
                           "image_queries": ["Seoul skyline", "Seoul skyline morning"], "emojis": ["☀️", "📰", "☕"]}]}]
     for s in data["stories"]:
         scenes.append({"tag": s["tag"], "title": s["title"].replace("\\n", "\n"), "lines": s["lines"]})
-    end = [{"text": "오늘 아침 뉴스는 여기까지예요. 좋은 하루 보내세요!", "image_queries": ["sunrise Seoul", "sunrise city"],
+    end = [{"text": "오늘 뉴스는 여기까지예요. 좋은 하루 보내세요!", "image_queries": ["sunrise Seoul", "sunrise city"],
             "emojis": ["👋", "😊", "💖"]}]
     if data.get("weather", "").strip():
         end.insert(0, {"text": data["weather"].strip(), "image_queries": ["clouds sky", "rain umbrella street"],
@@ -328,10 +396,11 @@ def build_scenes(data, today_label):
 
 def make_video(scenes, date_label):
     shutil.rmtree(WORK, ignore_errors=True); os.makedirs(WORK)
-    RP.DATE = RA.DATE = date_label
+    RP.DATE = date_label
     RP.used.clear()
     n_story = len(scenes) - 2
-    line_clips, stats = [], {"photo": 0, "emoji": 0}
+    line_clips, stats = [], {"photo": 0}
+    _stock_used.clear()
     for si, scene in enumerate(scenes):
         log(f"== [{si + 1}/{len(scenes)}] {scene['title'].replace(chr(10), ' ')}")
         # 1) 문장마다 음성과 사진 먼저 준비
@@ -348,8 +417,11 @@ def make_video(scenes, date_label):
             n = max(1, round(dur / 3.0))
             photos = pick_images(line, tag, n, scene["tag"]) if line.get("image_queries") is not None else []
             prep.append((li, line, tag, voice, dur, n, photos))
-        # 2) 사진이 없는 문장은 같은 뉴스의 다른 문장 사진을 나눠 씀 (이모지는 최후 수단)
+        # 2) 사진이 없는 문장은 같은 뉴스의 다른 문장 사진을 나눠 씀 (그래도 없으면 분야별 실사 사진)
         pool = [p for x in prep for p in x[6]]
+        if not pool:  # 검수 통과 사진이 하나도 없으면 미리 검수해 둔 분야별 실사 사진 (애니메이션은 절대 안 씀)
+            pool = stock_photos(scene["tag"], max(2, sum(x[5] for x in prep)))
+            log(f"   분야별 실사 사진 {len(pool)}장 사용 ({scene['tag']})")
         scene["_photos"] = list(pool)  # 카드뉴스·표지에도 같은 사진 사용
         for li, line, tag, voice, dur, n, photos in prep:
             if not photos and pool:
@@ -359,15 +431,11 @@ def make_video(scenes, date_label):
             for k in range(n):
                 seg = f"{WORK}/seg_{tag}_{k}.mp4"
                 d = dur / n
-                if photos:
-                    src, credit = photos[k % len(photos)]
-                    ov = f"{WORK}/hdr_{tag}_{k}.png"
-                    RP.header_png(scene, si, n_story, credit, ov)
-                    RP.bg_clip(src, d, ov, seg)
-                    stats["photo"] += 1
-                else:  # 맞는 사진이 없으면 움직이는 이모지 장면
-                    emo_segment(scene, si, n_story, line.get("emojis") or ["📰", "🗞️", "📢"], k, d, seg)
-                    stats["emoji"] += 1
+                src, credit = photos[k % len(photos)]
+                ov = f"{WORK}/hdr_{tag}_{k}.png"
+                RP.header_png(scene, si, n_story, credit, ov)
+                RP.bg_clip(src, d, ov, seg)
+                stats["photo"] += 1
                 segs.append(seg)
             bg = f"{WORK}/bg_{tag}.mp4"
             RP.concat(segs, bg)
@@ -379,25 +447,27 @@ def make_video(scenes, date_label):
     RP.run(["-i", f"{WORK}/joined.mp4", "-c:v", "libx264", "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", "30",
             "-b:v", "4M", "-maxrate", "5M", "-bufsize", "10M", "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "128k",
             "-movflags", "+faststart", final])
-    log(f"[영상] 완료 {RP.duration(final):.1f}초 (사진 장면 {stats['photo']}, 이모지 장면 {stats['emoji']})")
+    log(f"[영상] 완료 {RP.duration(final):.1f}초 (실사 사진 장면 {stats['photo']}, 애니메이션 0)")
     return final
 
 
-def emo_segment(scene, si, n_story, emojis, k, d, path):
-    from PIL import Image as _I
-    ov = f"{WORK}/hdr_emo_{si}.png"
-    if not os.path.exists(ov):
-        RP.header_png(scene, si, n_story, "Noto Emoji (Google, CC BY 4.0)", ov)
-    header = _I.open(ov).convert("RGBA")
-    vis = emojis[k % len(emojis):] + emojis[:k % len(emojis)]
-    frames = int(round(d * RA.FPS))
-    p = subprocess.Popen([RA.FF, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{RA.W}x{RA.H}",
-                          "-r", str(RA.FPS), "-i", "-", "-frames:v", str(frames), "-c:v", "libx264", "-preset", "veryfast",
-                          "-crf", "20", "-pix_fmt", "yuv420p", path], stdin=subprocess.PIPE)
-    for f in range(frames):
-        t = f / RA.FPS
-        p.stdin.write(RA.draw_frame(scene["theme"], vis[:3], t, t + k * 2.0, header, None).tobytes())
-    p.stdin.close(); p.wait()
+STOCK_DIR = "stock"
+_stock_used = set()
+
+
+def stock_photos(tag, n):
+    """미리 사람이 검수한 분야별 실사 사진 (stock/stock.json). 같은 영상 안에서는 겹치지 않게, 날마다 다른 순서"""
+    import random as _r
+    lib = json.load(open(f"{STOCK_DIR}/stock.json", encoding="utf-8"))
+    cands = lib.get(tag) or lib["아침 뉴스"]
+    rnd = _r.Random(f"{now_kst():%Y%m%d}{tag}")
+    order = cands[:]; rnd.shuffle(order)
+    fresh = [c for c in order if c["file"] not in _stock_used] or order
+    out = []
+    for c in fresh[:n]:
+        _stock_used.add(c["file"])
+        out.append((f"{STOCK_DIR}/{c['file']}", c["credit"]))
+    return out
 
 
 def add_subs_and_voice(text, bg, voice, dur, out, tag):
@@ -696,13 +766,21 @@ def main():
     global VET_DEADLINE
     hh, mm = map(int, a.at.split(":"))
     post_at = start.replace(hour=hh, minute=mm, second=0, microsecond=0)
-    # 게시 40분 전까지는 영상이 완성되도록: 사진 검수는 (게시 70분 전) 또는 (시작 후 60분) 중 빠른 때까지만
-    # GitHub 예약 실행은 40~50분 늦게 시작하기도 해서, 시작 시각이 아니라 게시 시각 기준으로 넉넉히
-    VET_DEADLINE = post_at - dt.timedelta(minutes=30) \
+    # 사진 검수는 게시 20분 전까지만 (그 뒤엔 미리 검수한 분야별 실사 사진으로 바로 채움)
+    VET_DEADLINE = post_at - dt.timedelta(minutes=20) \
         if (not a.dry_run and not a.now and post_at > start) else start + dt.timedelta(minutes=60)
 
     if not a.dry_run and not a.prepare_only and not a.force and all(posted_today().values()):
         log("오늘 릴스·카드뉴스 모두 이미 게시됨 → 종료"); return
+
+    # 예약 실행은 일찍(06시) 시작해 GitHub 지연에 대비하고, 뉴스 수집은 당일 아침 뉴스가 쌓인 07:20에
+    collect_at = post_at - dt.timedelta(minutes=100)
+    if not a.dry_run and not a.now and not a.prepare_only and now_kst() < collect_at:
+        log(f"[대기] 아침 뉴스가 쌓이도록 {collect_at:%H:%M}까지 기다렸다가 수집")
+        while now_kst() < collect_at:
+            time.sleep(30)
+        if all(posted_today().values()):
+            log("오늘 릴스·카드뉴스 모두 이미 게시됨 → 종료"); return
 
     saved = f"script_{start:%Y%m%d}.json"
     if a.reuse_script and os.path.exists(saved):
@@ -719,6 +797,7 @@ def main():
         try:
             d = write_script(news, today_label)
             d = verify_script(d, news)
+            d = check_freshness(d, news, today_label)
             if len(d["stories"]) < 3:
                 raise RuntimeError("검수 후 뉴스가 너무 적음")
             data = d
@@ -733,11 +812,11 @@ def main():
     scenes = build_scenes(data, today_label)
     video = make_video(scenes, date_label)
     problems = qa_video(video)
-    if problems:  # 한 번 다시 만들어 보고, 그래도 문제면 사진 없이(이모지만) 만들기
-        log("점검 실패 → 이모지 장면으로 다시 제작")
+    if problems:  # 한 번 다시 만들어 보고: 검색 사진 대신 미리 골라 둔 분야별 실사 사진만으로
+        log("점검 실패 → 분야별 실사 사진으로 다시 제작")
         for sc in scenes:
             for l in sc["lines"]:
-                l["image_queries"] = None  # None = 사진 없이
+                l["image_queries"] = None  # None = 검색 안 함 → 분야별 실사 사진
         video = make_video(scenes, date_label)
         problems = qa_video(video)
         if problems:
