@@ -1,0 +1,44 @@
+시작 2026-12-02 08:35:25 KST, dry_run=False
+[수집] 뉴스 묶음 25개
+  사용할 Gemini 모델 순서: ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash']
+  Gemini 오류(gemini-3.8-flash): 503
+  Gemini 재시도(gemini-3.8-flash, 2): The read operation timed out
+  Gemini 오류(gemini-3.7-flash): 503
+  Gemini 오류(gemini-3.7-flash): 503
+[대본] 뉴스 6개 작성
+  Gemini 오류(gemini-3.8-flash): 503
+  Gemini 재시도(gemini-3.8-flash, 2): The read operation timed out
+  Gemini 재시도(gemini-3.7-flash, 1): The read operation timed out
+[검수] 문제 문장 0개 처리, 남은 뉴스 6개
+== [1/8] 12월 2일 수요일 핵심만 빠르게
+   사진 작업 마감 시간 지남
+== [2/8] 조희대 탄핵 추진 판사들 대응 논의
+   사진 작업 마감 시간 지남
+   사진 작업 마감 시간 지남
+== [3/8] 북중 정상 만남 국경 교역 확대
+   사진 작업 마감 시간 지남
+   사진 작업 마감 시간 지남
+== [4/8] 고금리 부담 완화 민생 대책 주문
+   사진 작업 마감 시간 지남
+   사진 작업 마감 시간 지남
+== [5/8] 미 관세 조치 대응 민관합동 TF 개최
+   사진 작업 마감 시간 지남
+   사진 작업 마감 시간 지남
+== [6/8] AI 노래 1위 등극 가요계 기준 논란
+   사진 작업 마감 시간 지남
+   사진 작업 마감 시간 지남
+== [7/8] 영화 가능한 사랑 전도연 여우주연상
+   사진 작업 마감 시간 지남
+   사진 작업 마감 시간 지남
+== [8/8] 오늘 하루도 좋은 하루 보내세요
+   사진 작업 마감 시간 지남
+   사진 작업 마감 시간 지남
+[영상] 완료 70.9초 (사진 장면 0, 이모지 장면 28)
+[점검] 길이 70.9초, 용량 34.9MB, 문제 0개 []
+[표지·카드] 릴스 표지 1장, 카드뉴스 10장
+[업로드] 공개 주소(GitHub Pages) 12개: https://jay0504-blip.github.io/news9am/news_20261202_084827.mp4
+[인스타] 게시 준비 완료: 17878184232661444
+[인스타] 카드뉴스 게시 준비 완료 (10장): 17878184523661444
+[대기] 09:00:00까지 9.3분 기다림
+[게시 완료] https://www.instagram.com/reel/DgbMofAhPnH/ (09:00:09)
+[게시 완료] https://www.instagram.com/p/DgbMy3uDUgv/ (09:00:15)

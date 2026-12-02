@@ -1,0 +1,203 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        1
+      ],
+      "tag": "법원",
+      "title": "조희대 탄핵 추진\n판사들 대응 논의",
+      "lines": [
+        {
+          "text": "대법원장 탄핵안 추진에 대해 전국 법원 판사들이 강경한 대응을 논의하고 있대요.",
+          "image_queries": [
+            "Supreme Court of Korea",
+            "gavel scale of justice"
+          ],
+          "emojis": [
+            "⚖️",
+            "🏛️",
+            "📜"
+          ]
+        },
+        {
+          "text": "국제법관협회도 판결을 이유로 한 탄핵에 큰 충격을 표명하며 논란이 이어지고 있어요.",
+          "image_queries": [
+            "courtroom interior",
+            "law books library"
+          ],
+          "emojis": [
+            "⚖️",
+            "📢",
+            "🏛️"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        0
+      ],
+      "tag": "안보",
+      "title": "북중 정상 만남\n국경 교역 확대",
+      "lines": [
+        {
+          "text": "북한과 중국 정상이 6개월 만에 만나 양국의 확고한 지지와 협력을 재확인했대요.",
+          "image_queries": [
+            "Yalu River bridge",
+            "China North Korea border bridge"
+          ],
+          "emojis": [
+            "🤝",
+            "🌐",
+            "🌉"
+          ]
+        },
+        {
+          "text": "이번 만남에서는 비핵화 언급 없이 국경 인프라와 교역 확대를 중점적으로 강조했어요.",
+          "image_queries": [
+            "cargo trucks border point",
+            "trade port logistics"
+          ],
+          "emojis": [
+            "🚛",
+            "📦",
+            "📈"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        8
+      ],
+      "tag": "경제",
+      "title": "고금리 부담 완화\n민생 대책 주문",
+      "lines": [
+        {
+          "text": "정부가 고금리로 인한 국민들의 생활비 부담을 줄이기 위한 대책 마련에 나섰어요.",
+          "image_queries": [
+            "Bank of Korea building",
+            "Korean Won banknotes"
+          ],
+          "emojis": [
+            "💳",
+            "📉",
+            "🛒"
+          ]
+        },
+        {
+          "text": "성장의 온기를 함께 누릴 수 있도록 양극화 해소와 민생 안정 대책을 강조했대요.",
+          "image_queries": [
+            "shopping cart supermarket",
+            "calculator receipt finance"
+          ],
+          "emojis": [
+            "📊",
+            "💵",
+            "🤝"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        17
+      ],
+      "tag": "경제",
+      "title": "미 관세 조치 대응\n민관합동 TF 개최",
+      "lines": [
+        {
+          "text": "미국의 과잉생산 관세 조치에 대응하기 위해 정부와 기업이 민관합동 회의를 열었어요.",
+          "image_queries": [
+            "cargo container ship",
+            "port terminal harbor"
+          ],
+          "emojis": [
+            "🚢",
+            "📦",
+            "📊"
+          ]
+        },
+        {
+          "text": "한국 기업에 적용될 관세율을 낮추고 피해를 최소화하는 데 집중할 방침이에요.",
+          "image_queries": [
+            "manufacturing factory line",
+            "shipping containers dock"
+          ],
+          "emojis": [
+            "🏭",
+            "📉",
+            "🛡️"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        23
+      ],
+      "tag": "IT",
+      "title": "AI 노래 1위 등극\n가요계 기준 논란",
+      "lines": [
+        {
+          "text": "인공지능이 만든 노래가 음악방송 1위를 차지하면서 가요계에 큰 화제가 되고 있어요.",
+          "image_queries": [
+            "artificial intelligence music synth",
+            "microphone broadcasting studio"
+          ],
+          "emojis": [
+            "🤖",
+            "🎵",
+            "📻"
+          ]
+        },
+        {
+          "text": "방송사 측은 특정 음원을 무작정 제외할 수 없어 합리적인 기준을 고민 중이라고 밝혔어요.",
+          "image_queries": [
+            "audio mixing console studio",
+            "sound wave graphic display"
+          ],
+          "emojis": [
+            "🎶",
+            "🎙️",
+            "💡"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        22
+      ],
+      "tag": "사회",
+      "title": "영화 가능한 사랑\n전도연 여우주연상",
+      "lines": [
+        {
+          "text": "영화 '가능한 사랑'이 미국 뉴욕비평가협회상에서 2관왕을 차지하는 쾌거를 이뤘어요.",
+          "image_queries": [
+            "film camera trophy",
+            "red carpet theater"
+          ],
+          "emojis": [
+            "🎬",
+            "🏆",
+            "✨"
+          ]
+        },
+        {
+          "text": "배우 전도연 씨가 아시아 최초로 여우주연상을 받으며 오스카 레이스에 기대감을 높였어요.",
+          "image_queries": [
+            "cinema projector spotlight",
+            "award trophy gold"
+          ],
+          "emojis": [
+            "⭐",
+            "📽️",
+            "🎉"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "전국적으로 일교차가 크고 포근하다가, 밤부터 수도권과 중부지방에 비가 시작될 전망이에요."
+}
