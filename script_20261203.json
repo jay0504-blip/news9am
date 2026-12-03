@@ -1,0 +1,144 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        1
+      ],
+      "tag": "경제",
+      "title": "사상 최대 825조\n내년 예산안 통과",
+      "lines": [
+        {
+          "text": "국회가 내년도 예산안을 처리했어요.",
+          "image_queries": [
+            "National Assembly building South Korea",
+            "Korean won currency"
+          ]
+        },
+        {
+          "text": "역대 최대 규모인 825조 원이래요.",
+          "image_queries": [
+            "South Korea parliament",
+            "budget financial document"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        11
+      ],
+      "tag": "경제",
+      "title": "종부세 실거주\n공제 14억으로",
+      "lines": [
+        {
+          "text": "실거주 1주택자의 종합부동산세 공제 금액이 늘었어요.",
+          "image_queries": [
+            "apartment complex Seoul",
+            "modern residential buildings"
+          ]
+        },
+        {
+          "text": "기존 12억 원에서 14억 원으로 조정되었어요.",
+          "image_queries": [
+            "real estate sign",
+            "housing market building"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        12
+      ],
+      "tag": "경제",
+      "title": "외환보유액 증가\n4년 7개월만 최고",
+      "lines": [
+        {
+          "text": "우리나라의 외환보유액이 두 달째 늘어났어요.",
+          "image_queries": [
+            "Bank of Korea building",
+            "foreign currency exchange"
+          ]
+        },
+        {
+          "text": "4년 7개월 만에 가장 높은 수준을 기록했어요.",
+          "image_queries": [
+            "financial graph growth",
+            "bank exterior"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        23
+      ],
+      "tag": "사건사고",
+      "title": "여의도 파크원 빌딩\n지하 흡연장 화재",
+      "lines": [
+        {
+          "text": "서울 여의도 파크원 건물 지하 흡연장에서 불이 났어요.",
+          "image_queries": [
+            "skyscraper building Seoul",
+            "fire station emergency vehicle"
+          ]
+        },
+        {
+          "text": "다행히 인명피해는 발생하지 않았다고 해요.",
+          "image_queries": [
+            "modern glass skyscraper",
+            "city rescue scene"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        9
+      ],
+      "tag": "경제",
+      "title": "뉴욕증시 혼조\n엔비디아 하락 영향",
+      "lines": [
+        {
+          "text": "뉴욕증시가 AI 관련주 약세로 혼조세를 보였어요.",
+          "image_queries": [
+            "Wall Street sign New York",
+            "stock market board"
+          ]
+        },
+        {
+          "text": "엔비디아 주가가 하락하며 지수에 영향을 미쳤어요.",
+          "image_queries": [
+            "computer microchip semiconductor",
+            "technology stock chart"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        5,
+        6
+      ],
+      "tag": "국제",
+      "title": "우크라이나 공습\n확전 우려 커져",
+      "lines": [
+        {
+          "text": "러시아의 공습으로 키이우 등 우크라이나 곳곳에 피해가 발생했어요.",
+          "image_queries": [
+            "damaged building war",
+            "smoke in city skyline"
+          ]
+        },
+        {
+          "text": "미국 국무장관은 나토 지역으로 전쟁이 번질 위험을 경고했어요.",
+          "image_queries": [
+            "military defense map",
+            "international relations meeting"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": ""
+}
