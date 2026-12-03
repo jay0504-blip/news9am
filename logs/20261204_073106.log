@@ -1,0 +1,11 @@
+시작 2026-12-04 07:29:58 KST, dry_run=False
+  피드 실패: rss?hl=ko&gl=KR&ceid=KR:ko HTTP Error 503: Service Unavailable
+  피드 실패: NATION?hl=ko&gl=KR&ceid=KR:ko HTTP Error 503: Service Unavailable
+  피드 실패: WORLD?hl=ko&gl=KR&ceid=KR:ko HTTP Error 503: Service Unavailable
+  피드 실패: BUSINESS?hl=ko&gl=KR&ceid=KR:k HTTP Error 503: Service Unavailable
+  피드 실패: TECHNOLOGY?hl=ko&gl=KR&ceid=KR HTTP Error 503: Service Unavailable
+  피드 실패: SCIENCE?hl=ko&gl=KR&ceid=KR:ko HTTP Error 503: Service Unavailable
+  피드 실패: ENTERTAINMENT?hl=ko&gl=KR&ceid HTTP Error 503: Service Unavailable
+  피드 실패: SPORTS?hl=ko&gl=KR&ceid=KR:ko HTTP Error 503: Service Unavailable
+  피드 실패: HEALTH?hl=ko&gl=KR&ceid=KR:ko HTTP Error 503: Service Unavailable
+[수집] 12/03 21:00~12/04 07:29 사이 뉴스 0개 (기간 밖 0개 제외)
