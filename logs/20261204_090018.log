@@ -1,0 +1,69 @@
+시작 2026-12-04 08:19:19 KST, dry_run=False
+  피드 실패: NATION?hl=ko&gl=KR&ceid=KR:ko HTTP Error 429: Too Many Requests
+[수집] 12/03 21:00~12/04 08:19 사이 뉴스 30개 (기간 밖 331개 제외)
+  사용할 Gemini 모델 순서: ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash']
+  Gemini 재시도(gemini-3.8-flash, 1): The read operation timed out
+  Gemini 오류(gemini-3.8-flash): 503
+  Gemini 오류(gemini-3.7-flash): 503
+  Gemini 오류(gemini-3.7-flash): 503
+[대본] 뉴스 6개 작성
+  Gemini 오류(gemini-3.8-flash): 503
+  Gemini 재시도(gemini-3.8-flash, 2): The read operation timed out
+  Gemini 오류(gemini-3.7-flash): 503
+  Gemini 오류(gemini-3.7-flash): 503
+[검수] 문제 문장 0개 처리, 남은 뉴스 6개
+  Gemini 오류(gemini-3.8-flash): 503
+  Gemini 오류(gemini-3.8-flash): 503
+  Gemini 오류(gemini-3.7-flash): 503
+  Gemini 오류(gemini-3.7-flash): 503
+  Gemini 재시도(gemini-3.6-flash, 1): The read operation timed out
+  Gemini 오류(gemini-3.6-flash): 503
+  Gemini 오류(gemini-3.5-flash): 503
+[날짜 검수] 남은 뉴스 6개
+== [1/8] 12월 4일 금요일 핵심만 빠르게
+   사진 후보 5 → 통과 0 → 사용 0
+   분야별 실사 사진 2장 사용 (아침 뉴스)
+   [0_0] 같은 뉴스의 사진 재사용 1장
+== [2/8] 비트코인 5만달러 급락 AI 암호 해독 공포
+   사진 후보 5 → 통과 0 → 사용 0
+   사진 후보 5 → 통과 1 → 사용 1
+   [1_0] 같은 뉴스의 사진 재사용 1장
+== [3/8] 젠슨 황 공식 인정 중국 밀반입 인정했다
+   사진 후보 5 → 통과 4 → 사용 2
+   사진 후보 5 → 통과 4 → 사용 2
+== [4/8] 엔화 4개월 만에 최저 미일 외환 공조 재확인
+  Gemini 오류(gemini-3.5-flash-lite): 503
+   사진 후보 5 → 통과 1 → 사용 1
+  Gemini 오류(gemini-3.5-flash-lite): 503
+   사진 후보 5 → 통과 4 → 사용 2
+== [5/8] AI 커닝 세무사 수석 구속영장 기각됐다
+   사진 후보 5 → 통과 3 → 사용 2
+   사진 후보 5 → 통과 0 → 사용 0
+   [4_1] 같은 뉴스의 사진 재사용 2장
+== [6/8] 김정은 방중 마무리 오늘 새벽 귀국했다
+   사진 후보 5 → 통과 0 → 사용 0
+   사진 작업 마감 시간 지남
+   분야별 실사 사진 4장 사용 (안보)
+   [5_0] 같은 뉴스의 사진 재사용 2장
+   [5_1] 같은 뉴스의 사진 재사용 2장
+== [7/8] 러·우 평화 협상 난항 미국 '러 진정성 없다'
+   사진 작업 마감 시간 지남
+   사진 작업 마감 시간 지남
+   분야별 실사 사진 4장 사용 (국제)
+   [6_0] 같은 뉴스의 사진 재사용 2장
+   [6_1] 같은 뉴스의 사진 재사용 2장
+== [8/8] 오늘 하루도 좋은 하루 보내세요
+   사진 작업 마감 시간 지남
+   사진 작업 마감 시간 지남
+   분야별 실사 사진 3장 사용 (날씨)
+   [7_0] 같은 뉴스의 사진 재사용 2장
+   [7_1] 같은 뉴스의 사진 재사용 1장
+[영상] 완료 68.0초 (실사 사진 장면 26, 애니메이션 0)
+[점검] 길이 68.0초, 용량 34.0MB, 문제 0개 []
+[표지·카드] 릴스 표지 1장, 카드뉴스 10장
+[업로드] 공개 주소(GitHub Pages) 12개: https://jay0504-blip.github.io/news9am/news_20261204_084213.mp4
+[인스타] 게시 준비 완료: 17878724475661444
+[인스타] 카드뉴스 게시 준비 완료 (10장): 17878724766661444
+[대기] 09:00:00까지 15.1분 기다림
+[게시 완료] https://www.instagram.com/reel/DggVhBmqjl_/ (09:00:12)
+[게시 완료] https://www.instagram.com/p/DggVtckGrrF/ (09:00:18)

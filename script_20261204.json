@@ -1,0 +1,144 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        9,
+        28
+      ],
+      "tag": "경제",
+      "title": "비트코인 5만달러 급락\nAI 암호 해독 공포",
+      "lines": [
+        {
+          "text": "미국 당국이 AI 발 암호 체계 위협에 보안 강화를 경고했어요.",
+          "image_queries": [
+            "bitcoin cryptocurrency",
+            "cyber security concept"
+          ]
+        },
+        {
+          "text": "이 소식에 가상화폐 시장이 얼어붙으며 비트코인이 5만 달러 선까지 급락했습니다.",
+          "image_queries": [
+            "financial stock market graph",
+            "cryptocurrency trading"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        8
+      ],
+      "tag": "IT",
+      "title": "젠슨 황 공식 인정\n중국 밀반입 인정했다",
+      "lines": [
+        {
+          "text": "엔비디아의 젠슨 황 CEO가 공개 석상에서 칩의 중국 밀반입 사실을 인정했어요.",
+          "image_queries": [
+            "Nvidia headquarters",
+            "semiconductor microchip"
+          ]
+        },
+        {
+          "text": "미국 의회 청문회에서 회계 조사와 수출 규제 회피 의혹을 두고 추궁을 받았습니다.",
+          "image_queries": [
+            "United States Capitol",
+            "hearing room congress"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        27
+      ],
+      "tag": "경제",
+      "title": "엔화 4개월 만에 최저\n미일 외환 공조 재확인",
+      "lines": [
+        {
+          "text": "엔화 환율이 4개월 만에 최저 수준으로 떨어지며 저평가 우려가 커졌어요.",
+          "image_queries": [
+            "Japanese yen banknote",
+            "Tokyo financial district"
+          ]
+        },
+        {
+          "text": "미국과 일본 재무 당국은 엔화 가치 과도 낙폭이 바람직하지 않다며 공조를 재확인했습니다.",
+          "image_queries": [
+            "Bank of Japan building",
+            "US Treasury Department"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        3
+      ],
+      "tag": "사회",
+      "title": "AI 커닝 세무사 수석\n구속영장 기각됐다",
+      "lines": [
+        {
+          "text": "세무사 시험에서 AI 부정행위로 수석 합격한 뒤 자수한 남성의 구속영장이 기각됐어요.",
+          "image_queries": [
+            "court house building",
+            "artificial intelligence concept"
+          ]
+        },
+        {
+          "text": "법원은 혐의를 인정하고 자수한 점 등을 보아 증거인멸 염려가 적다고 판단했습니다.",
+          "image_queries": [
+            "gavel courtroom justice",
+            "examination desk paper"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        21
+      ],
+      "tag": "안보",
+      "title": "김정은 방중 마무리\n오늘 새벽 귀국했다",
+      "lines": [
+        {
+          "text": "김정은 북한 국무위원장이 중국 국빈 방문 일정을 마치고 오늘 새벽 귀국했어요.",
+          "image_queries": [
+            "Pyongyang train station",
+            "Great Hall of the People Beijing"
+          ]
+        },
+        {
+          "text": "북중 정상회담에서 비핵화 언급이 사라져 대응책에 대한 관심이 모이고 있습니다.",
+          "image_queries": [
+            "diplomatic summit table",
+            "China North Korea border"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        7
+      ],
+      "tag": "국제",
+      "title": "러·우 평화 협상 난항\n미국 '러 진정성 없다'",
+      "lines": [
+        {
+          "text": "미국 국무장관이 러시아가 우크라이나와의 평화 협상에 진지하지 않다고 지적했어요.",
+          "image_queries": [
+            "diplomacy meeting room",
+            "United States Department of State"
+          ]
+        },
+        {
+          "text": "러시아 미사일이 인접국까지 피해를 주면서 나토 내부에서도 논란이 일고 있습니다.",
+          "image_queries": [
+            "NATO headquarters Brussels",
+            "missile defence system"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "오늘 전국이 대체로 맑은 가운데 낮 최고기온이 19도까지 올라 일교차가 크게 나타나겠어요."
+}
