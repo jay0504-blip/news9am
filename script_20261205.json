@@ -1,0 +1,120 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        0
+      ],
+      "tag": "법원",
+      "title": "전국 법원장들\n탄핵 강력 반대",
+      "lines": [
+        {
+          "text": "전국 법원장들이 모여 재판의 독립을 침해하는 부당한 탄핵에 단호히 반대한다는 입장을 냈어요.",
+          "image_queries": [
+            "Supreme Court of Korea",
+            "courtroom gavel"
+          ]
+        },
+        {
+          "text": "회의 막판에 '단호히'라는 표현을 추가하며 이견 없이 한목소리를 냈다고 해요.",
+          "image_queries": [
+            "court building",
+            "Lady Justice statue"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        9
+      ],
+      "tag": "경제",
+      "title": "비트코인 폭락\n5만달러선 위태",
+      "lines": [
+        {
+          "text": "가상자산 시장에 투매가 이어지면서 비트코인이 2년여 만에 최저 수준으로 떨어졌어요.",
+          "image_queries": [
+            "Bitcoin coin",
+            "cryptocurrency market graph"
+          ]
+        },
+        {
+          "text": "인공지능의 암호 해독 위협 등에 대한 공포가 번지며 5만 달러 선마저 위태로워졌대요.",
+          "image_queries": [
+            "financial stock market board",
+            "digital currency concept"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        10
+      ],
+      "tag": "경제",
+      "title": "SK하이닉스\n美 공장 계획 철회",
+      "lines": [
+        {
+          "text": "SK하이닉스가 미국 뉴욕주에 짓기로 했던 약 60조 원 규모의 낸드플래시 공장 계획을 철회했어요.",
+          "image_queries": [
+            "semiconductor wafer factory",
+            "microchip production"
+          ]
+        },
+        {
+          "text": "대규모 투자 철회 소식이 전해지면서 미국 주식예탁증서(ADR) 주가도 7%대 하락세를 보였대요.",
+          "image_queries": [
+            "stock market graph down",
+            "semiconductor silicon"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        11
+      ],
+      "tag": "경제",
+      "title": "美 일자리 깜짝 감소\n고용시장 급랭",
+      "lines": [
+        {
+          "text": "미국의 11월 일자리가 6천 개 감소하며 시장의 증가 예상을 완전히 뒤집었어요.",
+          "image_queries": [
+            "United States Department of Labor",
+            "employment office"
+          ]
+        },
+        {
+          "text": "고용 시장이 급격히 얼어붙으면서 기준금리 인상에 대한 전망도 크게 약화되었대요.",
+          "image_queries": [
+            "Federal Reserve building",
+            "US dollar banknotes"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        7
+      ],
+      "tag": "사회",
+      "title": "농어촌 기본소득\n36개 군으로 확대",
+      "lines": [
+        {
+          "text": "정부가 농어촌 기본소득 대상 지역을 기존 17개 군에서 36개 군으로 대폭 늘리기로 했어요.",
+          "image_queries": [
+            "rural village Korea",
+            "rice paddy field"
+          ]
+        },
+        {
+          "text": "선정된 지역의 주민들은 1인당 매달 15만 원씩 지급받게 된다고 해요.",
+          "image_queries": [
+            "Korean won banknotes",
+            "farming countryside"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "12월 첫 주말인 오늘은 전국에 비가 내리며 강원과 제주 산지 등에는 최고 120㎜가 넘는 겨울 장대비가 쏟아지겠어요."
+}
