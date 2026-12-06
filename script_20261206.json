@@ -1,0 +1,123 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        0,
+        19,
+        20,
+        22
+      ],
+      "tag": "사회",
+      "title": "12월 역대급 폭우\n전국 강풍 비바람",
+      "lines": [
+        {
+          "text": "어젯밤 수도권과 제주, 울릉도 등에 이례적인 겨울 폭우가 쏟아졌어요.",
+          "image_queries": [
+            "heavy rain street seoul",
+            "storm rain korea"
+          ]
+        },
+        {
+          "text": "12월 일 강수량 최고 기록을 갈아치우며 항공기 결항과 침수 피해가 잇따랐대요.",
+          "image_queries": [
+            "flooded street car",
+            "stormy weather rain"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        4
+      ],
+      "tag": "국제",
+      "title": "호르무즈 F-16 추락\n미·이란 진실 공방",
+      "lines": [
+        {
+          "text": "중동 호르무즈 해협 인근에서 미군 F-16 전투기 1대가 추락했어요.",
+          "image_queries": [
+            "F-16 fighter jet",
+            "aircraft flight ocean"
+          ]
+        },
+        {
+          "text": "조종사는 구조됐지만, 이란군의 미군 오인 사격 주장과 격추설 등이 제기되고 있어요.",
+          "image_queries": [
+            "strait of hormuz",
+            "military jet sea"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        5
+      ],
+      "tag": "국제",
+      "title": "미군 81년 만에\n총기난사범 총살형",
+      "lines": [
+        {
+          "text": "미군 기지에서 총기를 난사해 13명을 숨지게 한 범인에게 사형이 집행됐어요.",
+          "image_queries": [
+            "us military base gate",
+            "courthouse usa"
+          ]
+        },
+        {
+          "text": "미군에서 사형이 집행된 건 무려 81년 만에 처음 일어난 일이에요.",
+          "image_queries": [
+            "military police usa",
+            "gavel justice"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        29
+      ],
+      "tag": "국제",
+      "title": "백악관 대변인에\n마이클 왈츠 지명",
+      "lines": [
+        {
+          "text": "트럼프 전 대통령이 새 백악관 대변인으로 마이클 왈츠 주유엔대사를 지명했어요.",
+          "image_queries": [
+            "White House briefing room",
+            "White House exterior"
+          ]
+        },
+        {
+          "text": "특수부대 출신인 왈츠 대사는 지난 경질 이후 7개월 만에 다시 복귀하게 됐대요.",
+          "image_queries": [
+            "united nations headquarters",
+            "capitol hill building"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        12
+      ],
+      "tag": "연예",
+      "title": "‘가능한 사랑’\n크리틱스초이스 후보",
+      "lines": [
+        {
+          "text": "영화 ‘가능한 사랑’이 미국 크리틱스 초이스 3개 부문 후보에 올랐어요.",
+          "image_queries": [
+            "critics choice awards red carpet",
+            "movie theater cinema"
+          ]
+        },
+        {
+          "text": "주연을 맡은 전도연 배우도 여우주연상 후보에 오르며 오스카 레이스에 청신호가 켜졌대요.",
+          "image_queries": [
+            "film trophy award",
+            "film festival red carpet"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "오늘 전국에 거센 비바람이 이어지겠고, 낮 최고기온은 20도 안팎까지 올라 포근하겠어요."
+}
