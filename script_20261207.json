@@ -1,0 +1,143 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        2
+      ],
+      "tag": "국제",
+      "title": "이스라엘 새 정부\n네타냐후 퇴진 임박",
+      "lines": [
+        {
+          "text": "이스라엘 야권 지도자 아이젠코트가 연정 구성에 성공해 소수 정부를 공식 선언했어요.",
+          "image_queries": [
+            "Knesset building Jerusalem",
+            "Jerusalem government building"
+          ]
+        },
+        {
+          "text": "이로써 장장 19년간 권좌를 지켜온 네타냐후 총리의 실각이 눈앞으로 다가왔대요.",
+          "image_queries": [
+            "Israel parliament hall",
+            "State of Israel flag"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        8
+      ],
+      "tag": "국제",
+      "title": "사우디 수도 랜드마크\n후티 드론에 피격",
+      "lines": [
+        {
+          "text": "사우디아라비아 수도 리야드의 유명 고층 건물 파이살리아 타워가 후티 반군 드론에 피격됐어요.",
+          "image_queries": [
+            "Al Faisaliah Tower Riyadh",
+            "Riyadh city skyline"
+          ]
+        },
+        {
+          "text": "예멘 후티 반군이 홍해 항구와 리야드를 동시 타격하면서 중동 지역 충돌이 격화되고 있대요.",
+          "image_queries": [
+            "drone wreckage debris",
+            "Saudi Arabia capital aerial"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        18
+      ],
+      "tag": "IT",
+      "title": "유튜브 AI 음원\n수익 정산 제외",
+      "lines": [
+        {
+          "text": "유튜브가 인공지능으로만 제작된 순수 AI 음악을 구독 수익 배분 대상에서 제외하기로 했어요.",
+          "image_queries": [
+            "YouTube headquarters San Bruno",
+            "music production mixer"
+          ]
+        },
+        {
+          "text": "유튜브는 보컬 모방 탐지 기술도 도입할 방침이래요.",
+          "image_queries": [
+            "digital sound wave audio",
+            "recording studio microphone"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        21
+      ],
+      "tag": "국제",
+      "title": "코로나 새 변이 확산\n북미 지역 비상",
+      "lines": [
+        {
+          "text": "북미 지역에서 전염력이 매우 강한 코로나19 새 변이 '페리조브'가 급속도로 확산하고 있어요.",
+          "image_queries": [
+            "coronavirus structure microscope",
+            "medical laboratory test tubes"
+          ]
+        },
+        {
+          "text": "두 달 사이에 바이러스 검출 비중이 열 배에 육박하고 있대요.",
+          "image_queries": [
+            "hospital emergency entrance",
+            "protective face mask"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        27
+      ],
+      "tag": "사회",
+      "title": "유수지에 세제 무단 투기\n물고기 1만 마리 폐사",
+      "lines": [
+        {
+          "text": "충북 충주시의 한 산업단지 유수지에서 물고기 약 1만 마리가 집단 폐사하는 사건이 발생했어요.",
+          "image_queries": [
+            "industrial drainage channel",
+            "dead fish in water"
+          ]
+        },
+        {
+          "text": "조사 결과 철거업체가 우수로에 세제 260리터를 몰래 쏟아버린 탓으로 확인돼 긴급 방제가 진행됐대요.",
+          "image_queries": [
+            "water pollution inspection",
+            "chemical drum container"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        1
+      ],
+      "tag": "법원",
+      "title": "대법원장 탄핵 추진\n판사들 잇단 회의",
+      "lines": [
+        {
+          "text": "조희대 대법원장 탄핵 발의를 앞두고 판사회의가 열리는 등 입법·사법 간 긴장이 고조되고 있어요.",
+          "image_queries": [
+            "Seoul Central District Court",
+            "Supreme Court of Korea"
+          ]
+        },
+        {
+          "text": "전국 법원장들의 반대 성명에 이어 서울중앙지법 부장판사와 단독판사들도 오늘 연쇄 회의를 연대요.",
+          "image_queries": [
+            "empty courtroom benches",
+            "judge gavel on bench"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "절기 대설인 오늘도 전국 곳곳에 눈 대신 겨울 비가 내리겠고, 이번 비는 10일까지 이어질 전망이에요."
+}

@@ -1,0 +1,52 @@
+시작 2026-12-07 06:35:34 KST, dry_run=False
+[대기] 아침 뉴스가 쌓이도록 07:20까지 기다렸다가 수집
+[수집] 12/06 21:00~12/07 07:20 사이 뉴스 30개 (기간 밖 358개 제외)
+  사용할 Gemini 모델 순서: ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash']
+  Gemini 재시도(gemini-3.8-flash, 1): The read operation timed out
+  Gemini 재시도(gemini-3.8-flash, 2): The read operation timed out
+  Gemini 재시도(gemini-3.7-flash, 1): The read operation timed out
+[대본] 뉴스 7개 작성
+  Gemini 오류(gemini-3.8-flash): 503
+  [검수] 수정: 인간 창작자를 보호하기 위해 보컬 모방 탐지 기술도 적극 도입해 악용을 막을 방침이래요. → 유튜브는 보컬 모방 탐지 기술도 도입할 방침이래요.
+  [검수] 수정: 두 달 사이에 바이러스 검출 비중이 약 열 배나 치솟으면서 방역 당국이 긴장하고 있대요. → 두 달 사이에 바이러스 검출 비중이 열 배에 육박하고 있대요.
+  [검수] 수정: 야권의 조희대 대법원장 탄핵 추진에 맞서 사법부 내부의 반발과 긴장감이 최고조에 달했어요. → 조희대 대법원장 탄핵 발의를 앞두고 판사회의가 열리는 등 입법·사법 간 긴장이 고조되고 있어요.
+[검수] 문제 문장 3개 처리, 남은 뉴스 7개
+  [날짜 검수] 제외: 암호체계 무력화 우려 비트코인 가격 급락 (사흘 만에, 일주일 새 폭락 등 기존 하락세 및 시장 동향을 다룬 분석 기사)
+[날짜 검수] 남은 뉴스 6개
+== [1/8] 12월 7일 월요일 핵심만 빠르게
+   사진 후보 5 → 통과 5 → 사용 1
+== [2/8] 이스라엘 새 정부 네타냐후 퇴진 임박
+   사진 후보 5 → 통과 4 → 사용 2
+   사진 후보 5 → 통과 0 → 사용 0
+   [1_1] 같은 뉴스의 사진 재사용 2장
+== [3/8] 사우디 수도 랜드마크 후티 드론에 피격
+   사진 후보 5 → 통과 4 → 사용 2
+   사진 후보 5 → 통과 1 → 사용 1
+== [4/8] 유튜브 AI 음원 수익 정산 제외
+   사진 후보 5 → 통과 5 → 사용 2
+   사진 후보 5 → 통과 2 → 사용 1
+== [5/8] 코로나 새 변이 확산 북미 지역 비상
+   사진 후보 5 → 통과 1 → 사용 1
+   사진 후보 5 → 통과 5 → 사용 1
+== [6/8] 유수지에 세제 무단 투기 물고기 1만 마리 폐사
+   사진 후보 5 → 통과 4 → 사용 2
+   사진 후보 5 → 통과 2 → 사용 2
+== [7/8] 대법원장 탄핵 추진 판사들 잇단 회의
+   사진 후보 5 → 통과 1 → 사용 1
+   사진 후보 5 → 통과 1 → 사용 1
+== [8/8] 오늘 하루도 좋은 하루 보내세요
+   사진 후보 5 → 통과 5 → 사용 2
+   사진 후보 5 → 통과 3 → 사용 1
+[영상] 완료 72.0초 (실사 사진 장면 26, 애니메이션 0)
+[점검] 길이 72.0초, 용량 35.7MB, 문제 0개 []
+[표지·카드] 릴스 표지 1장, 카드뉴스 10장
+[업로드] 공개 주소(GitHub Pages) 12개: https://jay0504-blip.github.io/news9am/news_20261207_073608.mp4
+[인스타] 게시 준비 완료: 17879559516661444
+[인스타] 카드뉴스 게시 준비 완료 (10장): 17879559789661444
+[대기] 09:00:00까지 81.3분 기다림
+[게시 완료] https://www.instagram.com/reel/Dgn8VfvhBpz/ (09:00:12)
+  게시 재시도 1: 인스타 API 403: {"error":{"message":"Application request limit reached","code":4,"type":"OAuthException","error_subcode":2207051,"is_transient":false,"error_user_msg":"Instagram은 커뮤니티를 보호하기 위해 특정 활동을 제한합니다. 이 조치가 실수라고 생각하는 경우 저희에게 알려주세요.","error_user_title":"행동이 차단되었습니다","fbtrace_id":"AaYK4zfQokhKf0pYyrPU5hw"}}
+  게시 재시도 2: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"AYhygf6_IJRFGEJMGv6SZOg"}}
+  게시 재시도 3: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"A-3DcuSkjdPsNuNoU8NK3aF"}}
+  게시 재시도 4: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"A2fEuj2_MhjnUTAWbHUyDE5"}}
+  게시 재시도 5: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"AvnIBmcdszskDu_EhA7vGip"}}
