@@ -1,0 +1,146 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        9,
+        10
+      ],
+      "tag": "경제",
+      "title": "테슬라·스페이스X\n합병 끝내 결렬",
+      "lines": [
+        {
+          "text": "테슬라와 스페이스엑스의 초대형 합병 협상이 기업 가치 이견을 좁히지 못하고 결국 결렬됐대요.",
+          "image_queries": [
+            "Tesla electric car",
+            "SpaceX rocket launch"
+          ]
+        },
+        {
+          "text": "합병 무산 충격으로 테슬라 주가가 10% 급락하고 주요 기술주들이 흔들리며 나스닥 지수도 크게 떨어졌어요.",
+          "image_queries": [
+            "Wall Street Stock Exchange",
+            "stock market chart display"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        14
+      ],
+      "tag": "연예",
+      "title": "전도연 골든글로브\n여우주연상 후보",
+      "lines": [
+        {
+          "text": "영화 '가능한 사랑'이 미국 골든글로브 시상식에서 한국 작품 역대 최다인 4개 부문 후보에 올랐대요.",
+          "image_queries": [
+            "Golden Globe Awards red carpet",
+            "movie theater interior"
+          ]
+        },
+        {
+          "text": "주연을 맡은 배우 전도연 씨는 한국 배우 최초로 골든글로브 여우주연상 후보에 지명되는 새 역사를 썼어요.",
+          "image_queries": [
+            "film trophy award",
+            "cinema camera"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        4,
+        22,
+        24
+      ],
+      "tag": "사건사고",
+      "title": "한겨울 기습 폭우\n저수지 제방 유실",
+      "lines": [
+        {
+          "text": "경북 영덕과 포항 등에 한겨울 이례적으로 100mm가 넘는 기습 폭우가 쏟아졌어요.",
+          "image_queries": [
+            "reservoir dam",
+            "heavy rain road"
+          ]
+        },
+        {
+          "text": "영덕 회동저수지 제방 일부가 유실되고 하천이 차오르면서 주민 100여 명이 긴급 대피하는 소동이 벌어졌대요.",
+          "image_queries": [
+            "river flooding bridge",
+            "emergency flood barrier"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        6
+      ],
+      "tag": "국제",
+      "title": "트럼프 \"셧다운 땐\n해외 미군 철수\"",
+      "lines": [
+        {
+          "text": "도널드 트럼프 전 대통령이 연방정부 셧다운이 발생하면 해외 주둔 미군을 철수하겠다고 경고했어요.",
+          "image_queries": [
+            "United States Capitol dome",
+            "military base fence"
+          ]
+        },
+        {
+          "text": "예산안 합의 시한을 앞두고 셧다운 강행 시 아시아와 유럽에 있는 미군을 이동시킬 수 있다며 민주당을 강하게 압박했대요.",
+          "image_queries": [
+            "White House building",
+            "military aircraft"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        26
+      ],
+      "tag": "생활",
+      "title": "식당 일회용 물티슈\n세균 3280배 검출",
+      "lines": [
+        {
+          "text": "서울 시내 음식점에 납품된 일회용 물티슈에서 기준치의 최대 3280배에 달하는 세균이 검출됐대요.",
+          "image_queries": [
+            "wet wipe pack",
+            "restaurant table"
+          ]
+        },
+        {
+          "text": "서울시는 위생 기준을 위반한 물티슈 제조업소 4곳을 입건했대요.",
+          "image_queries": [
+            "laboratory petri dish",
+            "Seoul city hall building"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        19
+      ],
+      "tag": "사회",
+      "title": "코로나 새 변이\n국내서도 첫 확인",
+      "lines": [
+        {
+          "text": "북미 지역에서 전염력이 매우 강한 코로나19 새 변이 바이러스 '페리조브'가 빠르게 확산 중이래요.",
+          "image_queries": [
+            "coronavirus microscopic 3d",
+            "hospital entrance"
+          ]
+        },
+        {
+          "text": "국내에서도 감염 사례가 1건 확인됐는데, 방역 당국은 기존 백신과 치료제가 여전히 효과를 보인다고 전했어요.",
+          "image_queries": [
+            "syringe vaccine vial",
+            "protective face mask"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "대구와 경북 동해안 지역에는 한겨울 이례적인 100mm 안팎의 기습 폭우가 쏟아져 침수 피해가 잇따랐어요."
+}

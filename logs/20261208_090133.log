@@ -1,0 +1,50 @@
+시작 2026-12-08 06:47:17 KST, dry_run=False
+[대기] 아침 뉴스가 쌓이도록 07:20까지 기다렸다가 수집
+[수집] 12/07 21:00~12/08 07:20 사이 뉴스 30개 (기간 밖 364개 제외)
+  사용할 Gemini 모델 순서: ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash']
+  Gemini 재시도(gemini-3.8-flash, 1): The read operation timed out
+[대본] 뉴스 6개 작성
+  Gemini 오류(gemini-3.8-flash): 503
+  [검수] 수정: 서울시는 위생 기준을 심각하게 위반한 물티슈 제조업소 4곳을 형사 입건하고 부적합 제품을 전량 압류·폐기했어요. → 서울시는 위생 기준을 위반한 물티슈 제조업소 4곳을 입건했대요.
+[검수] 문제 문장 1개 처리, 남은 뉴스 6개
+  Gemini 재시도(gemini-3.8-flash, 1): The read operation timed out
+[날짜 검수] 남은 뉴스 6개
+== [1/8] 12월 8일 화요일 핵심만 빠르게
+   사진 후보 5 → 통과 5 → 사용 1
+== [2/8] 테슬라·스페이스X 합병 끝내 결렬
+   사진 후보 5 → 통과 5 → 사용 2
+   사진 후보 5 → 통과 4 → 사용 2
+== [3/8] 전도연 골든글로브 여우주연상 후보
+   사진 후보 5 → 통과 4 → 사용 2
+  Gemini 오류(gemini-3.5-flash-lite): 503
+   사진 후보 5 → 통과 2 → 사용 2
+== [4/8] 한겨울 기습 폭우 저수지 제방 유실
+   사진 후보 5 → 통과 0 → 사용 0
+   사진 후보 5 → 통과 5 → 사용 2
+   [3_0] 같은 뉴스의 사진 재사용 2장
+== [5/8] 트럼프 "셧다운 땐 해외 미군 철수"
+   사진 후보 5 → 통과 4 → 사용 2
+   사진 후보 5 → 통과 0 → 사용 0
+   [4_1] 같은 뉴스의 사진 재사용 2장
+== [6/8] 식당 일회용 물티슈 세균 3280배 검출
+   사진 후보 5 → 통과 2 → 사용 2
+   사진 후보 5 → 통과 1 → 사용 1
+== [7/8] 코로나 새 변이 국내서도 첫 확인
+   사진 후보 5 → 통과 5 → 사용 2
+   사진 후보 5 → 통과 2 → 사용 2
+== [8/8] 오늘 하루도 좋은 하루 보내세요
+   사진 후보 5 → 통과 5 → 사용 2
+   사진 후보 5 → 통과 3 → 사용 1
+[영상] 완료 79.3초 (실사 사진 장면 27, 애니메이션 0)
+[점검] 길이 79.3초, 용량 39.4MB, 문제 0개 []
+[표지·카드] 릴스 표지 1장, 카드뉴스 10장
+[업로드] 공개 주소(GitHub Pages) 12개: https://jay0504-blip.github.io/news9am/news_20261208_073438.mp4
+[인스타] 게시 준비 완료: 17879833158661444
+[인스타] 카드뉴스 게시 준비 완료 (10장): 17879833518661444
+[대기] 09:00:00까지 82.6분 기다림
+[게시 완료] https://www.instagram.com/reel/DgqhCBPBeOU/ (09:00:11)
+  게시 재시도 1: 인스타 API 403: {"error":{"message":"Application request limit reached","code":4,"type":"OAuthException","error_subcode":2207051,"is_transient":false,"error_user_msg":"Instagram은 커뮤니티를 보호하기 위해 특정 활동을 제한합니다. 이 조치가 실수라고 생각하는 경우 저희에게 알려주세요.","error_user_title":"행동이 차단되었습니다","fbtrace_id":"Axj-qyHQPIdUfrqA15qSsSJ"}}
+  게시 재시도 2: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"AJgGtUWB1Rt1m_wI9D9cmlK"}}
+  게시 재시도 3: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"A9nlGvswY1KHQ84NgkqpwpX"}}
+  게시 재시도 4: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"ATLTCerTrAQcUsr-SOYGEyc"}}
+  게시 재시도 5: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"ASzjbtAxjRU5X47Blsa9ITR"}}
