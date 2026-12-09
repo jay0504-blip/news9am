@@ -1,0 +1,143 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        13
+      ],
+      "tag": "생활",
+      "title": "수도권 철도 확충\n출퇴근 빨라진다",
+      "lines": [
+        {
+          "text": "수도권 출퇴근 시간을 줄이기 위해 김포 2호선과 남양주 6호선 연장이 추진돼요.",
+          "image_queries": [
+            "commuter train Seoul",
+            "subway railway track"
+          ]
+        },
+        {
+          "text": "광역철도를 확충해 권역별로 60분 생활권을 추진하겠다는 계획이에요.",
+          "image_queries": [
+            "train platform metro",
+            "transit map network"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        14
+      ],
+      "tag": "과학",
+      "title": "별 3억 개 찰칵\nNASA 새 망원경",
+      "lines": [
+        {
+          "text": "미국 항공우주국 나사가 차세대 우주망원경 로먼의 첫 관측 이미지를 공개했어요.",
+          "image_queries": [
+            "space telescope",
+            "deep space galaxy"
+          ]
+        },
+        {
+          "text": "기존 허블보다 시야각이 100배나 넓어 무려 3억 개의 별을 한 장에 담아냈대요.",
+          "image_queries": [
+            "nebula stars photography",
+            "astronomical observatory"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        11
+      ],
+      "tag": "경제",
+      "title": "저가 매수세 유입\n뉴욕증시 일제 반등",
+      "lines": [
+        {
+          "text": "뉴욕증시 3대 지수가 기술주 중심의 저가 매수세에 힘입어 일제히 상승 마감했어요.",
+          "image_queries": [
+            "Wall Street stock exchange",
+            "stock market board display"
+          ]
+        },
+        {
+          "text": "나스닥 지수가 0.8% 반등했지만 엔비디아 등 반도체 주목 종목은 하락세를 이어갔대요.",
+          "image_queries": [
+            "financial district trading floor",
+            "stock trading graph screen"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        2
+      ],
+      "tag": "국제",
+      "title": "美 셧다운 경고\n한국 영향 불가피?",
+      "lines": [
+        {
+          "text": "트럼프 당선인이 연방정부 셧다운 시 한국과 일본 등 동맹국 지원에도 영향이 갈 거라 경고했어요.",
+          "image_queries": [
+            "United States Capitol",
+            "White House exterior"
+          ]
+        },
+        {
+          "text": "미 의회 하원은 예산 공백을 막기 위해 내년 3월까지 시한을 늘리는 임시예산안을 마련했대요.",
+          "image_queries": [
+            "Washington DC Congress chamber",
+            "US Capitol dome"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        7
+      ],
+      "tag": "국제",
+      "title": "독일 극우정당 집권\n2차대전 후 처음",
+      "lines": [
+        {
+          "text": "독일의 극우 성향 정당인 독일대안당이 2차 세계대전 이후 처음으로 주정부 집권에 성공했어요.",
+          "image_queries": [
+            "Reichstag building Berlin",
+            "German federal parliament"
+          ]
+        },
+        {
+          "text": "극우 세력이 주정부를 장악하자 독일 내에서는 정당 해산 논의가 본격적으로 불붙고 있대요.",
+          "image_queries": [
+            "German parliament hall",
+            "Berlin city landscape"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        29
+      ],
+      "tag": "사건사고",
+      "title": "초등생이 부모 차로\n45km 무면허 질주",
+      "lines": [
+        {
+          "text": "만 12살 초등학생이 부모 차량을 몰래 끌고 나와 인천에서 수원까지 45km를 질주했어요.",
+          "image_queries": [
+            "police patrol car siren Korea",
+            "highway traffic night"
+          ]
+        },
+        {
+          "text": "신고를 받고 출동한 경찰에 붙잡혔대요.",
+          "image_queries": [
+            "police car flashing lights",
+            "traffic lane night asphalt"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "때아닌 12월 겨울 폭우로 지반 침하와 하천 범람 우려가 커졌으니 안전에 각별히 유의하세요."
+}
