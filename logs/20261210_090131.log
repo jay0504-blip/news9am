@@ -1,0 +1,47 @@
+시작 2026-12-10 06:54:55 KST, dry_run=False
+[대기] 아침 뉴스가 쌓이도록 07:20까지 기다렸다가 수집
+[수집] 12/09 21:00~12/10 07:20 사이 뉴스 30개 (기간 밖 373개 제외)
+  사용할 Gemini 모델 순서: ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash']
+  Gemini 오류(gemini-3.8-flash): 503
+[대본] 뉴스 6개 작성
+  [검수] 수정: 흉악 범죄 대응을 위해 가석방이 불가능한 무기형 도입도 함께 추진되면서 엄벌주의 논란도 일고 있어요. → 가석방이 불가능한 무기형 도입도 함께 추진되면서 엄벌주의 논란도 일고 있어요.
+  [검수] 수정: 북한이 39일 만에 단거리 탄도미사일을 발사해 우리 군과 미군이 상황을 파악하고 있어요. → 북한이 39일 만에 단거리 탄도미사일을 발사했어요.
+  [검수] 수정: 후티 반군은 랜드마크 건물을 포함한 5곳을 보복 타격했다고 주장하며 공격 수위를 높이고 있어요. → 후티 반군은 랜드마크 건물을 포함한 5곳을 보복 타격했다고 주장했어요.
+[검수] 문제 문장 3개 처리, 남은 뉴스 6개
+[날짜 검수] 남은 뉴스 6개
+== [1/8] 12월 10일 목요일 핵심만 빠르게
+   사진 후보 5 → 통과 5 → 사용 1
+== [2/8] 철도노사 잠정합의 오늘 열차 정상운행
+   사진 후보 5 → 통과 5 → 사용 2
+   사진 후보 5 → 통과 2 → 사용 2
+== [3/8] 미 연준 금리 인상 내년 추가 인상 시사
+   사진 후보 5 → 통과 3 → 사용 2
+   사진 후보 5 → 통과 2 → 사용 2
+== [4/8] 촉법소년 13세로 처벌 기준 낮춘다
+   사진 후보 5 → 통과 2 → 사용 2
+   사진 후보 5 → 통과 2 → 사용 2
+== [5/8] '제2우주센터' 고흥 건립 확정
+   사진 후보 5 → 통과 2 → 사용 2
+   사진 후보 5 → 통과 3 → 사용 2
+== [6/8] 북 미사일 도발 39일 만에 발사
+   사진 후보 5 → 통과 2 → 사용 1
+   사진 후보 5 → 통과 2 → 사용 2
+== [7/8] 사우디 빌딩 피격 예멘 반군 미사일
+   사진 후보 5 → 통과 5 → 사용 2
+   사진 후보 5 → 통과 4 → 사용 1
+== [8/8] 오늘 하루도 좋은 하루 보내세요
+   사진 후보 6 → 통과 1 → 사용 1
+   사진 후보 5 → 통과 5 → 사용 1
+[영상] 완료 78.2초 (실사 사진 장면 27, 애니메이션 0)
+[점검] 길이 78.2초, 용량 39.1MB, 문제 0개 []
+[표지·카드] 릴스 표지 1장, 카드뉴스 10장
+[업로드] 공개 주소(GitHub Pages) 12개: https://jay0504-blip.github.io/news9am/news_20261210_073043.mp4
+[인스타] 게시 준비 완료: 17880379890661444
+[인스타] 카드뉴스 게시 준비 완료 (10장): 17880380589661444
+[대기] 09:00:00까지 86.8분 기다림
+[게시 완료] https://www.instagram.com/reel/DgvqIkEIThl/ (09:00:10)
+  게시 재시도 1: 인스타 API 403: {"error":{"message":"Application request limit reached","code":4,"type":"OAuthException","error_subcode":2207051,"is_transient":false,"error_user_msg":"Instagram은 커뮤니티를 보호하기 위해 특정 활동을 제한합니다. 이 조치가 실수라고 생각하는 경우 저희에게 알려주세요.","error_user_title":"행동이 차단되었습니다","fbtrace_id":"A-AzKqnuDusj0rrzflIJg_V"}}
+  게시 재시도 2: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"AA3tYhW8yMqN4q4ILBRBJwK"}}
+  게시 재시도 3: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"AQp4sQADvZgfGlMmBjn6a-G"}}
+  게시 재시도 4: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"ACBN6RLK0t0f1nQ6CLM6rf7"}}
+  게시 재시도 5: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"AT-gOvTrqOfGS6Qh3CdKK8R"}}

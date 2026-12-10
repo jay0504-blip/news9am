@@ -1,0 +1,143 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        3
+      ],
+      "tag": "생활",
+      "title": "철도노사 잠정합의\n오늘 열차 정상운행",
+      "lines": [
+        {
+          "text": "철도노조가 총파업을 불과 9시간 앞두고 사측과 교섭 끝에 극적으로 잠정 합의에 도달했어요.",
+          "image_queries": [
+            "Korail train",
+            "railway platform"
+          ]
+        },
+        {
+          "text": "인력 충원 등 핵심 쟁점에서 양측이 한 발씩 양보하면서 오늘 모든 열차가 정상 운행돼요.",
+          "image_queries": [
+            "train station Seoul",
+            "passenger train"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        10
+      ],
+      "tag": "경제",
+      "title": "미 연준 금리 인상\n내년 추가 인상 시사",
+      "lines": [
+        {
+          "text": "미국 연방준비제도가 기준금리를 4.00에서 4.25%로 0.25%포인트 인상했어요.",
+          "image_queries": [
+            "Federal Reserve building",
+            "US dollar bills"
+          ]
+        },
+        {
+          "text": "만장일치로 인상이 결정됐으며, 연준은 인플레이션 경계를 위해 내년에도 두 차례 추가 인상을 시사했어요.",
+          "image_queries": [
+            "stock exchange trading floor",
+            "financial charts"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        2
+      ],
+      "tag": "사회",
+      "title": "촉법소년 13세로\n처벌 기준 낮춘다",
+      "lines": [
+        {
+          "text": "형사처벌을 받지 않는 형사미성년자인 촉법소년의 연령 기준을 만 14세에서 13세로 낮추는 방안이 추진돼요.",
+          "image_queries": [
+            "Supreme Court of Korea",
+            "courtroom gavel"
+          ]
+        },
+        {
+          "text": "가석방이 불가능한 무기형 도입도 함께 추진되면서 엄벌주의 논란도 일고 있어요.",
+          "image_queries": [
+            "prison bars",
+            "law books"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        5
+      ],
+      "tag": "과학",
+      "title": "'제2우주센터'\n고흥 건립 확정",
+      "lines": [
+        {
+          "text": "우리나라의 '제2우주센터' 건립 부지가 전남 고흥으로 최종 확정되었어요.",
+          "image_queries": [
+            "Naro Space Center",
+            "rocket launch pad"
+          ]
+        },
+        {
+          "text": "2034년 완공을 목표로 스페이스X처럼 쏘아 올린 뒤 다시 회수하는 재사용 로켓 발사장으로 활용될 계획이에요.",
+          "image_queries": [
+            "space rocket launch",
+            "satellite in space"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        8
+      ],
+      "tag": "안보",
+      "title": "북 미사일 도발\n39일 만에 발사",
+      "lines": [
+        {
+          "text": "북한이 39일 만에 단거리 탄도미사일을 발사했어요.",
+          "image_queries": [
+            "military radar",
+            "South Korea military drill"
+          ]
+        },
+        {
+          "text": "미군 태평양사령부는 발사를 인지하고 동맹국과 긴밀히 협의 중이라며 방어 공약을 재확인했어요.",
+          "image_queries": [
+            "US Pacific Fleet",
+            "missile defense system"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        9
+      ],
+      "tag": "국제",
+      "title": "사우디 빌딩 피격\n예멘 반군 미사일",
+      "lines": [
+        {
+          "text": "예멘 후티 반군이 쏜 미사일 공격으로 사우디아라비아 수도 리야드의 고층 빌딩이 피격돼 13명이 다쳤어요.",
+          "image_queries": [
+            "Riyadh skyline",
+            "Kingdom Centre Riyadh"
+          ]
+        },
+        {
+          "text": "후티 반군은 랜드마크 건물을 포함한 5곳을 보복 타격했다고 주장했어요.",
+          "image_queries": [
+            "smoke over city",
+            "damaged building"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "오늘 전국에 비나 눈이 내리는 가운데 강원 산지에는 최고 40cm 안팎의 폭설과 대설특보가 내려졌으니 출근길 안전에 각별히 유의하세요."
+}
