@@ -1,0 +1,145 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        0,
+        29
+      ],
+      "tag": "국제",
+      "title": "네타냐후 실각\n새 총리 취임",
+      "lines": [
+        {
+          "text": "이스라엘에서 아이젠코트 연정이 의회 신임투표를 통과해 새 총리로 공식 취임했대요.",
+          "image_queries": [
+            "Knesset building Jerusalem",
+            "Israel flag"
+          ]
+        },
+        {
+          "text": "이로써 장장 19년간 이어진 네타냐후 총리의 집권이 완전히 막을 내렸다고 해요.",
+          "image_queries": [
+            "Jerusalem government building",
+            "Israel parliament"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        20
+      ],
+      "tag": "정치",
+      "title": "대법원장 탄핵안\n국회 첫 통과",
+      "lines": [
+        {
+          "text": "헌정사상 처음으로 국회에서 조희대 대법원장에 대한 탄핵소추안이 가결됐대요.",
+          "image_queries": [
+            "National Assembly of South Korea",
+            "Supreme Court of Korea"
+          ]
+        },
+        {
+          "text": "대법원은 천대엽 대법관의 권한대행 체제에 돌입했고, 최종 결정은 헌재로 넘어갔어요.",
+          "image_queries": [
+            "Supreme Court of Korea",
+            "Constitutional Court of Korea"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        11
+      ],
+      "tag": "경제",
+      "title": "미 소비자물가\n6달 만에 꺾여",
+      "lines": [
+        {
+          "text": "미국의 11월 소비자물가가 유가 하락 덕분에 전달보다 0.1% 하락했대요.",
+          "image_queries": [
+            "United States Department of Labor",
+            "supermarket shelves"
+          ]
+        },
+        {
+          "text": "지난 6월 이후 첫 내림세로, 물가 오름세가 진정되고 있다는 기대감이 커지고 있어요.",
+          "image_queries": [
+            "gas station pump price",
+            "Wall Street sign"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        4,
+        6
+      ],
+      "tag": "안보",
+      "title": "한미 비핵화 합의에\n북 탄도미사일",
+      "lines": [
+        {
+          "text": "한미가 핵협의그룹 회의에서 북한 비핵화 목표를 재확인하자 북한이 거세게 반발했어요.",
+          "image_queries": [
+            "The Pentagon building",
+            "Korean demilitarized zone"
+          ]
+        },
+        {
+          "text": "북한은 비핵화가 우리의 적이라며 동해상으로 극초음속 추정 탄도미사일을 발사했대요.",
+          "image_queries": [
+            "military radar antenna",
+            "Sea of Japan horizon"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        2
+      ],
+      "tag": "안보",
+      "title": "한미 핵잠수함\n협의 재개 합의",
+      "lines": [
+        {
+          "text": "위성락 안보실장이 미국을 방문해 핵잠수함과 핵연료 농축 협의를 신속히 재개하기로 합의했대요.",
+          "image_queries": [
+            "White House West Wing",
+            "submarine naval vessel"
+          ]
+        },
+        {
+          "text": "워싱턴에서 조만간 2차 실무회의를 열어 꽉 막혔던 안보 현안을 논의할 예정이에요.",
+          "image_queries": [
+            "Washington DC government building",
+            "nuclear power reactor"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        18
+      ],
+      "tag": "스포츠",
+      "title": "벤투 전 대표팀 감독\n전북 사령탑 복귀",
+      "lines": [
+        {
+          "text": "한국 축구대표팀을 이끌었던 파울루 벤투 감독이 4년 만에 K리그 전북 현대 감독으로 돌아온대요.",
+          "image_queries": [
+            "Jeonju World Cup Stadium",
+            "soccer ball goal net"
+          ]
+        },
+        {
+          "text": "대표팀을 이끌었던 그가 국내 프로 무대에서 어떤 클럽 지도력을 보일지 주목돼요.",
+          "image_queries": [
+            "soccer stadium floodlights",
+            "soccer tactics board"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "전국에 내리던 겨울비는 대부분 그쳤지만, 강원 산간에는 80cm 폭설이 쌓이고 아침 기온이 떨어져 빙판길 살얼음을 조심해야 해요."
+}
