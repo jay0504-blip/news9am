@@ -1,0 +1,144 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        24
+      ],
+      "tag": "국제",
+      "title": "세르비아 공장\n대형 연쇄 폭발",
+      "lines": [
+        {
+          "text": "세르비아의 한 폭약 제조 공장에서 새벽 시간 대규모 연쇄 폭발 사고가 발생했대요.",
+          "image_queries": [
+            "factory explosion smoke",
+            "chemical plant night"
+          ]
+        },
+        {
+          "text": "이번 폭발로 최소 11명이 숨지고 수백 명의 부상자가 발생했으며 사보타주 가능성도 조사 중이래요.",
+          "image_queries": [
+            "firefighters emergency scene",
+            "industrial disaster site"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        29
+      ],
+      "tag": "IT",
+      "title": "美 실업급여망\nAI 공격 마비",
+      "lines": [
+        {
+          "text": "미국 최소 17개 주의 실업급여 시스템이 대규모 인공지능 해킹 공격을 받아 마비됐대요.",
+          "image_queries": [
+            "server room data center",
+            "cyber security computer screen"
+          ]
+        },
+        {
+          "text": "메릴랜드주가 비상사태를 선포한 가운데 연방기관에 보안 강화를 지시하는 등 대응에 나섰대요.",
+          "image_queries": [
+            "network cable server rack",
+            "government building usa"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        2,
+        28
+      ],
+      "tag": "국제",
+      "title": "미중 정상 회담\nG20 만찬 논의",
+      "lines": [
+        {
+          "text": "미국 트럼프 대통령과 중국 시진핑 주석이 G20 마지막 날 만찬 회담을 가질 예정이래요.",
+          "image_queries": [
+            "G20 summit hall",
+            "banquet dining table setup"
+          ]
+        },
+        {
+          "text": "양국은 무역휴전 연장 등을 논의할 전망인데, 중국은 회담을 앞두고 미국산 수수를 대량 구매했대요.",
+          "image_queries": [
+            "cargo freight ship harbor",
+            "sorghum field harvest"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        25
+      ],
+      "tag": "정치",
+      "title": "李대통령 출국\nG20 정상회의",
+      "lines": [
+        {
+          "text": "이 대통령이 미국에서 열리는 G20 정상회의 참석 등을 위해 4박 7일 순방길에 올랐대요.",
+          "image_queries": [
+            "presidential aircraft airport",
+            "airplane departure runway"
+          ]
+        },
+        {
+          "text": "미국과 페루를 차례로 방문하며 안보 협상과 K방산 세일즈 외교를 적극 펼칠 예정이래요.",
+          "image_queries": [
+            "international summit conference room",
+            "military defense exhibition"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        7
+      ],
+      "tag": "안보",
+      "title": "예멘 충돌 격화\n빈살만 G20 불참",
+      "lines": [
+        {
+          "text": "후티 반군이 선박 나포에 보복한다며 예멘 아덴을 공격해 사우디와의 충돌이 크게 격화됐대요.",
+          "image_queries": [
+            "port of aden yemen",
+            "military naval vessel sea"
+          ]
+        },
+        {
+          "text": "사우디 빈살만 왕세자는 자국 안보 상황을 직접 챙기기 위해 G20 참석을 전격 취소했대요.",
+          "image_queries": [
+            "riyadh kingdom centre tower",
+            "desert military defense"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        9
+      ],
+      "tag": "과학",
+      "title": "로먼 우주망원경\n첫 우주사진 공개",
+      "lines": [
+        {
+          "text": "NASA의 로먼 우주망원경이 수억 개의 별을 한 번에 포착한 첫 번째 관측 이미지를 공개했대요.",
+          "image_queries": [
+            "deep space stars galaxy",
+            "space telescope rendering"
+          ]
+        },
+        {
+          "text": "단 9시간의 관측만으로 수백만 개 별들을 선명하게 담아내며 우주 관측의 새 지평을 열었대요.",
+          "image_queries": [
+            "night sky telescope observatory",
+            "nebula star field"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "남부 지방과 동해안에 비나 눈이 내리고, 특히 강원 산지에는 최대 30cm의 큰 눈이 쏟아질 예정이에요."
+}
