@@ -1,0 +1,98 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        3
+      ],
+      "tag": "국제",
+      "title": "세르비아 화약공장\n대형 폭발 참사",
+      "lines": [
+        {
+          "text": "세르비아의 한 폭약 공장에서 대형 폭발 사고가 일어나 사상자가 천여 명 넘게 발생했어요.",
+          "image_queries": [
+            "Serbia emergency response",
+            "explosives factory building"
+          ]
+        },
+        {
+          "text": "사망자가 10여 명으로 늘어난 가운데 세르비아 정부는 국가안보회의를 소집하고 국가 애도 기간을 선포했어요.",
+          "image_queries": [
+            "Belgrade government building",
+            "fire truck emergency sirens"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        2,
+        25
+      ],
+      "tag": "국제",
+      "title": "트럼프 당선인\n\"이 대통령 만날 것\"",
+      "lines": [
+        {
+          "text": "도널드 트럼프 미국 대통령 당선인이 이재명 대통령과 만날 것이라며 좋은 관계라고 밝혔어요.",
+          "image_queries": [
+            "G20 summit venue",
+            "international diplomatic summit hall"
+          ]
+        },
+        {
+          "text": "이 대통령이 G20 정상회의 참석차 순방길에 오르면서 다자회의를 계기로 정상회담이 성사될지 주목돼요.",
+          "image_queries": [
+            "presidential plane tarmac",
+            "flags of South Korea and United States"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        6
+      ],
+      "tag": "경제",
+      "title": "美 무역대표부\n한국 반도체 정조준",
+      "lines": [
+        {
+          "text": "미국 무역대표부가 전임 정부가 한국 기업의 중국 내 칩 생산 확충을 방치했다고 강하게 비판했어요.",
+          "image_queries": [
+            "semiconductor wafer fab cleanroom",
+            "silicon wafer chips"
+          ]
+        },
+        {
+          "text": "중국산 부품 우회 수출 등을 거론하며 한국 기업에 대한 표적 관세 압박 수위를 높이고 있어요.",
+          "image_queries": [
+            "cargo shipping containers port",
+            "international trade freight"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        29
+      ],
+      "tag": "사건사고",
+      "title": "겨울 호우 울릉도\n산사태 주의보 발령",
+      "lines": [
+        {
+          "text": "경북 울릉도에 겨울철 이례적인 집중호우가 쏟아지며 산사태 주의보가 발령됐어요.",
+          "image_queries": [
+            "Ulleungdo coastal road",
+            "landslide mud barrier"
+          ]
+        },
+        {
+          "text": "낙석과 토사 유출로 섬 일주도로 일부 구간 통행이 전면 통제됐어요.",
+          "image_queries": [
+            "road closure detour sign",
+            "mountain slope erosion"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "강원 산지에 최대 40cm 이상의 폭설이 쏟아지고 전국 곳곳에 비나 눈이 내리겠어요."
+}
