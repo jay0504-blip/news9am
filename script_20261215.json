@@ -1,0 +1,144 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        4,
+        9
+      ],
+      "tag": "국제",
+      "title": "G20 개막\n미중·러 연쇄 충돌",
+      "lines": [
+        {
+          "text": "미국 마이애미에서 주요 20개국 정상회의가 막을 올렸대요.",
+          "image_queries": [
+            "Miami skyline",
+            "G20 summit hall"
+          ]
+        },
+        {
+          "text": "미국과 중국 정상이 관세를 두고 신경전을 벌이고, 푸틴 러시아 대통령도 대러 제재를 비판했어요.",
+          "image_queries": [
+            "shipping containers port",
+            "international conference room"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        8
+      ],
+      "tag": "국제",
+      "title": "중국 간쑤성 강진\n최소 62명 사망",
+      "lines": [
+        {
+          "text": "오늘 새벽 중국 간쑤성에서 강한 지진이 발생해 비상이 걸렸어요.",
+          "image_queries": [
+            "Gansu earthquake damage",
+            "earthquake rubble"
+          ]
+        },
+        {
+          "text": "지진에 취약한 낡은 흙벽돌 주택들이 무너지면서 최소 예순두 명이 숨졌다고 전해졌어요.",
+          "image_queries": [
+            "collapsed brick house",
+            "rescue team tent snow"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        11
+      ],
+      "tag": "IT",
+      "title": "전 국민 무료 AI\n'모두의 AI' 출격",
+      "lines": [
+        {
+          "text": "전화와 문자, 메신저와 TV로 쓸 수 있는 인공지능 비서 '모두의 AI'가 오늘 서비스를 개시했대요.",
+          "image_queries": [
+            "smartphone screen app",
+            "smart speaker"
+          ]
+        },
+        {
+          "text": "대신 전화를 걸어주거나 민원 안내, KTX 예매와 식당 예약까지 척척 도와준다고 해요.",
+          "image_queries": [
+            "KTX train",
+            "calendar reservation smartphone"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        12
+      ],
+      "tag": "경제",
+      "title": "뉴욕증시 일제 급락\nAI 데이터센터 불안",
+      "lines": [
+        {
+          "text": "간밤 뉴욕증시 3대 지수가 나란히 1퍼센트 넘게 떨어지며 마감했어요.",
+          "image_queries": [
+            "Wall street sign",
+            "stock market board red"
+          ]
+        },
+        {
+          "text": "인공지능 데이터센터 투자에 대한 경계감과 반도체, 금융주 약세가 하락세를 이끌었대요.",
+          "image_queries": [
+            "data center server room",
+            "New York Stock Exchange building"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        20
+      ],
+      "tag": "국제",
+      "title": "엘니뇨발 뎅기열\n페루 비상사태 선포",
+      "lines": [
+        {
+          "text": "엘니뇨 현상으로 남미 지역에 뎅기열이 급속히 번지고 있대요.",
+          "image_queries": [
+            "Aedes aegypti mosquito",
+            "mosquito fumigation"
+          ]
+        },
+        {
+          "text": "폭우와 감염 확산이 겹치면서 페루와 에콰도르 정부는 석 달간 비상사태를 선포했어요.",
+          "image_queries": [
+            "heavy rain flood street",
+            "hospital ward emergency"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        19
+      ],
+      "tag": "스포츠",
+      "title": "조규성 시즌 7호골\n미트윌란 4강 진출",
+      "lines": [
+        {
+          "text": "덴마크 미트윌란에서 뛰는 조규성 선수가 시즌 7호 결승골을 터뜨렸어요.",
+          "image_queries": [
+            "soccer stadium goal net",
+            "football match stadium"
+          ]
+        },
+        {
+          "text": "코펜하겐을 3대 0으로 꺾은 소속팀은 덴마크컵 4강 진출에 성공했대요.",
+          "image_queries": [
+            "soccer ball on grass",
+            "football players celebrating"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "눈이 채 녹기도 전에 무거운 습설과 한파가 이어질 수 있어 축사와 시설물 관리에 주의가 필요해요."
+}
