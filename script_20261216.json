@@ -1,0 +1,120 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        10
+      ],
+      "tag": "경제",
+      "title": "뉴욕증시 하락\n엔비디아 급락",
+      "lines": [
+        {
+          "text": "뉴욕증시가 추가 긴축에 대한 우려가 커지며 일제히 약세를 보였어요.",
+          "image_queries": [
+            "Wall Street stock exchange",
+            "New York Stock Exchange building"
+          ]
+        },
+        {
+          "text": "기술주 대표주인 엔비디아 주가는 고점 대비 크게 떨어지며 연중 최저치를 기록했대요.",
+          "image_queries": [
+            "semiconductor microchip silicon",
+            "NASDAQ market board"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        9
+      ],
+      "tag": "국제",
+      "title": "러-우크라\n최대 포로 교환",
+      "lines": [
+        {
+          "text": "러시아와 우크라이나가 전쟁 발발 이후 최대 규모의 포로 교환을 시작했어요.",
+          "image_queries": [
+            "military border crossing",
+            "Kremlin Moscow"
+          ]
+        },
+        {
+          "text": "첫날 양측이 각각 500명 이상을 송환했고 연말연초 임시 휴전도 합의되었대요.",
+          "image_queries": [
+            "Kyiv cityscape",
+            "military ceasefire flag"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        2
+      ],
+      "tag": "안보",
+      "title": "한미 국방 회담\n동맹 현대화 논의",
+      "lines": [
+        {
+          "text": "한미 국방장관이 회담을 갖고 동맹의 새로운 출발과 현대화 방안을 논의했어요.",
+          "image_queries": [
+            "The Pentagon building",
+            "Republic of Korea Ministry of National Defense"
+          ]
+        },
+        {
+          "text": "전시작전통제권 전환과 군함 해외 건조 등 양국 협력 문제도 함께 다뤄졌대요.",
+          "image_queries": [
+            "naval shipyard warship",
+            "military defense meeting hall"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        3
+      ],
+      "tag": "국제",
+      "title": "한중 정상 회동\n평화 공존 당부",
+      "lines": [
+        {
+          "text": "이 대통령이 G20 정상회의를 계기로 시진핑 중국 국가주석과 16분간 약식 회동을 가졌어요.",
+          "image_queries": [
+            "G20 summit conference hall",
+            "Great Hall of the People Beijing"
+          ]
+        },
+        {
+          "text": "이 자리에서 한반도 평화와 공존을 위해 중국 측이 건설적인 역할을 해달라고 당부했대요.",
+          "image_queries": [
+            "bilateral meeting flags",
+            "international diplomacy conference"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        19
+      ],
+      "tag": "연예",
+      "title": "영화 가능한 사랑\n오스카 예비후보",
+      "lines": [
+        {
+          "text": "이창동 감독의 신작 '가능한 사랑'이 미국 아카데미상 국제장편영화 부문 예비후보에 올랐어요.",
+          "image_queries": [
+            "Academy Awards red carpet",
+            "Dolby Theatre Los Angeles"
+          ]
+        },
+        {
+          "text": "주연 배우의 열연과 함께 한국 영화가 오스카 본상 최종 후보 진출에 한 걸음 다가섰대요.",
+          "image_queries": [
+            "film projector cinema",
+            "movie premiere theater"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "전국이 흐리고 곳곳에 비나 눈이 내리는 가운데 강원 산지에는 무거운 습설이 최대 10cm 더 내리겠어요."
+}
