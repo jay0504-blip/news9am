@@ -1,0 +1,146 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        12
+      ],
+      "tag": "경제",
+      "title": "아시아나 마지막 비행\n대한항공과 합병",
+      "lines": [
+        {
+          "text": "아시아나항공이 38년 만에 색동날개를 접고 마지막 비행을 마쳤대요.",
+          "image_queries": [
+            "Asiana Airlines aircraft",
+            "airplane cabin"
+          ]
+        },
+        {
+          "text": "대한항공과의 통합으로 항공기 232대를 갖춘 아태 최대 항공사가 첫발을 내디뎠어요.",
+          "image_queries": [
+            "Korean Air airplane",
+            "airport runway"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        13,
+        14
+      ],
+      "tag": "경제",
+      "title": "애플 반도체 동맹\n삼성·TSMC도 투자",
+      "lines": [
+        {
+          "text": "애플이 마이크론과 대규모 반도체 공급 계약을 맺으며 뉴욕 증시가 크게 올랐대요.",
+          "image_queries": [
+            "semiconductor wafer",
+            "computer microchip"
+          ]
+        },
+        {
+          "text": "삼성전자와 대만 TSMC도 미국 텍사스 반도체 시설 투자를 대폭 확대하기로 했어요.",
+          "image_queries": [
+            "semiconductor fabrication plant",
+            "electronic circuit board"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        2,
+        26
+      ],
+      "tag": "법원",
+      "title": "조희대 탄핵 반발\n현직 법원장 첫 사의",
+      "lines": [
+        {
+          "text": "조희대 대법원장 탄핵안 가결 후 서울북부지법원장이 첫 사의를 표명했대요.",
+          "image_queries": [
+            "Supreme Court of Korea",
+            "court gavel"
+          ]
+        },
+        {
+          "text": "법원 내부 반발이 번지는 가운데 21개국 148개 대학 유학생들도 시국선언에 나섰어요.",
+          "image_queries": [
+            "courtroom bench",
+            "university campus building"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        3,
+        27
+      ],
+      "tag": "안보",
+      "title": "한미 국방회담\n전작권 전환 논의",
+      "lines": [
+        {
+          "text": "한미 국방수장이 만나 전시작전통제권 전환 논의에 대한 공동발표문을 냈대요.",
+          "image_queries": [
+            "The Pentagon building",
+            "military headquarters"
+          ]
+        },
+        {
+          "text": "우리 측의 전환 제안에 미국은 추가 논의가 필요하다며 내년 초 진전을 기대한다고 밝혔어요.",
+          "image_queries": [
+            "national flags South Korea USA",
+            "conference hall"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        10
+      ],
+      "tag": "국제",
+      "title": "러·우 포로 교환\n1000명 고국으로",
+      "lines": [
+        {
+          "text": "러시아와 우크라이나가 벨라루스에서 각각 500명씩 총 1000명의 포로를 교환했대요.",
+          "image_queries": [
+            "prisoner exchange border",
+            "military bus"
+          ]
+        },
+        {
+          "text": "미국의 쿠슈너와 윗코프가 벨라루스를 방문해 양측의 포로 교환을 참관했어요.",
+          "image_queries": [
+            "Belarus border crossing",
+            "diplomatic delegation"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        28
+      ],
+      "tag": "사회",
+      "title": "기술유출 알린 교민\n중국서 8년형 선고",
+      "lines": [
+        {
+          "text": "중국에서 반간첩법 위반 혐의로 구금됐던 한국인 반도체 기술자에게 징역 8년이 선고됐대요.",
+          "image_queries": [
+            "courtroom bars",
+            "chinese courthouse"
+          ]
+        },
+        {
+          "text": "해당 기술자는 반도체 기술 유출 사실을 국정원에 알렸다가 구금 3년 만에 중형을 받았어요.",
+          "image_queries": [
+            "prison gate",
+            "electronic chip schematic"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "오후부터 눈과 비는 차차 그치겠지만 찬 바람이 불며 기온이 뚝 떨어져 쌀쌀해진대요."
+}
