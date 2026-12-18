@@ -1,0 +1,168 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        14
+      ],
+      "tag": "경제",
+      "title": "뉴욕증시 랠리\nAI 반도체 급등",
+      "lines": [
+        {
+          "text": "미국 뉴욕증시에서 AI 투자 낙관론이 다시 불붙으며 나스닥이 4.1% 급등 마감했어요.",
+          "image_queries": [
+            "New York Stock Exchange floor",
+            "Wall Street sign"
+          ]
+        },
+        {
+          "text": "필라델피아 반도체 지수는 9% 급등했고 엔비디아도 12% 폭등세를 기록했대요.",
+          "image_queries": [
+            "semiconductor wafer",
+            "stock market chart screen"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        15
+      ],
+      "tag": "국제",
+      "title": "미 의회 통과\n중국차 금지법",
+      "lines": [
+        {
+          "text": "미국 상원에 이어 하원에서도 중국산 자동차 판매를 금지하는 법안이 가결됐어요.",
+          "image_queries": [
+            "United States Capitol",
+            "United States House of Representatives"
+          ]
+        },
+        {
+          "text": "중국 측이 강력히 반발하는 가운데 법안 발효를 위한 대통령 서명 여부가 주목받고 있어요.",
+          "image_queries": [
+            "electric vehicle charging",
+            "car factory assembly line"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        9
+      ],
+      "tag": "국제",
+      "title": "트럼프 거부권\n미 의회가 무력화",
+      "lines": [
+        {
+          "text": "미 의회가 엡스타인 파일 공개 법안에 대한 트럼프 대통령의 거부권을 뒤집었어요.",
+          "image_queries": [
+            "United States Capitol dome",
+            "Capitol Hill Washington"
+          ]
+        },
+        {
+          "text": "상원과 하원에서 초당적으로 통과시키며 트럼프 2기 정부 첫 거부권 무력화 사례가 됐대요.",
+          "image_queries": [
+            "Senate chamber Washington",
+            "gavel in courtroom"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        11
+      ],
+      "tag": "국제",
+      "title": "호르무즈 긴장\n유조선 폭발 피격",
+      "lines": [
+        {
+          "text": "이란 혁명수비대가 호르무즈 해협에서 유조선이 폭발했다고 밝혔어요.",
+          "image_queries": [
+            "Strait of Hormuz",
+            "oil tanker ship"
+          ]
+        },
+        {
+          "text": "최근 며칠간 여러 척의 선박이 피격당하는 등 주요 원유 수송로의 군사적 긴장이 커지고 있어요.",
+          "image_queries": [
+            "cargo container ship sea",
+            "oil tanker sea"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        23
+      ],
+      "tag": "사건사고",
+      "title": "영등포 버스 돌진\n가속 페달 밟았다",
+      "lines": [
+        {
+          "text": "서울 영등포에서 일어난 시내버스 돌진 사고의 페달 블랙박스 영상이 확인됐어요.",
+          "image_queries": [
+            "city bus front",
+            "traffic light intersection"
+          ]
+        },
+        {
+          "text": "제동 장치가 안 들었다던 운전자 주장과 달리 충돌 순간 가속 페달을 밟은 모습이 찍혔대요.",
+          "image_queries": [
+            "police car siren",
+            "Seoul road intersection"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        1,
+        4,
+        22
+      ],
+      "tag": "사회",
+      "title": "탄핵소추 후폭풍\n법원·대학가 반발",
+      "lines": [
+        {
+          "text": "조희대 대법원장 탄핵소추안 통과 이후 법원과 대학가에서 거센 반발이 이어지고 있어요.",
+          "image_queries": [
+            "Supreme Court of Korea",
+            "Korea University campus"
+          ]
+        },
+        {
+          "text": "수원지법 판사들이 깊은 유감을 표명했고, 고려대 학생총회에서도 규탄 결의안이 가결됐대요.",
+          "image_queries": [
+            "law books library",
+            "courtroom gavel"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        28
+      ],
+      "tag": "사건사고",
+      "title": "트럭째 도난당한\n엔비디아 칩 회수",
+      "lines": [
+        {
+          "text": "미국 캘리포니아에서 트럭째 도난당했던 2억 달러 규모의 엔비디아 반도체 칩이 고속도로에서 회수됐어요.",
+          "image_queries": [
+            "interstate highway truck",
+            "police patrol car highway"
+          ]
+        },
+        {
+          "text": "우리 돈 2천700억 원이 넘는 핵심 반도체 화물로 경찰이 추격 끝에 찾아냈대요.",
+          "image_queries": [
+            "semiconductor processor",
+            "freight delivery truck"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "오늘 아침 기온이 영하권으로 뚝 떨어지고 찬바람까지 불어 체감온도가 매우 낮으니 옷차림 따뜻하게 하세요."
+}
