@@ -1,0 +1,202 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        23,
+        27,
+        28,
+        29,
+        31,
+        37
+      ],
+      "tag": "박스오피스",
+      "title": "어벤져스 둠스데이\n역대 오프닝 기록",
+      "lines": [
+        {
+          "text": "'어벤져스: 둠스데이'가 북미 개봉 첫날 1억 8000만 달러를 벌며 역대 최고 기록을 경신했대요.",
+          "image_queries": [
+            "IMAX theatre",
+            "movie theater screen"
+          ],
+          "people": [
+            "Anthony Russo",
+            "Joe Russo"
+          ]
+        },
+        {
+          "text": "국내에서도 '어벤져스: 둠스데이'가 개봉 4일 만에 220만 관객을 눈앞에 두었대요.",
+          "image_queries": [
+            "cinema box office",
+            "movie audience"
+          ],
+          "people": []
+        },
+        {
+          "text": "로튼 토마토 점수 40%대와 B 시네마스코어라는 혹평 속에서도 흥행 돌풍을 일으키고 있어요.",
+          "image_queries": [
+            "red carpet event",
+            "movie marquee"
+          ],
+          "people": []
+        }
+      ],
+      "films": [
+        "Avengers: Doomsday",
+        "Dune: Part Three"
+      ]
+    },
+    {
+      "source_ids": [
+        19,
+        21
+      ],
+      "tag": "캐스팅",
+      "title": "스칼렛 요한슨\n배트맨 2 합류 이유",
+      "lines": [
+        {
+          "text": "스칼렛 요한슨이 신작 '더 배트맨 Part II'에 합류하게 된 비하인드 스토리를 밝혔대요.",
+          "image_queries": [
+            "Warner Bros Studios",
+            "film set camera"
+          ],
+          "people": [
+            "Scarlett Johansson"
+          ]
+        },
+        {
+          "text": "평소 로버트 패틴슨과 함께 연기하길 원했고 맷 리브스 감독의 팬이라 직접 역할을 물었대요.",
+          "image_queries": [
+            "film studio lot",
+            "red carpet microphone"
+          ],
+          "people": [
+            "Robert Pattinson",
+            "Matt Reeves"
+          ]
+        },
+        {
+          "text": "스티븐 소더버그 감독이 연출을 이어받아 촬영하는 이번 신작은 2028년 2월 개봉 예정이에요.",
+          "image_queries": [
+            "movie production camera",
+            "film director chair"
+          ],
+          "people": [
+            "Steven Soderbergh"
+          ]
+        }
+      ],
+      "films": [
+        "The Batman Part II"
+      ]
+    },
+    {
+      "source_ids": [
+        5,
+        17
+      ],
+      "tag": "시상식",
+      "title": "한국영화제작가협회상\n암살자들 작품상",
+      "lines": [
+        {
+          "text": "한국영화제작가협회상에서 영화 '암살자(들)'가 작품상을 받았대요.",
+          "image_queries": [
+            "film award trophy",
+            "red carpet banner"
+          ],
+          "people": []
+        },
+        {
+          "text": "'가능한 사랑'이 한국영화제작가협회상 감독상을 받았대요.",
+          "image_queries": [
+            "award ceremony stage",
+            "press conference backdrop"
+          ],
+          "people": [
+            "Zo In-sung"
+          ]
+        }
+      ],
+      "films": []
+    },
+    {
+      "source_ids": [
+        20
+      ],
+      "tag": "캐스팅",
+      "title": "영 마지노 주연\nSF 스릴러 스타피시",
+      "lines": [
+        {
+          "text": "배우 영 마지노와 크리스토퍼 에클리스턴이 SF 스릴러 '스타피시' 주연으로 낙점됐대요.",
+          "image_queries": [
+            "movie camera film",
+            "acting scene set"
+          ],
+          "people": [
+            "Young Mazino",
+            "Christopher Eccleston"
+          ]
+        },
+        {
+          "text": "영국의 뇌 기억 전문가에게 자문을 받아 현실적인 인지 심리 개념을 작품에 녹여낸대요.",
+          "image_queries": [
+            "neuroscience laboratory",
+            "research consultant"
+          ],
+          "people": []
+        },
+        {
+          "text": "미카 그루네벨트 감독이 연출과 제작을 맡아 내년 봄 콜로라도에서 촬영을 시작할 예정이에요.",
+          "image_queries": [
+            "Colorado mountain landscape",
+            "film production crew"
+          ],
+          "people": []
+        }
+      ],
+      "films": [
+        "Starfish"
+      ]
+    },
+    {
+      "source_ids": [
+        38
+      ],
+      "tag": "개봉",
+      "title": "듄 3 베이징 행사\n갑작스러운 취소",
+      "lines": [
+        {
+          "text": "영화 '듄: 파트 3'의 중국 베이징 프리미어와 감독 참석 행사가 갑작스럽게 전격 취소됐대요.",
+          "image_queries": [
+            "Beijing movie theater",
+            "red carpet premiere"
+          ],
+          "people": [
+            "Denis Villeneuve"
+          ]
+        },
+        {
+          "text": "드니 빌뇌브 감독의 현지 방문과 3부작 마라톤 상영회가 계획되었으나 모두 차질을 빚었대요.",
+          "image_queries": [
+            "cinema screen hall",
+            "film director microphone"
+          ],
+          "people": [
+            "Denis Villeneuve"
+          ]
+        },
+        {
+          "text": "오는 12월 31일로 예정되었던 중국 전역 정식 개봉 여부마저 현재 불투명한 상황이에요.",
+          "image_queries": [
+            "movie poster billboard",
+            "cinema box office ticket"
+          ],
+          "people": []
+        }
+      ],
+      "films": [
+        "Dune: Part Three"
+      ]
+    }
+  ],
+  "weather": ""
+}
