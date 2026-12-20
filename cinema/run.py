@@ -58,6 +58,7 @@ TRUST = ("연합뉴스", "뉴시스", "뉴스1", "한겨레", "경향신문", "�
 # 새 소식이 아닌 글(리뷰·인터뷰·추천 목록·해설·칼럼)은 처음부터 제외
 NOT_NEWS = re.compile(r"\breview\b|interview|how to watch|explained|ending|best (movies|films)|read the screenplay|podcast|opinion|"
                       r"critic|quiz|ranked|where to stream|questions we have|talking points|performances|"
+                      r"\bsays\b|said:|\brecalls\b|reflects on|opens up|looks back|"
                       r"리뷰|인터뷰|칼럼|사설|추천|기고|평론|\[포토|화보|N초점|해석|결말|운세|편성표", re.I)
 
 
@@ -121,6 +122,10 @@ def read_body(url):
         return ""
 
 
+TALK = re.compile(r"(recent|new|an|exclusive|during (an?|his|her|their)) interview (with|on|for)|told (Variety|Deadline|THR|The Hollywood Reporter|IndieWire) in|"
+                  r"recently (explained|revealed|recalled|opened up|discussed|reflected)|on (a|the) (recent|latest) episode|appear(ed|ing|ance) on .{0,60}podcast", re.I)
+
+
 def add_bodies(items):
     from concurrent.futures import ThreadPoolExecutor
     todo = [x for x in items if x.get("link")]
@@ -128,6 +133,10 @@ def add_bodies(items):
         for x, b in zip(todo, ex.map(lambda x: read_body(x["link"]), todo)):
             if len(b) > 200:
                 x["related"] = [b]
+    talk = [x for x in todo if x["related"] and TALK.search(x["related"][0][:700])]
+    items[:] = [x for x in items if x not in talk]  # 새 발표가 아니라 인터뷰 발언을 옮긴 기사는 제외
+    if talk:
+        log(f"[본문] 인터뷰 발언 기사 {len(talk)}개 제외: " + " / ".join(x["title"][:40] for x in talk))
     log(f"[본문] 전문지 기사 {len(todo)}개 중 {sum(len(x['related'][0]) > 600 for x in todo if x['related'])}개 본문 확인")
 
 
