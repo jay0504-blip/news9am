@@ -1,0 +1,89 @@
+name: 영화 소식 자동 게시
+
+on:
+  schedule:
+    # GitHub 예약 실행은 최대 1시간 반 넘게 늦기도 해서 06시부터 시작 (뉴스 수집은 07:40에 함), 9:00:00(KST)에 정확히 게시
+    - cron: "15 21 * * *"    # 매일 06:15 KST (주 실행)
+    - cron: "55 21 * * *"   # 매일 06:55 KST (예비: 이미 게시됐으면 바로 종료)
+    - cron: "30 22 * * *"   # 매일 07:30 KST (예비)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = 영상·카드만 / prepare = 게시 직전까지 시험 / now = 지금 바로 게시 / normal = 9시에 게시 / repost-today = 오늘 대본으로 다시 만들어 바로 게시"
+        default: "test"
+        type: choice
+        options: [test, prepare, now, normal, repost-today]
+
+concurrency:
+  group: daily-cinema
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: 한글 글꼴 설치
+        run: |
+          sudo apt-get install -y -qq --no-install-recommends fonts-noto-cjk \
+            || (sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends fonts-noto-cjk)
+        timeout-minutes: 20
+
+      - name: 패키지 설치
+        run: pip install -r requirements.txt
+
+      - name: 이모지·사진 캐시
+        uses: actions/cache@v4
+        with:
+          path: cinema/cache
+          key: cinema-cache-${{ github.run_id }}
+          restore-keys: cinema-cache-
+
+      - name: 영화 소식 영상 만들고 게시
+        env:
+          IG_USER_ID: ${{ secrets.CINE_IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TZ: Asia/Seoul
+        run: |
+          MODE="${{ github.event.inputs.mode || 'normal' }}"
+          if [ -z "$IG_USER_ID" ] && [ "$MODE" != "test" ]; then echo "인스타 영화 계정이 아직 연결되지 않아 게시하지 않고 종료"; exit 0; fi
+          if [ "$MODE" = "test" ]; then python cinema/run.py --dry-run
+          elif [ "$MODE" = "prepare" ]; then python cinema/run.py --prepare-only
+          elif [ "$MODE" = "now" ]; then python cinema/run.py --now
+          elif [ "$MODE" = "repost-today" ]; then python cinema/run.py --now --reuse-script --force
+          else python cinema/run.py --at 09:00
+          fi
+
+      - name: 결과 영상 보관 (7일)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cinema-${{ github.run_id }}
+          path: |
+            cinema/work/news.mp4
+            cinema/work/caption*.txt
+            cinema/work/cover.jpg
+            cinema/work/card_*.jpg
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: 기록 저장 (예약 실행이 멈추지 않도록 저장소 활동 유지)
+        if: always()
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          for p in cinema/logs cinema/script_*.json cinema/thumbs.json; do git add "$p" 2>/dev/null || true; done
+          git commit -m "log(cinema): $(date +%F)" || true
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done || true
