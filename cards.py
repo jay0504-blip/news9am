@@ -12,6 +12,10 @@ TAG_COLOR = {"경제": (0, 122, 255), "사회": (255, 149, 0), "생활": (255, 1
              "국제": (52, 120, 200), "안보": (200, 40, 40), "법원": (138, 80, 220), "정치": (138, 80, 220),
              "IT": (0, 168, 168), "과학": (0, 150, 200), "날씨": (60, 160, 230)}
 
+# 채널마다 다른 값 (영화 채널은 cinema/run.py에서 바꿈)
+BRAND, MASTHEAD = "아침 뉴스", "아침 9시 뉴스"
+CROP_Y = 0.5  # 세로로 긴 사진을 자르는 위치 (0=위, 0.5=가운데)
+
 
 def wrap(text, fnt, maxw, d):
     out = []
@@ -32,7 +36,7 @@ def fill(src, w, h):
     im = Image.open(src).convert("RGB")
     r = max(w / im.width, h / im.height)
     im = im.resize((int(im.width * r + 1), int(im.height * r + 1)), Image.LANCZOS)
-    x, y = (im.width - w) // 2, (im.height - h) // 2
+    x, y = (im.width - w) // 2, int((im.height - h) * CROP_Y)
     return im.crop((x, y, x + w, y + h))
 
 
@@ -88,7 +92,7 @@ def reel_cover(data, photos, date, date_label, path):
     bg = ImageEnhance.Brightness(bg).enhance(0.85)
     im = shade(bg, top=700, bottom=1100, a_top=210, a_bot=245)
     d = ImageDraw.Draw(im)
-    pill(d, 70, 150, "아침 뉴스", font(46), acc)
+    pill(d, 70, 150, BRAND, font(46), acc)
     d.text((70, 250), date_label, font=font(64), fill="white", stroke_width=3, stroke_fill="black")
     y = 360
     for line in wrap(_title(data["stories"][0]), font(118), W - 140, d)[:3]:
@@ -225,7 +229,7 @@ def card_topic(s, pics, i, n, date, date_label, path, first=False):
     im = shade(bg, top=260 if not first else 520, bottom=560, a_top=170, a_bot=225)
     d = ImageDraw.Draw(im)
     if first:  # 게시물 첫 장(썸네일): 날짜를 크게
-        pill(d, 60, 70, "아침 뉴스", font(40), accent_for(date))
+        pill(d, 60, 70, BRAND, font(40), accent_for(date))
         d.text((60, 160), date_label, font=font(84), fill="white", stroke_width=3, stroke_fill=(0, 0, 0))
         d.text((60, 270), f"오늘의 소식 {n}가지", font=font(48, False), fill=(235, 235, 240))
     else:
@@ -253,7 +257,7 @@ def card_paper(s, pics, i, n, date, date_label, path):
     d = ImageDraw.Draw(im)
     M = 64
     # 제호
-    d.text((M, 46), "아침 9시 뉴스", font=serif(58), fill=INK)
+    d.text((M, 46), MASTHEAD, font=serif(58), fill=INK)
     d.text((CW - M - d.textlength(date_label, font=serif(30, False)), 70), date_label, font=serif(30, False), fill=INK)
     d.line([(M, 128), (CW - M, 128)], fill=INK, width=4)
     d.line([(M, 136), (CW - M, 136)], fill=INK, width=1)

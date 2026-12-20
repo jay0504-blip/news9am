@@ -29,6 +29,14 @@ THEME_BY_TAG = {"경제": "blue", "법원": "purple", "정치": "purple", "사�
                 "안보": "red", "북한": "red", "사건사고": "amber", "국제": "navy", "날씨": "sky",
                 "IT": "blue", "과학": "sky", "문화": "orange", "스포츠": "orange", "아침 뉴스": "sunrise"}
 LOG = []
+# 채널마다 다른 값 (영화 채널은 cinema/run.py에서 바꿈)
+PAGES_DIR = ""               # 공개 주소에서 이 채널이 쓰는 폴더
+OTHER_PAGES = ("cinenews",)  # 다른 채널 폴더 (지우지 않음)
+DEFAULT_TAG = "아침 뉴스"    # 맞는 분야가 없을 때 쓰는 예비 사진 묶음
+INTRO = 1                    # 맨 앞 인사 장면 수 (0이면 바로 첫 소식)
+PHOTO_SEC = 3.0              # 사진 한 장을 보여주는 시간(초)
+FILL_PHOTOS = False          # True면 한 문장 안에서 같은 사진이 반복되지 않게 다른 사진으로 채움
+COLLECT_LEAD = 100           # 게시 몇 분 전에 뉴스를 모을지
 
 
 def log(*a):
@@ -398,9 +406,10 @@ def make_video(scenes, date_label):
     shutil.rmtree(WORK, ignore_errors=True); os.makedirs(WORK)
     RP.DATE = date_label
     RP.used.clear()
-    n_story = len(scenes) - 2
+    n_story = len(scenes) - 1 - INTRO
     line_clips, stats = [], {"photo": 0}
     _stock_used.clear()
+    shown = {}
     for si, scene in enumerate(scenes):
         log(f"== [{si + 1}/{len(scenes)}] {scene['title'].replace(chr(10), ' ')}")
         # 1) 문장마다 음성과 사진 먼저 준비
@@ -414,7 +423,7 @@ def make_video(scenes, date_label):
                 log(f"   [{tag}] 음성 실패 → 이 문장 생략:", str(e)[:60])
                 continue
             dur = RP.duration(voice) + RP.GAP
-            n = max(1, round(dur / 3.0))
+            n = max(1, round(dur / PHOTO_SEC))
             photos = pick_images(line, tag, n, scene["tag"]) if line.get("image_queries") is not None else []
             prep.append((li, line, tag, voice, dur, n, photos))
         # 2) 사진이 없는 문장은 같은 뉴스의 다른 문장 사진을 나눠 씀 (그래도 없으면 분야별 실사 사진)
@@ -427,13 +436,21 @@ def make_video(scenes, date_label):
             if not photos and pool:
                 photos = [pool[(li + j) % len(pool)] for j in range(min(n, len(pool)))]
                 log(f"   [{tag}] 같은 뉴스의 사진 재사용 {len(photos)}장")
+            if FILL_PHOTOS and len(photos) < n:  # 같은 소식의 다른 사진 → 분야별 실사 사진 순서로 채움
+                have = {p[0] for p in photos}
+                more = sorted((p for p in pool if p[0] not in have), key=lambda p: shown.get(p[0], 0))[:n - len(photos)]
+                photos = photos + more
+                if len(photos) < n:
+                    photos = photos + stock_photos(scene["tag"], n - len(photos))
+            for p in photos[:n]:
+                shown[p[0]] = shown.get(p[0], 0) + 1
             segs = []
             for k in range(n):
                 seg = f"{WORK}/seg_{tag}_{k}.mp4"
                 d = dur / n
                 src, credit = photos[k % len(photos)]
                 ov = f"{WORK}/hdr_{tag}_{k}.png"
-                RP.header_png(scene, si, n_story, credit, ov)
+                RP.header_png(scene, si + 1 - INTRO, n_story, credit, ov)
                 RP.bg_clip(src, d, ov, seg)
                 stats["photo"] += 1
                 segs.append(seg)
@@ -459,7 +476,7 @@ def stock_photos(tag, n):
     """미리 사람이 검수한 분야별 실사 사진 (stock/stock.json). 같은 영상 안에서는 겹치지 않게, 날마다 다른 순서"""
     import random as _r
     lib = json.load(open(f"{STOCK_DIR}/stock.json", encoding="utf-8"))
-    cands = lib.get(tag) or lib["아침 뉴스"]
+    cands = lib.get(tag) or lib[DEFAULT_TAG]
     rnd = _r.Random(f"{now_kst():%Y%m%d}{tag}")
     order = cands[:]; rnd.shuffle(order)
     fresh = [c for c in order if c["file"] not in _stock_used] or order
@@ -551,23 +568,42 @@ def host_on_pages(paths):
     owner, name = repo.split("/")
     stamp = f"{now_kst():%Y%m%d_%H%M%S}"
     d = os.path.abspath("pages_out")
-    shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
+    remote = f"https://x-access-token:{token}@github.com/{repo}.git"
+    who = ["-c", "user.name=news-bot", "-c", "user.email=news-bot@users.noreply.github.com"]
+
+    def git(*c, check=True):
+        r = subprocess.run(["git", *c], cwd=d, capture_output=True, text=True)
+        if check and r.returncode:
+            raise RuntimeError(r.stderr.replace(token, "***")[:200])
+        return r
     names = []
     for i, pth in enumerate(paths):
         ext = os.path.splitext(pth)[1]
-        fname = f"news_{stamp}{ext}" if ext == ".mp4" else f"img_{stamp}_{i:02d}{ext}"
-        shutil.copy(pth, os.path.join(d, fname)); names.append(fname)
-    fname = names[0]
-    open(os.path.join(d, ".nojekyll"), "w").close()
-    open(os.path.join(d, "index.html"), "w").write("<meta charset=utf-8>news9am")
-    cmds = [["git", "init", "-q"], ["git", "checkout", "-q", "-b", "gh-pages"],
-            ["git", "-c", "user.name=news-bot", "-c", "user.email=news-bot@users.noreply.github.com", "add", "-A"],
-            ["git", "-c", "user.name=news-bot", "-c", "user.email=news-bot@users.noreply.github.com", "commit", "-q", "-m", fname],
-            ["git", "push", "-q", "-f", f"https://x-access-token:{token}@github.com/{repo}.git", "gh-pages"]]
-    for c in cmds:
-        r = subprocess.run(c, cwd=d, capture_output=True, text=True)
-        if r.returncode:
-            log("  Pages 업로드 실패:", r.stderr.replace(token, "***")[:200]); return None
+        names.append(PAGES_DIR + (f"news_{stamp}{ext}" if ext == ".mp4" else f"img_{stamp}_{i:02d}{ext}"))
+    for attempt in range(4):  # 다른 채널 파일은 그대로 두고 내 채널 파일만 바꿈 (동시에 올리면 다시 시도)
+        try:
+            shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
+            git("init", "-q"); old = ""
+            if git("fetch", "-q", "--depth", "1", remote, "gh-pages", check=False).returncode == 0:
+                old = git("rev-parse", "FETCH_HEAD").stdout.strip()
+                git("checkout", "-q", old, "--", ".")
+            for f in os.listdir(d):
+                if f != ".git" and (f == PAGES_DIR.rstrip("/") if PAGES_DIR else f not in OTHER_PAGES):
+                    p = os.path.join(d, f)
+                    shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
+            for pth, nm in zip(paths, names):
+                os.makedirs(os.path.dirname(os.path.join(d, nm)), exist_ok=True)
+                shutil.copy(pth, os.path.join(d, nm))
+            open(os.path.join(d, ".nojekyll"), "w").close()
+            open(os.path.join(d, "index.html"), "w").write("<meta charset=utf-8>news9am")
+            git("checkout", "-q", "--orphan", "out"); git("add", "-A")
+            git(*who, "commit", "-q", "-m", names[0])
+            git("push", "-q", f"--force-with-lease=gh-pages:{old}", remote, "out:gh-pages")
+            break
+        except Exception as e:
+            log(f"  Pages 업로드 재시도 {attempt + 1}:", str(e)[:200].replace(token, "***")); time.sleep(5 + 5 * attempt)
+    else:
+        return None
     base = f"https://{owner.lower()}.github.io/{name}/"
     urls = [base + n for n in names]
     pending = list(zip(urls, paths))
@@ -690,7 +726,7 @@ THUMBS = "thumbs.json"
 
 def make_images(data, scenes, start, date_label):
     """릴스 표지 + 카드뉴스. 전에 쓴 표지와 겹치면 사진 순서를 바꿔 다시 만듦"""
-    photos = [sc.get("_photos", []) for sc in scenes[1:1 + len(data["stories"])]]
+    photos = [sc.get("_photos", []) for sc in scenes[INTRO:INTRO + len(data["stories"])]]
     try:
         seen = set(json.load(open(THUMBS)))
     except Exception:
@@ -774,7 +810,7 @@ def main():
         log("오늘 릴스·카드뉴스 모두 이미 게시됨 → 종료"); return
 
     # 예약 실행은 일찍(06시) 시작해 GitHub 지연에 대비하고, 뉴스 수집은 당일 아침 뉴스가 쌓인 07:20에
-    collect_at = post_at - dt.timedelta(minutes=100)
+    collect_at = post_at - dt.timedelta(minutes=COLLECT_LEAD)
     if not a.dry_run and not a.now and not a.prepare_only and now_kst() < collect_at:
         log(f"[대기] 아침 뉴스가 쌓이도록 {collect_at:%H:%M}까지 기다렸다가 수집")
         while now_kst() < collect_at:

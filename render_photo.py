@@ -11,6 +11,7 @@ W, H, FPS = 1080, 1920, 30
 FONT = "/System/Library/Fonts/AppleSDGothicNeo.ttc"
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 OUT = os.environ.get("OUT", "work")
+BRAND = "아침 뉴스"  # 화면 맨 위 채널 이름 (영화 채널은 cinema/run.py에서 바꿈)
 SEG = 3.0            # 화면 전환 간격(초)
 GAP = 0.12           # 문장 사이 쉼(초)
 HDR = {"User-Agent": "morning-news-video-test/0.2"}
@@ -154,7 +155,7 @@ def header_png(scene, si, n_story, credit, path):
         d.line([(0, y), (W, y)], fill=(0, 0, 0, int(200 * (1 - y / 560) ** 1.3)))
     for y in range(1050, H):  # 아래쪽 어둡게
         d.line([(0, y), (W, y)], fill=(0, 0, 0, int(215 * ((y - 1050) / (H - 1050)) ** 0.9)))
-    d.text((60, 70), "아침 뉴스  ·  " + DATE, font=font(36), fill=(255, 255, 255, 230))
+    d.text((60, 70), BRAND + "  ·  " + DATE, font=font(36), fill=(255, 255, 255, 230))
     if 0 < si <= n_story:  # 진행 표시
         bw = (W - 120 - (n_story - 1) * 10) / n_story
         for k in range(n_story):
