@@ -1,0 +1,143 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        4
+      ],
+      "tag": "국제",
+      "title": "사우디와 후티\n홍해 항구 보복 위협",
+      "lines": [
+        {
+          "text": "사우디 연합군이 예멘 후티 반군의 물자를 타격하자 후티가 반격을 경고했어요.",
+          "image_queries": [
+            "Red Sea port",
+            "cargo port Saudi"
+          ]
+        },
+        {
+          "text": "후티 측은 홍해의 모든 사우디 항구를 공격하겠다며 대피를 경고해 긴장이 커지고 있어요.",
+          "image_queries": [
+            "oil refinery flames",
+            "military navy ship"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        5
+      ],
+      "tag": "국제",
+      "title": "호르무즈해협서\n유조선 연쇄 폭발",
+      "lines": [
+        {
+          "text": "이란 혁명수비대가 호르무즈 해협에서 하루 사이 유조선들이 폭발했다고 주장했어요.",
+          "image_queries": [
+            "Strait of Hormuz",
+            "oil tanker at sea"
+          ]
+        },
+        {
+          "text": "기뢰 충돌로 화재가 났다는 주장이 나오는 가운데 물동량 영향에 이목이 쏠려요.",
+          "image_queries": [
+            "tanker ship smoke",
+            "Persian Gulf ship"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        20
+      ],
+      "tag": "국제",
+      "title": "베를린 성탄마켓\n테러 모의범 체포",
+      "lines": [
+        {
+          "text": "독일 베를린의 크리스마스 마켓을 노려 테러를 모의하던 IS 추종자가 체포됐대요.",
+          "image_queries": [
+            "Berlin Christmas Market",
+            "Berlin police car"
+          ]
+        },
+        {
+          "text": "연말 인파가 몰리는 시즌을 맞아 현지 당국도 보안 수위를 대폭 강화하고 있어요.",
+          "image_queries": [
+            "Christmas market lights",
+            "European city security"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        22
+      ],
+      "tag": "국제",
+      "title": "중국 11년 만에\n메르스 환자 발생",
+      "lines": [
+        {
+          "text": "중국에서 11년 만에 메르스 확진자가 발생해 1명이 숨진 것으로 확인됐어요.",
+          "image_queries": [
+            "hospital quarantine",
+            "medical virus test"
+          ]
+        },
+        {
+          "text": "원인 불명 폐렴 환자 검사 중 밝혀졌으며 대만 등 주변국도 여행 주의를 당부했어요.",
+          "image_queries": [
+            "airport temperature screening",
+            "health clinic mask"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        24
+      ],
+      "tag": "IT",
+      "title": "엔비디아 이사회\n젠슨황 복귀 해명",
+      "lines": [
+        {
+          "text": "엔비디아 이사회가 미국 의회에 서한을 보내 젠슨 황의 복귀가 불가피했다고 밝혔어요.",
+          "image_queries": [
+            "Nvidia headquarters",
+            "semiconductor computer chip"
+          ]
+        },
+        {
+          "text": "후임자 부재 우려 속에 미국 행정부와의 공식 접촉 사실도 처음으로 인정했대요.",
+          "image_queries": [
+            "United States Capitol",
+            "silicon wafer technology"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        25
+      ],
+      "tag": "IT",
+      "title": "앤트로픽 경고\n중국 AI 추격 비상",
+      "lines": [
+        {
+          "text": "미국 AI 기업 앤트로픽이 중국과의 기술 격차가 반년에서 1년에 불과하다고 경고했어요.",
+          "image_queries": [
+            "artificial intelligence data center",
+            "server room lights"
+          ]
+        },
+        {
+          "text": "기술 유출과 무단 복제를 막기 위해 차기 모델의 연구 기능 제한을 강화하기로 했대요.",
+          "image_queries": [
+            "cyber security code",
+            "supercomputer facility"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "일요일인 오늘은 아침 영하권 추위 속에 강원 산지에는 최대 30cm 이상의 많은 눈이 내리겠으니 빙판길 조심하세요."
+}
