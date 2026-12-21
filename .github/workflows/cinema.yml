@@ -52,13 +52,13 @@ jobs:
       - name: 영화 소식 영상 만들고 게시
         env:
           IG_USER_ID: ${{ secrets.CINE_IG_USER_ID }}
-          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_ACCESS_TOKEN: ${{ secrets.CINE_IG_ACCESS_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TZ: Asia/Seoul
         run: |
           MODE="${{ github.event.inputs.mode || 'normal' }}"
-          if [ -z "$IG_USER_ID" ] && [ "$MODE" != "test" ]; then echo "인스타 영화 계정이 아직 연결되지 않아 게시하지 않고 종료"; exit 0; fi
+          if { [ -z "$IG_USER_ID" ] || [ -z "$IG_ACCESS_TOKEN" ]; } && [ "$MODE" != "test" ]; then echo "인스타 영화 계정이 아직 연결되지 않아 게시하지 않고 종료"; exit 0; fi
           if [ "$MODE" = "test" ]; then python cinema/run.py --dry-run
           elif [ "$MODE" = "prepare" ]; then python cinema/run.py --prepare-only
           elif [ "$MODE" = "now" ]; then python cinema/run.py --now
