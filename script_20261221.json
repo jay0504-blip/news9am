@@ -1,0 +1,129 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        1,
+        24,
+        25
+      ],
+      "tag": "법원",
+      "title": "대법원장 탄핵\n심리 본격 시작",
+      "lines": [
+        {
+          "text": "조희대 대법원장 탄핵심판 본안심리가 본격적으로 시작됐어요.",
+          "image_queries": [
+            "Constitutional Court of Korea",
+            "Supreme Court of Korea"
+          ]
+        },
+        {
+          "text": "조 대법원장 측이 헌재에 답변서를 내는 가운데 법관대표회의도 열려요.",
+          "image_queries": [
+            "court gavel",
+            "law justice scales"
+          ]
+        },
+        {
+          "text": "대학가에서도 탄핵에 반대하는 대자보와 행진 예고가 잇따르고 있어요.",
+          "image_queries": [
+            "university campus notice board",
+            "protest banner university"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        10
+      ],
+      "tag": "경제",
+      "title": "미국 수출 통제\n용산 상가도 포함",
+      "lines": [
+        {
+          "text": "미국이 한국과 일본 등 47개 기관을 반도체 수출 통제 명단에 올렸어요.",
+          "image_queries": [
+            "semiconductor wafer microchip",
+            "electronics retail market"
+          ]
+        },
+        {
+          "text": "서울 용산 전자상가 매장도 우회 수출 차단 명단에 포함된 것으로 전해졌어요.",
+          "image_queries": [
+            "Yongsan Electronics Market",
+            "computer hardware motherboards"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        17
+      ],
+      "tag": "연예",
+      "title": "어벤져스 둠스데이\n북미 흥행 신기록",
+      "lines": [
+        {
+          "text": "새 마블 영화 어벤져스: 둠스데이가 북미 개봉 주말 5천억 원의 수입을 올렸어요.",
+          "image_queries": [
+            "movie theater entrance cinema",
+            "cinema auditorium seats"
+          ]
+        },
+        {
+          "text": "역대 최고 흥행 신기록을 세우며 연말 극장가에 큰 돌풍을 일으키고 있어요.",
+          "image_queries": [
+            "movie projector beam",
+            "cinema box office ticket"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        20
+      ],
+      "tag": "스포츠",
+      "title": "FA 외야수 김호령\n4년 55억 키움행",
+      "lines": [
+        {
+          "text": "프로야구 외야수 김호령 선수가 키움 히어로즈와 FA 계약을 맺었어요.",
+          "image_queries": [
+            "baseball stadium field lights",
+            "baseball glove ball grass"
+          ]
+        },
+        {
+          "text": "계약 조건은 4년 최대 55억 원 규모로 알려졌어요.",
+          "image_queries": [
+            "baseball dugout equipment",
+            "professional baseball home plate"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        27
+      ],
+      "tag": "사건사고",
+      "title": "보성 오봉산 불\n2시간 만에 진화",
+      "lines": [
+        {
+          "text": "전남 보성군 오봉산에서 불이 났어요.",
+          "image_queries": [
+            "mountain forest slope",
+            "firefighter wildfire response"
+          ]
+        },
+        {
+          "text": "산림과 소방 당국이 신속히 진화에 나서 약 2시간 만에 주불을 잡았어요.",
+          "image_queries": [
+            "fire engine hose nighttime",
+            "forest night mountain korea"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "월요일 아침 영하 8도의 강추위가 찾아온 가운데, 경북 등 영남 지역에는 눈이 쌓여 출근길 빙판길을 조심하셔야 해요."
+}
