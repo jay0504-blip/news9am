@@ -1,0 +1,128 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        1,
+        11
+      ],
+      "tag": "박스오피스",
+      "title": "톰 크루즈가 인증한\n'듄스데이' 신기록",
+      "lines": [
+        {
+          "text": "배우 톰 크루즈가 두 영화 티켓을 들고 찍은 사진을 올리며 극장 관람을 독려했대요.",
+          "image_queries": [
+            "movie theater marquee",
+            "IMAX theater"
+          ],
+          "people": [
+            "Tom Cruise"
+          ]
+        },
+        {
+          "text": "두 영화가 동시 개봉한 이번 주말 전 세계에서 총 11억 6천만 달러를 벌어들였대요.",
+          "image_queries": [
+            "movie theater concession stand",
+            "box office ticket counter"
+          ],
+          "people": []
+        },
+        {
+          "text": "두 영화의 동시 개봉으로 전 세계 박스오피스 기록을 갈아치웠대요.",
+          "image_queries": [
+            "cinema auditorium",
+            "movie crowd"
+          ],
+          "people": []
+        }
+      ],
+      "films": [
+        "Avengers: Doomsday",
+        "Dune: Part Three"
+      ]
+    },
+    {
+      "source_ids": [
+        4
+      ],
+      "tag": "박스오피스",
+      "title": "조니 뎁 신작 영화\n1억 5천만 달러 돌파",
+      "lines": [
+        {
+          "text": "배우 조니 뎁이 주연을 맡은 크리스마스 영화 '에비니저'가 흥행에 성공했대요.",
+          "image_queries": [
+            "Bryant Park",
+            "New York Christmas market"
+          ],
+          "people": [
+            "Johnny Depp"
+          ]
+        },
+        {
+          "text": "전 세계 박스오피스 누적 수익 1억 5천만 달러를 넘어서며 티켓 파워를 입증했대요.",
+          "image_queries": [
+            "movie theater entrance",
+            "box office sign"
+          ],
+          "people": []
+        },
+        {
+          "text": "조니 뎁의 차기작인 액션 영화 '데이 드링커'는 2027년 3월 26일 개봉 예정이래요.",
+          "image_queries": [
+            "film studio soundstage",
+            "movie premiere red carpet"
+          ],
+          "people": [
+            "Johnny Depp"
+          ]
+        }
+      ],
+      "films": [
+        "Ebenezer"
+      ]
+    },
+    {
+      "source_ids": [
+        9
+      ],
+      "tag": "제작",
+      "title": "제니퍼 애니스톤 신작\n'나티' 촬영 마무리",
+      "lines": [
+        {
+          "text": "배우 제니퍼 애니스톤이 주연을 맡은 신작 영화 '나티'의 촬영이 끝났대요.",
+          "image_queries": [
+            "Universal Studios Hollywood",
+            "film camera dolly"
+          ],
+          "people": [
+            "Jennifer Aniston"
+          ]
+        },
+        {
+          "text": "올리비아 와일드 감독이 연출하고 배우 피터 딩클리지가 산타클로스 역으로 출연한대요.",
+          "image_queries": [
+            "courtroom interior",
+            "film production set"
+          ],
+          "people": [
+            "Olivia Wilde",
+            "Peter Dinklage"
+          ]
+        },
+        {
+          "text": "이혼 소송 중 산타의 증언이 필요한 주인공의 이야기로 2027년 11월 개봉 예정이래요.",
+          "image_queries": [
+            "winter wonderland set",
+            "film studio backlot"
+          ],
+          "people": [
+            "Jennifer Aniston"
+          ]
+        }
+      ],
+      "films": [
+        "Naughty"
+      ]
+    }
+  ],
+  "weather": ""
+}
