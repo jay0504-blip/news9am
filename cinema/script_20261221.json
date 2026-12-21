@@ -2,37 +2,44 @@
   "stories": [
     {
       "source_ids": [
-        1,
-        11
+        3,
+        19,
+        36,
+        38
       ],
       "tag": "박스오피스",
-      "title": "톰 크루즈가 인증한\n'듄스데이' 신기록",
+      "title": "둠스데이\n역대 최고 오프닝",
       "lines": [
         {
-          "text": "배우 톰 크루즈가 두 영화 티켓을 들고 찍은 사진을 올리며 극장 관람을 독려했대요.",
+          "text": "'어벤져스: 둠스데이'가 북미 개봉 첫 주말 3억 6,500만 달러를 벌어들이며 역대 오프닝 신기록을 세웠대요.",
           "image_queries": [
-            "movie theater marquee",
-            "IMAX theater"
+            "El Capitan Theatre",
+            "Marvel Studios Burbank"
           ],
           "people": [
-            "Tom Cruise"
+            "Anthony Russo",
+            "Joe Russo"
           ]
         },
         {
-          "text": "두 영화가 동시 개봉한 이번 주말 전 세계에서 총 11억 6천만 달러를 벌어들였대요.",
+          "text": "전 세계 오프닝 수익도 9억 7,500만 달러를 기록해 역대 2위라는 엄청난 성적으로 출발했대요.",
           "image_queries": [
-            "movie theater concession stand",
-            "box office ticket counter"
+            "TCL Chinese Theatre",
+            "Dolby Cinema"
           ],
-          "people": []
+          "people": [
+            "Kevin Feige"
+          ]
         },
         {
-          "text": "두 영화의 동시 개봉으로 전 세계 박스오피스 기록을 갈아치웠대요.",
+          "text": "'듄: 파트 3'의 흥행까지 더해진 이번 북미 주말 극장가는 사상 최대인 4억 6,500만 달러를 기록했대요.",
           "image_queries": [
-            "cinema auditorium",
-            "movie crowd"
+            "AMC Theatres",
+            "IMAX theatre"
           ],
-          "people": []
+          "people": [
+            "Denis Villeneuve"
+          ]
         }
       ],
       "films": [
@@ -42,86 +49,131 @@
     },
     {
       "source_ids": [
-        4
+        30
       ],
-      "tag": "박스오피스",
-      "title": "조니 뎁 신작 영화\n1억 5천만 달러 돌파",
+      "tag": "제작",
+      "title": "듄 3 모래벌레\n300피트 실물 제작",
       "lines": [
         {
-          "text": "배우 조니 뎁이 주연을 맡은 크리스마스 영화 '에비니저'가 흥행에 성공했대요.",
+          "text": "영화 '듄: 파트 3' 제작진이 실감 나는 연출을 위해 아부다비 사막에 초대형 모래벌레를 직접 만들었대요.",
           "image_queries": [
-            "Bryant Park",
-            "New York Christmas market"
+            "Liwa Desert",
+            "Abu Dhabi desert"
           ],
           "people": [
-            "Johnny Depp"
+            "Denis Villeneuve"
           ]
         },
         {
-          "text": "전 세계 박스오피스 누적 수익 1억 5천만 달러를 넘어서며 티켓 파워를 입증했대요.",
+          "text": "모래와 석회암 등 천연 재료와 금속 구조물로 제작된 모래벌레는 길이가 약 91미터에 달한대요.",
           "image_queries": [
-            "movie theater entrance",
-            "box office sign"
-          ],
-          "people": []
-        },
-        {
-          "text": "조니 뎁의 차기작인 액션 영화 '데이 드링커'는 2027년 3월 26일 개봉 예정이래요.",
-          "image_queries": [
-            "film studio soundstage",
-            "movie premiere red carpet"
+            "Rub al Khali desert",
+            "Abu Dhabi film set"
           ],
           "people": [
-            "Johnny Depp"
+            "Denis Villeneuve"
+          ]
+        },
+        {
+          "text": "드니 빌뇌브 감독의 3부작 완결편인 이번 작품은 전작 이후 17년이 흐른 시점의 서사를 다룬대요.",
+          "image_queries": [
+            "Warner Bros Studios",
+            "Legendary Pictures"
+          ],
+          "people": [
+            "Denis Villeneuve",
+            "Zendaya"
           ]
         }
       ],
       "films": [
-        "Ebenezer"
+        "Dune: Part Three"
       ]
     },
     {
       "source_ids": [
-        9
+        10
       ],
       "tag": "제작",
-      "title": "제니퍼 애니스톤 신작\n'나티' 촬영 마무리",
+      "title": "제니퍼 애니스톤\n신작 코미디 크랭크업",
       "lines": [
         {
-          "text": "배우 제니퍼 애니스톤이 주연을 맡은 신작 영화 '나티'의 촬영이 끝났대요.",
+          "text": "배우 제니퍼 애니스톤이 올리비아 와일드 감독의 신작 영화 '노티'의 촬영을 모두 마무리했대요.",
           "image_queries": [
             "Universal Studios Hollywood",
-            "film camera dolly"
+            "Universal City Plaza"
+          ],
+          "people": [
+            "Jennifer Aniston",
+            "Olivia Wilde"
+          ]
+        },
+        {
+          "text": "이번 작품은 전남편에 맞서 양육권을 지키기 위해 산타클로스를 찾는 여성의 이야기를 담은 코미디래요.",
+          "image_queries": [
+            "Universal CityWalk Hollywood",
+            "Universal Pictures lot"
           ],
           "people": [
             "Jennifer Aniston"
           ]
         },
         {
-          "text": "올리비아 와일드 감독이 연출하고 배우 피터 딩클리지가 산타클로스 역으로 출연한대요.",
+          "text": "산타클로스 역에는 배우 피터 딘클리지가 출연하며 북미에서는 2027년 11월 5일에 개봉한대요.",
           "image_queries": [
-            "courtroom interior",
-            "film production set"
+            "Universal Pictures soundstage",
+            "Universal Studios backlot"
           ],
           "people": [
-            "Olivia Wilde",
-            "Peter Dinklage"
-          ]
-        },
-        {
-          "text": "이혼 소송 중 산타의 증언이 필요한 주인공의 이야기로 2027년 11월 개봉 예정이래요.",
-          "image_queries": [
-            "winter wonderland set",
-            "film studio backlot"
-          ],
-          "people": [
-            "Jennifer Aniston"
+            "Peter Dinklage",
+            "Olivia Wilde"
           ]
         }
       ],
       "films": [
         "Naughty"
       ]
+    },
+    {
+      "source_ids": [
+        31,
+        34
+      ],
+      "tag": "한국영화",
+      "title": "연상호 감독\n'지우러 가는 길' 지원",
+      "lines": [
+        {
+          "text": "연상호 감독이 영화 '지우러 가는 길'의 정식 개봉일에 맞춰 특별 관객과의 대화에 직접 참석한대요.",
+          "image_queries": [
+            "Megabox Gunja",
+            "Korean Film Archive"
+          ],
+          "people": [
+            "Yeon Sang-ho"
+          ]
+        },
+        {
+          "text": "연 감독은 해당 작품에 대해 아낌없는 극찬을 보냈대요.",
+          "image_queries": [
+            "Busan Cinema Center",
+            "CGV Yongsan"
+          ],
+          "people": [
+            "Yeon Sang-ho"
+          ]
+        },
+        {
+          "text": "이번 메가토크 행사에서 관객들과 함께 깊이 있는 대화를 나눈대요.",
+          "image_queries": [
+            "Seoul Cinema Street",
+            "Megabox Seongsu"
+          ],
+          "people": [
+            "Yeon Sang-ho"
+          ]
+        }
+      ],
+      "films": []
     }
   ],
   "weather": ""
