@@ -2,43 +2,50 @@
   "stories": [
     {
       "source_ids": [
+        1,
         3,
+        15,
         19,
+        23,
+        25,
         36,
         38
       ],
       "tag": "박스오피스",
-      "title": "둠스데이\n역대 최고 오프닝",
+      "title": "'어벤져스'·'듄'\n역대급 흥행 폭발",
       "lines": [
         {
-          "text": "'어벤져스: 둠스데이'가 북미 개봉 첫 주말 3억 6,500만 달러를 벌어들이며 역대 오프닝 신기록을 세웠대요.",
+          "text": "영화 '어벤져스: 둠스데이'와 '듄: 파트 3'가 전 세계 박스오피스를 뒤흔들었대요.",
           "image_queries": [
-            "El Capitan Theatre",
-            "Marvel Studios Burbank"
+            "movie theater audience",
+            "cinema marquee"
           ],
           "people": [
+            "Kevin Feige",
             "Anthony Russo",
             "Joe Russo"
           ]
         },
         {
-          "text": "전 세계 오프닝 수익도 9억 7,500만 달러를 기록해 역대 2위라는 엄청난 성적으로 출발했대요.",
+          "text": "'어벤져스'가 첫 주말 글로벌 9억 7500만 달러, '듄'이 1억 8100만 달러를 벌어들였대요.",
           "image_queries": [
-            "TCL Chinese Theatre",
-            "Dolby Cinema"
+            "movie theater exterior",
+            "box office cinema"
           ],
           "people": [
-            "Kevin Feige"
+            "Denis Villeneuve",
+            "Robert Downey Jr."
           ]
         },
         {
-          "text": "'듄: 파트 3'의 흥행까지 더해진 이번 북미 주말 극장가는 사상 최대인 4억 6,500만 달러를 기록했대요.",
+          "text": "북미 전체 주말 매출도 역대 최고인 4억 6500만 달러를 돌파하며 신기록을 세웠대요.",
           "image_queries": [
             "AMC Theatres",
-            "IMAX theatre"
+            "cinema entrance"
           ],
           "people": [
-            "Denis Villeneuve"
+            "Timothée Chalamet",
+            "Tom Cruise"
           ]
         }
       ],
@@ -49,59 +56,16 @@
     },
     {
       "source_ids": [
-        30
-      ],
-      "tag": "제작",
-      "title": "듄 3 모래벌레\n300피트 실물 제작",
-      "lines": [
-        {
-          "text": "영화 '듄: 파트 3' 제작진이 실감 나는 연출을 위해 아부다비 사막에 초대형 모래벌레를 직접 만들었대요.",
-          "image_queries": [
-            "Liwa Desert",
-            "Abu Dhabi desert"
-          ],
-          "people": [
-            "Denis Villeneuve"
-          ]
-        },
-        {
-          "text": "모래와 석회암 등 천연 재료와 금속 구조물로 제작된 모래벌레는 길이가 약 91미터에 달한대요.",
-          "image_queries": [
-            "Rub al Khali desert",
-            "Abu Dhabi film set"
-          ],
-          "people": [
-            "Denis Villeneuve"
-          ]
-        },
-        {
-          "text": "드니 빌뇌브 감독의 3부작 완결편인 이번 작품은 전작 이후 17년이 흐른 시점의 서사를 다룬대요.",
-          "image_queries": [
-            "Warner Bros Studios",
-            "Legendary Pictures"
-          ],
-          "people": [
-            "Denis Villeneuve",
-            "Zendaya"
-          ]
-        }
-      ],
-      "films": [
-        "Dune: Part Three"
-      ]
-    },
-    {
-      "source_ids": [
         10
       ],
       "tag": "제작",
-      "title": "제니퍼 애니스톤\n신작 코미디 크랭크업",
+      "title": "제니퍼 애니스톤\n코미디 신작 촬영 끝",
       "lines": [
         {
-          "text": "배우 제니퍼 애니스톤이 올리비아 와일드 감독의 신작 영화 '노티'의 촬영을 모두 마무리했대요.",
+          "text": "제니퍼 애니스톤이 올리비아 와일드 감독의 크리스마스 신작 '노티' 촬영을 마쳤대요.",
           "image_queries": [
-            "Universal Studios Hollywood",
-            "Universal City Plaza"
+            "movie set lighting",
+            "Universal Studios Hollywood"
           ],
           "people": [
             "Jennifer Aniston",
@@ -109,23 +73,22 @@
           ]
         },
         {
-          "text": "이번 작품은 전남편에 맞서 양육권을 지키기 위해 산타클로스를 찾는 여성의 이야기를 담은 코미디래요.",
+          "text": "양육권을 지키기 위해 산타클로스를 찾아 법정에 증인으로 세우려는 여성의 이야기래요.",
           "image_queries": [
-            "Universal CityWalk Hollywood",
-            "Universal Pictures lot"
+            "courtroom bench",
+            "Christmas set film"
           ],
           "people": [
-            "Jennifer Aniston"
+            "Peter Dinklage"
           ]
         },
         {
-          "text": "산타클로스 역에는 배우 피터 딘클리지가 출연하며 북미에서는 2027년 11월 5일에 개봉한대요.",
+          "text": "유니버설 픽처스 작품으로 오는 2027년 11월 5일에 개봉할 예정이래요.",
           "image_queries": [
-            "Universal Pictures soundstage",
-            "Universal Studios backlot"
+            "Universal City Studios",
+            "film clapboard"
           ],
           "people": [
-            "Peter Dinklage",
             "Olivia Wilde"
           ]
         }
@@ -136,44 +99,46 @@
     },
     {
       "source_ids": [
-        31,
-        34
+        12
       ],
-      "tag": "한국영화",
-      "title": "연상호 감독\n'지우러 가는 길' 지원",
+      "tag": "박스오피스",
+      "title": "조니 뎁 복귀작\n1억 5천만 불 돌파",
       "lines": [
         {
-          "text": "연상호 감독이 영화 '지우러 가는 길'의 정식 개봉일에 맞춰 특별 관객과의 대화에 직접 참석한대요.",
+          "text": "조니 뎁 주연의 크리스마스 영화 '에비니저'가 글로벌 흥행 1억 5000만 달러를 넘겼대요.",
           "image_queries": [
-            "Megabox Gunja",
-            "Korean Film Archive"
+            "Bryant Park winter",
+            "San Diego Comic-Con"
           ],
           "people": [
-            "Yeon Sang-ho"
+            "Johnny Depp"
           ]
         },
         {
-          "text": "연 감독은 해당 작품에 대해 아낌없는 극찬을 보냈대요.",
+          "text": "조니 뎁이 스크루지 분장을 직접 하고 행사장에 깜짝 등장하는 게릴라 홍보를 펼쳤대요.",
           "image_queries": [
-            "Busan Cinema Center",
-            "CGV Yongsan"
+            "Times Square billboard",
+            "movie theater lobby"
           ],
           "people": [
-            "Yeon Sang-ho"
+            "Johnny Depp"
           ]
         },
         {
-          "text": "이번 메가토크 행사에서 관객들과 함께 깊이 있는 대화를 나눈대요.",
+          "text": "조니 뎁의 차기작인 액션 영화 '데이 드링커'는 2027년 3월에 개봉할 예정이래요.",
           "image_queries": [
-            "Seoul Cinema Street",
-            "Megabox Seongsu"
+            "Lionsgate studio",
+            "cinema projector"
           ],
           "people": [
-            "Yeon Sang-ho"
+            "Johnny Depp"
           ]
         }
       ],
-      "films": []
+      "films": [
+        "Ebenezer",
+        "Day Drinker"
+      ]
     }
   ],
   "weather": ""
