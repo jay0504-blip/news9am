@@ -4,49 +4,41 @@
       "source_ids": [
         1,
         3,
-        15,
         19,
         23,
-        25,
-        36,
-        38
+        36
       ],
       "tag": "박스오피스",
-      "title": "'어벤져스'·'듄'\n역대급 흥행 폭발",
+      "title": "'둠스데이'와 '듄 3'\n역대 최고 주말 흥행",
       "lines": [
         {
-          "text": "영화 '어벤져스: 둠스데이'와 '듄: 파트 3'가 전 세계 박스오피스를 뒤흔들었대요.",
+          "text": "'어벤져스: 둠스데이'와 '듄: 파트 3'가 북미 주말 박스오피스 신기록을 작성했대요.",
           "image_queries": [
-            "movie theater audience",
-            "cinema marquee"
+            "movie theater marquee",
+            "box office ticket booth"
           ],
           "people": [
-            "Kevin Feige",
             "Anthony Russo",
             "Joe Russo"
           ]
         },
         {
-          "text": "'어벤져스'가 첫 주말 글로벌 9억 7500만 달러, '듄'이 1억 8100만 달러를 벌어들였대요.",
+          "text": "'어벤져스: 둠스데이'가 북미 3억 6500만 달러, '듄: 파트 3'가 7800만 달러를 모았대요.",
           "image_queries": [
-            "movie theater exterior",
-            "box office cinema"
+            "IMAX cinema hall",
+            "multiplex entrance"
           ],
           "people": [
-            "Denis Villeneuve",
-            "Robert Downey Jr."
+            "Denis Villeneuve"
           ]
         },
         {
-          "text": "북미 전체 주말 매출도 역대 최고인 4억 6500만 달러를 돌파하며 신기록을 세웠대요.",
+          "text": "두 영화의 합산 주말 수익은 4억 6500만 달러로 역대 주말 흥행 1위에 올랐대요.",
           "image_queries": [
-            "AMC Theatres",
-            "cinema entrance"
+            "cinema crowd ticket line",
+            "Hollywood Boulevard theater"
           ],
-          "people": [
-            "Timothée Chalamet",
-            "Tom Cruise"
-          ]
+          "people": []
         }
       ],
       "films": [
@@ -59,13 +51,13 @@
         10
       ],
       "tag": "제작",
-      "title": "제니퍼 애니스톤\n코미디 신작 촬영 끝",
+      "title": "제니퍼 애니스턴\n신작 '나티' 촬영 완료",
       "lines": [
         {
-          "text": "제니퍼 애니스톤이 올리비아 와일드 감독의 크리스마스 신작 '노티' 촬영을 마쳤대요.",
+          "text": "배우 제니퍼 애니스턴이 올리비아 와일드 감독의 코미디 영화 '나티' 촬영을 마쳤대요.",
           "image_queries": [
-            "movie set lighting",
-            "Universal Studios Hollywood"
+            "Universal Studios Hollywood studio stage",
+            "film production camera"
           ],
           "people": [
             "Jennifer Aniston",
@@ -73,23 +65,23 @@
           ]
         },
         {
-          "text": "양육권을 지키기 위해 산타클로스를 찾아 법정에 증인으로 세우려는 여성의 이야기래요.",
+          "text": "양육권을 되찾기 위해 산타클로스를 이혼 재판 증인으로 세우려는 엄마 이야기예요.",
           "image_queries": [
-            "courtroom bench",
-            "Christmas set film"
+            "courthouse building exterior",
+            "winter film set snow"
           ],
           "people": [
-            "Peter Dinklage"
+            "Jennifer Aniston"
           ]
         },
         {
-          "text": "유니버설 픽처스 작품으로 오는 2027년 11월 5일에 개봉할 예정이래요.",
+          "text": "산타클로스 역은 피터 딘클리지가 맡았으며 영화는 2027년 11월 개봉할 예정이래요.",
           "image_queries": [
-            "Universal City Studios",
-            "film clapboard"
+            "movie studio lot gate",
+            "film clapperboard set"
           ],
           "people": [
-            "Olivia Wilde"
+            "Peter Dinklage"
           ]
         }
       ],
@@ -102,33 +94,33 @@
         12
       ],
       "tag": "박스오피스",
-      "title": "조니 뎁 복귀작\n1억 5천만 불 돌파",
+      "title": "조니 뎁 '에비니저'\n수익 1억 5천만 달러",
       "lines": [
         {
-          "text": "조니 뎁 주연의 크리스마스 영화 '에비니저'가 글로벌 흥행 1억 5000만 달러를 넘겼대요.",
+          "text": "배우 조니 뎁이 주연을 맡은 크리스마스 영화 '에비니저'가 흥행에 성공했대요.",
           "image_queries": [
-            "Bryant Park winter",
-            "San Diego Comic-Con"
+            "San Diego Comic-Con hall",
+            "Bryant Park winter village"
           ],
           "people": [
             "Johnny Depp"
           ]
         },
         {
-          "text": "조니 뎁이 스크루지 분장을 직접 하고 행사장에 깜짝 등장하는 게릴라 홍보를 펼쳤대요.",
+          "text": "전 세계 박스오피스 누적 수익 1억 5000만 달러를 돌파하며 복귀를 알렸대요.",
           "image_queries": [
-            "Times Square billboard",
-            "movie theater lobby"
+            "movie theater poster display",
+            "cinema box office sign"
           ],
           "people": [
             "Johnny Depp"
           ]
         },
         {
-          "text": "조니 뎁의 차기작인 액션 영화 '데이 드링커'는 2027년 3월에 개봉할 예정이래요.",
+          "text": "조니 뎁은 오는 2027년 3월 개봉하는 액션 영화 '데이 드링커'로 돌아온대요.",
           "image_queries": [
-            "Lionsgate studio",
-            "cinema projector"
+            "Lionsgate studio headquarters",
+            "film festival red carpet"
           ],
           "people": [
             "Johnny Depp"
