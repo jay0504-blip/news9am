@@ -1,0 +1,234 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        18,
+        27,
+        35
+      ],
+      "tag": "제작",
+      "title": "타이카 와이티티\n던전 크롤러 칼 연출",
+      "lines": [
+        {
+          "text": "타이카 와이티티 감독이 판타지 신작 '던전 크롤러 칼' 영화판 연출을 맡았대요.",
+          "image_queries": [
+            "Universal Studios Hollywood",
+            "Universal Pictures logo"
+          ],
+          "people": [
+            "Taika Waititi"
+          ]
+        },
+        {
+          "text": "미국에서 2750만 부 팔린 맷 디니먼의 동명 베스트셀러 소설을 스크린에 옮긴대요.",
+          "image_queries": [
+            "Bookstore interior",
+            "Novel books display"
+          ],
+          "people": [
+            "Matt Dinniman",
+            "Seth MacFarlane"
+          ]
+        },
+        {
+          "text": "유니버설은 스트리밍 피콕의 시리즈와 함께 영화까지 거대한 세계관으로 확장한대요.",
+          "image_queries": [
+            "Movie camera filming",
+            "Universal City Studios"
+          ],
+          "people": [
+            "Chris Yost"
+          ]
+        }
+      ],
+      "films": [
+        "Dungeon Crawler Carl"
+      ]
+    },
+    {
+      "source_ids": [
+        24,
+        26,
+        28,
+        36
+      ],
+      "tag": "제작",
+      "title": "브로드웨이 타이타니크\n영화관서 개봉 확정",
+      "lines": [
+        {
+          "text": "뮤지컬 코미디 '타이타니크'의 실황 영화가 2027년 가을 전 세계 극장에 걸린대요.",
+          "image_queries": [
+            "West End theatre London",
+            "Broadway theatre New York"
+          ],
+          "people": [
+            "Brett Sullivan"
+          ]
+        },
+        {
+          "text": "영화 '타이타닉'을 셀린 디옹의 음악과 유머로 재해석한 브로드웨이 화제작이래요.",
+          "image_queries": [
+            "London theatre stage",
+            "Theatre auditorium"
+          ],
+          "people": [
+            "Melissa Barrera",
+            "Jim Parsons"
+          ]
+        },
+        {
+          "text": "멜리사 바레라 등 오리지널 배우들이 2027년 1월 영국 웨스트엔드 실황 녹화에 참여한대요.",
+          "image_queries": [
+            "West End London street",
+            "Movie theater screen"
+          ],
+          "people": [
+            "Melissa Barrera",
+            "Marla Mindelle"
+          ]
+        }
+      ],
+      "films": [
+        "Titanique",
+        "Titanic"
+      ]
+    },
+    {
+      "source_ids": [
+        41
+      ],
+      "tag": "개봉",
+      "title": "티모시 샬라메 애니\n낫 얼론 예고편 공개",
+      "lines": [
+        {
+          "text": "티모시 샬라메와 셀레나 고메즈가 목소리 출연한 애니메이션 '낫 얼론' 예고편이 나왔대요.",
+          "image_queries": [
+            "Illumination Entertainment",
+            "Animation studio workspace"
+          ],
+          "people": [
+            "Timothée Chalamet",
+            "Selena Gomez"
+          ]
+        },
+        {
+          "text": "내성적인 로켓 엔지니어와 식물성 로켓을 만드는 우주 식물학자의 만남을 다뤘대요.",
+          "image_queries": [
+            "Rocket launch pad",
+            "Outer space illustration"
+          ],
+          "people": [
+            "Eric Guillon",
+            "Chris Meledandri"
+          ]
+        },
+        {
+          "text": "슈퍼배드 시리즈 제작진이 뭉친 작품으로 티모시 샬라메의 첫 장편 애니메이션 더빙이래요.",
+          "image_queries": [
+            "Cinema projector",
+            "Film screening room"
+          ],
+          "people": [
+            "Timothée Chalamet",
+            "Richard Curtis"
+          ]
+        }
+      ],
+      "films": [
+        "Not Alone"
+      ]
+    },
+    {
+      "source_ids": [
+        31,
+        38
+      ],
+      "tag": "OTT",
+      "title": "로버트 패틴슨 신작\n1월 HBO맥스 공개",
+      "lines": [
+        {
+          "text": "로버트 패틴슨 주연 영화 '프라임타임'이 1월 29일 HBO 맥스 스트리밍을 확정했대요.",
+          "image_queries": [
+            "Warner Bros Studios Burbank",
+            "Television studio control room"
+          ],
+          "people": [
+            "Robert Pattinson",
+            "Lance Oppenheim"
+          ]
+        },
+        {
+          "text": "2006년 미국 방송 프로그램 '투 캐치 어 프레데터'의 탄생 비하인드를 그린 작품이래요.",
+          "image_queries": [
+            "Broadcast television camera",
+            "TV news set"
+          ],
+          "people": [
+            "Robert Pattinson",
+            "Merritt Wever"
+          ]
+        },
+        {
+          "text": "개봉 당시 주말 1920만 달러를 벌어들였고 극장 상영 125일 만에 안방을 찾게 된대요.",
+          "image_queries": [
+            "Movie theater marquee",
+            "Home theater screen"
+          ],
+          "people": [
+            "Lance Oppenheim",
+            "Phoebe Bridgers"
+          ]
+        }
+      ],
+      "films": [
+        "Primetime"
+      ]
+    },
+    {
+      "source_ids": [
+        2
+      ],
+      "tag": "영화인",
+      "title": "전설적 스틸 사진작가\n피터 소렐 별세",
+      "lines": [
+        {
+          "text": "할리우드 영화 스틸 사진의 거장 피터 소렐이 시카고에서 향년 88세로 세상을 떠났대요.",
+          "image_queries": [
+            "Chicago skyline",
+            "Vintage film camera 35mm"
+          ],
+          "people": [
+            "Peter Sorel"
+          ]
+        },
+        {
+          "text": "50년 동안 '이지 라이더', '뻐꾸기 둥지 위로 날아간 새', '다이하드' 등 130편 넘게 찍었대요.",
+          "image_queries": [
+            "Film set production lighting",
+            "Vintage camera photography"
+          ],
+          "people": [
+            "Peter Sorel",
+            "Vilmos Zsigmond"
+          ]
+        },
+        {
+          "text": "1956년 헝가리 혁명 당시 고국을 떠나 할리우드에서 수많은 명작의 상징적 스틸컷을 남겼대요.",
+          "image_queries": [
+            "Hollywood studio lot",
+            "Photographic prints archival"
+          ],
+          "people": [
+            "Peter Sorel",
+            "László Kovács"
+          ]
+        }
+      ],
+      "films": [
+        "Easy Rider",
+        "Die Hard"
+      ]
+    }
+  ],
+  "weather": ""
+}
