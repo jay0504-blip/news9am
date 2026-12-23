@@ -1,0 +1,144 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        3,
+        22
+      ],
+      "tag": "사건사고",
+      "title": "충남 서천 규모 3.6\n올해 최대 지진 발생",
+      "lines": [
+        {
+          "text": "충남 서천에서 밤사이 규모 3.6의 지진이 발생해 흔들림 신고가 잇따랐어요.",
+          "image_queries": [
+            "Seismograph",
+            "Earthquake map Korea"
+          ]
+        },
+        {
+          "text": "올해 발생한 지진 중 최대 규모로 중앙재난안전대책본부는 비상 1단계를 발령했어요.",
+          "image_queries": [
+            "Disaster control center",
+            "Seismology station"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        9
+      ],
+      "tag": "과학",
+      "title": "스페이스X 스타십\n로켓 1·2단 첫 회수",
+      "lines": [
+        {
+          "text": "스페이스X가 사상 처음으로 로켓 1단과 2단을 모두 회수하는 시험에 성공했대요.",
+          "image_queries": [
+            "SpaceX Starship launch",
+            "Rocket booster launch pad"
+          ]
+        },
+        {
+          "text": "완전한 우주선 재사용 체계를 마련하면서 초대형 우주 수송에 속도가 붙을 전망이에요.",
+          "image_queries": [
+            "Rocket booster landing",
+            "Space rocket launch"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        4
+      ],
+      "tag": "사회",
+      "title": "연명의료 중단 시기\n'말기'로 확대 권고",
+      "lines": [
+        {
+          "text": "국가생명윤리심의위원회가 연명의료를 중단할 수 있는 시점을 기존 임종기에서 말기로 앞당기자고 권고했어요.",
+          "image_queries": [
+            "Hospital patient room",
+            "Medical care intensive care unit"
+          ]
+        },
+        {
+          "text": "환자가 미리 돌봄 계획을 세울 수 있게 법 개정과 호스피스 확충 논의가 이어질 것으로 보여요.",
+          "image_queries": [
+            "Hospice hospital",
+            "Medical consultation room"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        7
+      ],
+      "tag": "국제",
+      "title": "유엔 65년 만에\n임시 사무총장 체제",
+      "lines": [
+        {
+          "text": "유엔 안보리 상임이사국들이 차기 총장 합의에 실패하면서 65년 만에 임시 사무총장 체제가 됐어요.",
+          "image_queries": [
+            "United Nations Headquarters New York",
+            "UN General Assembly hall"
+          ]
+        },
+        {
+          "text": "첫 여성 수장으로 추천된 캐서린 폴라드가 약 두 달 동안 유엔을 이끌 예정이라고 해요.",
+          "image_queries": [
+            "United Nations flag",
+            "United Nations Security Council chamber"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        8
+      ],
+      "tag": "경제",
+      "title": "반도체 규제 여파\n미국 증시 혼조세",
+      "lines": [
+        {
+          "text": "미국의 대중국 반도체 수출통제법 통과 소식에 뉴욕 증시 기술주들이 크게 출렁였어요.",
+          "image_queries": [
+            "New York Stock Exchange building",
+            "Stock market board display"
+          ]
+        },
+        {
+          "text": "반도체 지수가 장중 6%대 급락하는 등 수출 악재로 시장의 불안감이 커진 상황이에요.",
+          "image_queries": [
+            "Semiconductor wafer manufacturing",
+            "Wall Street financial district"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        1
+      ],
+      "tag": "법원",
+      "title": "‘투표록 조작’ 혐의\n선관위 직원 1명 구속",
+      "lines": [
+        {
+          "text": "투표록 위·변조 혐의를 받는 중앙선관위 직원 1명이 증거 인멸 염려로 구속됐어요.",
+          "image_queries": [
+            "Seoul Central District Court",
+            "Law books gavel"
+          ]
+        },
+        {
+          "text": "함께 영장이 청구된 직원 2명에 대한 구속영장은 법원에서 기각됐다고 해요.",
+          "image_queries": [
+            "National Election Commission Korea",
+            "Courtroom empty"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": ""
+}
