@@ -1,0 +1,224 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        16,
+        17,
+        23
+      ],
+      "tag": "박스오피스",
+      "title": "'어벤져스 둠스데이'\n6일 만에 10억 달러",
+      "lines": [
+        {
+          "text": "영화 '어벤져스: 둠스데이'가 개봉 6일 만에 전 세계 누적 흥행 수익 10억 달러를 돌파했대요.",
+          "image_queries": [
+            "movie theater auditorium",
+            "imax theater screen"
+          ],
+          "people": [
+            "Anthony Russo",
+            "Joe Russo"
+          ]
+        },
+        {
+          "text": "'엔드게임'에 이어 역사상 두 번째로 빠른 속도로 '스파이더맨: 브랜드 뉴 데이'와 타이기록을 세웠대요.",
+          "image_queries": [
+            "cinema ticket box office",
+            "movie theater crowd"
+          ],
+          "people": [
+            "Robert Downey Jr.",
+            "Chris Evans"
+          ]
+        },
+        {
+          "text": "이로써 2026년에 개봉한 영화 중 여섯 번째로 10억 달러 클럽에 이름을 올리게 됐대요.",
+          "image_queries": [
+            "cinema hall interior",
+            "movie premier red carpet"
+          ],
+          "people": []
+        }
+      ],
+      "films": [
+        "Avengers: Doomsday",
+        "Spider-Man: Brand New Day"
+      ]
+    },
+    {
+      "source_ids": [
+        28,
+        34
+      ],
+      "tag": "신작",
+      "title": "'젤다의 전설'\n첫 예고편 전격 공개",
+      "lines": [
+        {
+          "text": "닌텐도와 소니가 실사 영화 '젤다의 전설'의 첫 공식 예고편을 닌텐도 다이렉트에서 공개했대요.",
+          "image_queries": [
+            "Sony Pictures Studios",
+            "Nintendo headquarters Kyoto"
+          ],
+          "people": [
+            "Wes Ball",
+            "Bo Bragason"
+          ]
+        },
+        {
+          "text": "링크 역의 벤저민 에번 에인스워스와 젤다 역의 보 브라가손이 트라이포스를 찾는 여정을 담았대요.",
+          "image_queries": [
+            "movie studio sound stage",
+            "film production camera"
+          ],
+          "people": [
+            "Benjamin Evan Ainsworth",
+            "Simon Helberg"
+          ]
+        },
+        {
+          "text": "웨스 볼 감독이 연출을 맡았으며 북미에서는 2027년 4월 극장에서 개봉할 예정이래요.",
+          "image_queries": [
+            "cinema theater front",
+            "movie premiere stage"
+          ],
+          "people": [
+            "Wes Ball",
+            "Shigeru Miyamoto"
+          ]
+        }
+      ],
+      "films": [
+        "The Legend of Zelda"
+      ]
+    },
+    {
+      "source_ids": [
+        5
+      ],
+      "tag": "영화인",
+      "title": "배우 랜스 헨릭슨\n향년 86세로 별세",
+      "lines": [
+        {
+          "text": "영화 '에이리언 2'와 '터미네이터'로 유명한 할리우드 원로 배우 랜스 헨릭슨이 세상을 떠났대요.",
+          "image_queries": [
+            "Hollywood Walk of Fame",
+            "film studio lot"
+          ],
+          "people": [
+            "Lance Henriksen"
+          ]
+        },
+        {
+          "text": "생전 200편이 넘는 영화와 TV 시리즈에 출연하며 개성 넘치는 연기로 관객들의 큰 사랑을 받았대요.",
+          "image_queries": [
+            "vintage movie camera",
+            "cinema projection booth"
+          ],
+          "people": [
+            "Lance Henriksen"
+          ]
+        },
+        {
+          "text": "고인과 여러 작품을 함께한 제임스 캐머런 감독과 동료 영화인들이 잇따라 추모 메시지를 전했대요.",
+          "image_queries": [
+            "film archive building",
+            "memorial flowers street"
+          ],
+          "people": [
+            "James Cameron",
+            "Ben Stiller"
+          ]
+        }
+      ],
+      "films": [
+        "Aliens",
+        "The Terminator"
+      ]
+    },
+    {
+      "source_ids": [
+        0
+      ],
+      "tag": "제작",
+      "title": "MCU 멀티버스 종료\n단일 세계관으로 개편",
+      "lines": [
+        {
+          "text": "마블 스튜디오 수장 케빈 파이기가 마블 시네마틱 유니버스를 단일 세계관으로 개편한다고 밝혔대요.",
+          "image_queries": [
+            "Walt Disney Studios Burbank",
+            "San Diego Convention Center"
+          ],
+          "people": [
+            "Kevin Feige"
+          ]
+        },
+        {
+          "text": "개봉 예정인 '어벤져스: 시크릿 워즈'를 끝으로 복잡했던 멀티버스 사가를 공식적으로 마무리한대요.",
+          "image_queries": [
+            "movie production studio",
+            "film studio backlot"
+          ],
+          "people": [
+            "Kevin Feige"
+          ]
+        },
+        {
+          "text": "'시크릿 워즈' 이후 프랜차이즈 전체를 전면 리셋해 한층 단순하고 직관적인 이야기로 돌아간대요.",
+          "image_queries": [
+            "film studio executive office",
+            "convention center auditorium"
+          ],
+          "people": []
+        }
+      ],
+      "films": [
+        "Avengers: Secret Wars",
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "source_ids": [
+        19
+      ],
+      "tag": "OTT",
+      "title": "톰 크루즈 '디거'\n12월 29일 안방 공개",
+      "lines": [
+        {
+          "text": "톰 크루즈 주연의 풍자 영화 '디거'가 오는 12월 29일 디지털 VOD 플랫폼을 통해 공개된대요.",
+          "image_queries": [
+            "Warner Bros Studios Burbank",
+            "home cinema living room"
+          ],
+          "people": [
+            "Tom Cruise",
+            "Alejandro G. Inarritu"
+          ]
+        },
+        {
+          "text": "알레한드로 곤살레스 이냐리투 감독 연출작으로 극장 개봉 후 88일 만에 안방극장을 찾는대요.",
+          "image_queries": [
+            "film editing suite",
+            "movie disc media shelf"
+          ],
+          "people": [
+            "Alejandro G. Inarritu"
+          ]
+        },
+        {
+          "text": "흥행에서는 아쉬운 성적을 거뒀지만 골든글로브 감독상과 남우주연상 후보에 올랐대요.",
+          "image_queries": [
+            "Beverly Hilton Hotel",
+            "red carpet backdrop"
+          ],
+          "people": [
+            "Tom Cruise"
+          ]
+        }
+      ],
+      "films": [
+        "Digger"
+      ]
+    }
+  ],
+  "weather": ""
+}
