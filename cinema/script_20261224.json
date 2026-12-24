@@ -1,0 +1,199 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        1,
+        17,
+        24,
+        34,
+        42
+      ],
+      "tag": "영화인",
+      "title": "클린트 이스트우드\n공식 사망 원인 발표",
+      "lines": [
+        {
+          "text": "할리우드 전설 클린트 이스트우드의 공식 사망 원인이 자연사로 확인됐대요.",
+          "image_queries": [
+            "Carmel-by-the-Sea",
+            "Hollywood Walk of Fame"
+          ],
+          "people": [
+            "Clint Eastwood"
+          ]
+        },
+        {
+          "text": "그의 대변인은 카멜 자택에서 평화롭게 세상을 떠났다고 발표했대요.",
+          "image_queries": [
+            "Carmel California landscape",
+            "ranch nature"
+          ],
+          "people": [
+            "Clint Eastwood"
+          ]
+        },
+        {
+          "text": "메릴 스트립과 레오나르도 디카프리오 등 동료 영화인들의 추모가 이어지고 있대요.",
+          "image_queries": [
+            "Dolby Theatre auditorium",
+            "Academy Awards stage"
+          ],
+          "people": [
+            "Meryl Streep",
+            "Leonardo DiCaprio"
+          ]
+        }
+      ],
+      "films": [
+        "The Bridges of Madison County",
+        "J. Edgar"
+      ]
+    },
+    {
+      "source_ids": [
+        18,
+        28,
+        33
+      ],
+      "tag": "개봉",
+      "title": "M. 나이트 샤말란\n신작 2028년 개봉",
+      "lines": [
+        {
+          "text": "감독 M. 나이트 샤말란의 차기작이 2028년 9월 22일 극장에서 개봉한대요.",
+          "image_queries": [
+            "Warner Bros Studios Burbank",
+            "cinema screen"
+          ],
+          "people": [
+            "M. Night Shyamalan"
+          ]
+        },
+        {
+          "text": "워너브러더스는 젠나 오르테가 주연 스릴러 '내스티'의 개봉일을 2027년 9월 17일로 확정했대요.",
+          "image_queries": [
+            "movie theater hall",
+            "Burbank California"
+          ],
+          "people": [
+            "Jenna Ortega"
+          ]
+        },
+        {
+          "text": "반면 라이언 레이놀즈 등이 출연하는 실사 합성 영화 '애니멀 프렌즈'는 개봉 일정에서 제외됐대요.",
+          "image_queries": [
+            "film studio lot",
+            "movie camera"
+          ],
+          "people": [
+            "Ryan Reynolds"
+          ]
+        }
+      ],
+      "films": [
+        "Nasty",
+        "Animal Friends"
+      ]
+    },
+    {
+      "source_ids": [
+        6
+      ],
+      "tag": "박스오피스",
+      "title": "'어벤져스: 둠스데이'\n한국 300만 돌파",
+      "lines": [
+        {
+          "text": "영화 '어벤져스: 둠스데이'가 국내 개봉 7일 만에 누적 관객 수 300만 명을 넘어섰대요.",
+          "image_queries": [
+            "CGV cinema marquee",
+            "South Korea multiplex theater"
+          ],
+          "people": []
+        }
+      ],
+      "films": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "source_ids": [
+        45
+      ],
+      "tag": "개봉",
+      "title": "코폴라 '메갈로폴리스'\n새해 극장 재개봉",
+      "lines": [
+        {
+          "text": "프란시스 포드 코폴라 감독의 영화 '메갈로폴리스'가 새해 첫날 극장에서 재개봉한대요.",
+          "image_queries": [
+            "movie theater projector",
+            "cinema auditorium seating"
+          ],
+          "people": [
+            "Francis Ford Coppola"
+          ]
+        },
+        {
+          "text": "북미 전역의 알라모 드래프트하우스 등 40개 이상의 극장에서 상영될 예정이래요.",
+          "image_queries": [
+            "Alamo Drafthouse cinema",
+            "Austin Texas theater"
+          ],
+          "people": []
+        },
+        {
+          "text": "상영 직후에는 코폴라 감독이 영화와 사회관을 밝히는 특별 영상도 함께 공개된대요.",
+          "image_queries": [
+            "Texas Theatre Dallas",
+            "movie premiere stage"
+          ],
+          "people": [
+            "Francis Ford Coppola"
+          ]
+        }
+      ],
+      "films": [
+        "Megalopolis"
+      ]
+    },
+    {
+      "source_ids": [
+        47
+      ],
+      "tag": "OTT",
+      "title": "잭 에프론 신작 코미디\n2027년 3월 공개",
+      "lines": [
+        {
+          "text": "배우 잭 에프론과 빌 페럴 주연의 코미디 영화 '저지먼트 데이'가 2027년 3월 12일 공개된대요.",
+          "image_queries": [
+            "Amazon Studios Culver City",
+            "Prime Video streaming interface"
+          ],
+          "people": [
+            "Zac Efron",
+            "Will Ferrell"
+          ]
+        },
+        {
+          "text": "아마존 MGM 스튜디오가 제작하며 프라임 비디오를 통해 전 세계 스트리밍된대요.",
+          "image_queries": [
+            "Culver City studio building",
+            "television screen home"
+          ],
+          "people": []
+        },
+        {
+          "text": "재판 방송 진행자를 인질로 잡는 출소자의 이야기를 다루며 니콜라스 스톨러 감독이 연출을 맡았대요.",
+          "image_queries": [
+            "television studio camera",
+            "courtroom set studio"
+          ],
+          "people": [
+            "Nicholas Stoller"
+          ]
+        }
+      ],
+      "films": [
+        "Judgment Day"
+      ]
+    }
+  ],
+  "weather": ""
+}
