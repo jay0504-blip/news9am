@@ -1,0 +1,167 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        24
+      ],
+      "tag": "생활",
+      "title": "편의점 상비약\n최대 20종 확대",
+      "lines": [
+        {
+          "text": "정부가 편의점에서 파는 안전상비의약품을 기존 11종에서 최대 20종까지 늘리기로 했어요.",
+          "image_queries": [
+            "convenience store shelves",
+            "pharmacy medicine bottles"
+          ]
+        },
+        {
+          "text": "알레르기약과 제산제 등이 새롭게 추가되고 판매처 기준도 완화할 방침이에요.",
+          "image_queries": [
+            "medicine box blister pack",
+            "convenience store exterior"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        3
+      ],
+      "tag": "법원",
+      "title": "헌재, 사상 첫\n대법 확정판결 취소",
+      "lines": [
+        {
+          "text": "헌법재판소가 대법원의 확정판결을 취소하는 사상 첫 결정을 내렸어요.",
+          "image_queries": [
+            "Constitutional Court of Korea",
+            "court gavel on bench"
+          ]
+        },
+        {
+          "text": "법원의 재판을 취소해 달라며 낸 헌법소원을 처음으로 인용한 건데 대법원은 후속 절차 마련에 나섰어요.",
+          "image_queries": [
+            "Supreme Court of Korea",
+            "courtroom interior"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        6
+      ],
+      "tag": "국제",
+      "title": "호르무즈 해협서\n유조선 4척 폭발",
+      "lines": [
+        {
+          "text": "이란 혁명수비대는 호르무즈 해협에서 유조선 4척이 기뢰와 충돌해 폭발했다고 밝혔어요.",
+          "image_queries": [
+            "oil tanker ship ocean",
+            "Strait of Hormuz aerial"
+          ]
+        },
+        {
+          "text": "주요 원유 수송로의 군사적 긴장이 커지면서 국제 유가도 3% 넘게 급등했어요.",
+          "image_queries": [
+            "oil refinery flames",
+            "cargo vessel sea"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        2,
+        26
+      ],
+      "tag": "국제",
+      "title": "성탄 휴전 앞두고\n우크라 대규모 공습",
+      "lines": [
+        {
+          "text": "러시아와 우크라이나가 성탄절 휴전을 불과 몇 시간 앞두고 막판까지 치열한 난타전을 벌였어요.",
+          "image_queries": [
+            "Kyiv skyline night",
+            "ruined building war"
+          ]
+        },
+        {
+          "text": "키이우와 자포리자 등 우크라이나 전역에 대규모 공습이 쏟아지며 최소 17명 이상 사망했어요.",
+          "image_queries": [
+            "damaged apartment Ukraine",
+            "emergency firefighters war"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        8
+      ],
+      "tag": "경제",
+      "title": "트럼프, 반도체법\n거부권 행사 시사",
+      "lines": [
+        {
+          "text": "도널드 트럼프 전 대통령이 반도체 수출 통제법에 거부권을 시사했어요.",
+          "image_queries": [
+            "semiconductor wafer cleanroom",
+            "United States Capitol"
+          ]
+        },
+        {
+          "text": "대규모 무역전쟁이 우려된다는 이유를 들며 법안 서명을 두고 고심하는 모양새예요.",
+          "image_queries": [
+            "microchip circuit board",
+            "cargo container port terminal"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        10
+      ],
+      "tag": "경제",
+      "title": "연말 소비심리\n석 달 연속 하락",
+      "lines": [
+        {
+          "text": "이달 소비자심리지수가 석 달 연속 떨어지면서 연말 특수 기대감이 싸늘하게 식었어요.",
+          "image_queries": [
+            "shopping mall empty",
+            "closed retail shop street"
+          ]
+        },
+        {
+          "text": "대출금리 상승 등의 영향으로 향후 집값이 오를 것이란 기대 지수도 9개월 만에 가장 큰 폭으로 떨어졌어요.",
+          "image_queries": [
+            "apartment complex Korea",
+            "real estate office sign"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        17
+      ],
+      "tag": "스포츠",
+      "title": "NC 김주원\n10년 310억 대박",
+      "lines": [
+        {
+          "text": "프로야구 NC 다이노스가 국가대표 유격수 김주원 선수와 10년 총액 310억 원에 계약했어요.",
+          "image_queries": [
+            "baseball stadium field lights",
+            "baseball glove and ball"
+          ]
+        },
+        {
+          "text": "이는 KBO 리그 역사상 단일 계약 기준 역대 최대 규모예요.",
+          "image_queries": [
+            "baseball home plate",
+            "baseball dugout empty"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "크리스마스이브인 오늘은 큰 추위 없이 온화하겠지만 미세먼지가 짙겠고, 성탄절인 내일 오후부터는 강한 한파가 찾아와요."
+}
