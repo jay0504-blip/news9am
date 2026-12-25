@@ -1,0 +1,132 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        13
+      ],
+      "tag": "업계",
+      "title": "아마존 스튜디오\n'아티피셜' 배급 포기",
+      "lines": [
+        {
+          "text": "아마존이 루카 구아다니노 감독의 신작 영화 '아티피셜'의 배급을 전격 포기했대요.",
+          "image_queries": [
+            "Amazon headquarters",
+            "film studio lot"
+          ],
+          "people": [
+            "Luca Guadagnino"
+          ]
+        },
+        {
+          "text": "앤디 제시 최고경영자가 시사를 마친 뒤 결정됐으며 배급권은 네온으로 넘어갔대요.",
+          "image_queries": [
+            "movie premiere carpet",
+            "executive boardroom"
+          ],
+          "people": [
+            "Luca Guadagnino"
+          ]
+        },
+        {
+          "text": "오픈AI의 샘 올트먼을 다룬 작품으로 배우 앤드루 가필드가 주연을 맡았대요.",
+          "image_queries": [
+            "Silicon Valley technology park",
+            "film production equipment"
+          ],
+          "people": [
+            "Andrew Garfield"
+          ]
+        }
+      ],
+      "films": [
+        "Artificial"
+      ]
+    },
+    {
+      "source_ids": [
+        8
+      ],
+      "tag": "신작",
+      "title": "신작 공포 영화\n예고편 역대 신기록",
+      "lines": [
+        {
+          "text": "커리 바커 감독의 공포 영화 '애니씽 벗 고스트' 예고편이 엄청난 인기를 끌었대요.",
+          "image_queries": [
+            "movie theater exterior",
+            "cinema marquee"
+          ],
+          "people": [
+            "Curry Barker"
+          ]
+        },
+        {
+          "text": "공개 24시간 만에 조회수 4,500만 회를 넘기며 포커스 피처스 역대 1위를 기록했대요.",
+          "image_queries": [
+            "cinema hall interior",
+            "movie screen audience"
+          ],
+          "people": [
+            "Curry Barker"
+          ]
+        },
+        {
+          "text": "유령 사냥꾼들의 이야기를 다룬 작품으로 5월 7일 극장에서 개봉한대요.",
+          "image_queries": [
+            "IMAX cinema entrance",
+            "film projection booth"
+          ],
+          "people": [
+            "David Harbour",
+            "Aaron Paul"
+          ]
+        }
+      ],
+      "films": [
+        "Anything But Ghosts"
+      ]
+    },
+    {
+      "source_ids": [
+        17
+      ],
+      "tag": "제작",
+      "title": "'더 길드' 영화화\n펀딩 700만 달러 돌파",
+      "lines": [
+        {
+          "text": "배우 펠리시아 데이가 웹시리즈 '더 길드'를 장편 영화로 제작한다고 공식 발표했대요.",
+          "image_queries": [
+            "film studio camera",
+            "sound stage set"
+          ],
+          "people": [
+            "Felicia Day"
+          ]
+        },
+        {
+          "text": "크라우드 펀딩을 통해 700만 달러 이상을 모으며 킥스타터 영화 역사상 최고 기록을 세웠대요.",
+          "image_queries": [
+            "crowdfunding office",
+            "movie production studio"
+          ],
+          "people": [
+            "Felicia Day"
+          ]
+        },
+        {
+          "text": "방영 20주년을 기념하는 이번 신작은 원작 출연진이 르네상스 축제 현장으로 떠나는 이야기래요.",
+          "image_queries": [
+            "Renaissance faire tents",
+            "outdoor festival stage"
+          ],
+          "people": [
+            "Felicia Day"
+          ]
+        }
+      ],
+      "films": [
+        "The Guild: Ren Faire'd"
+      ]
+    }
+  ],
+  "weather": ""
+}
