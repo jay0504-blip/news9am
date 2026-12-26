@@ -1,0 +1,127 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        4,
+        5,
+        8,
+        10
+      ],
+      "tag": "박스오피스",
+      "title": "어벤져스 둠스데이\n국내 400만 관객 돌파",
+      "lines": [
+        {
+          "text": "영화 '어벤져스: 둠스데이'가 개봉 10일 만에 국내 누적 관객 400만 명을 넘어섰대요.",
+          "image_queries": [
+            "CGV cinema Korea",
+            "Movie theater interior"
+          ],
+          "people": []
+        },
+        {
+          "text": "북미에서는 개봉 7일 만에 흥행 수익 5억 달러를 돌파하며 최단 기록 타이를 이뤘대요.",
+          "image_queries": [
+            "Dolby Theatre",
+            "Box office ticket counter"
+          ],
+          "people": []
+        },
+        {
+          "text": "크리스마스 이브에는 북미에서 2,420만 달러의 매출을 올리며 박스오피스 1위를 지켰대요.",
+          "image_queries": [
+            "Cinema marquee neon",
+            "IMAX theater screen"
+          ],
+          "people": []
+        }
+      ],
+      "films": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "source_ids": [
+        6,
+        8,
+        9
+      ],
+      "tag": "박스오피스",
+      "title": "주만지 오픈 월드\n전야 개봉 560만 달러",
+      "lines": [
+        {
+          "text": "액션 코미디 영화 '주만지: 오픈 월드'가 북미 전야 상영에서 560만 달러를 벌어들였대요.",
+          "image_queries": [
+            "Sony Pictures Studios",
+            "Movie theater seats"
+          ],
+          "people": [
+            "Dwayne Johnson"
+          ]
+        },
+        {
+          "text": "드웨인 존슨, 잭 블랙, 케빈 하트, 카렌 길런이 전작에 이어 다시 한번 출연했대요.",
+          "image_queries": [
+            "Hollywood Boulevard",
+            "Cinema entrance"
+          ],
+          "people": [
+            "Jack Black",
+            "Kevin Hart"
+          ]
+        },
+        {
+          "text": "북미 3,757개 극장에서 개봉한 이 작품은 첫 주말 최대 6,000만 달러를 거둘 전망이래요.",
+          "image_queries": [
+            "Multiplex cinema exterior",
+            "Box office sign"
+          ],
+          "people": []
+        }
+      ],
+      "films": [
+        "Jumanji: Open World"
+      ]
+    },
+    {
+      "source_ids": [
+        3,
+        6,
+        9
+      ],
+      "tag": "개봉",
+      "title": "로버트 에거스 신작\n공포 영화 '웨어울프'",
+      "lines": [
+        {
+          "text": "로버트 에거스 감독의 공포 영화 '웨어울프'가 전야제에서 230만 달러를 기록했대요.",
+          "image_queries": [
+            "Focus Features logo",
+            "Dark cinema hall"
+          ],
+          "people": [
+            "Robert Eggers"
+          ]
+        },
+        {
+          "text": "14세기 영국을 배경으로 한 이 영화는 잔혹한 묘사와 어두운 분위기로 화제를 모으고 있대요.",
+          "image_queries": [
+            "Old English countryside",
+            "Medieval castle forest"
+          ],
+          "people": []
+        },
+        {
+          "text": "제작비 5,000만 달러가 투입되었으며 개봉 첫 주말 1,700만 달러의 수익이 예상된대요.",
+          "image_queries": [
+            "Film camera projector",
+            "Movie theater screen"
+          ],
+          "people": []
+        }
+      ],
+      "films": [
+        "Werwulf"
+      ]
+    }
+  ],
+  "weather": ""
+}
