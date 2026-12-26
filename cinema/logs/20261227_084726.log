@@ -1,0 +1,67 @@
+시작 2026-12-27 08:14:30 KST, dry_run=False
+[수집] 12/26 21:00~12/27 08:14 사이 영화 소식 15개 (기간 밖 274개, 리뷰·미확인 매체 등 91개 제외)
+[본문] 전문지 기사 13개 중 13개 본문 확인
+  사용할 Gemini 모델 순서: ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash']
+  Gemini 오류(gemini-3.8-flash): 503
+  Gemini 오류(gemini-3.8-flash): 503
+  Gemini 오류(gemini-3.7-flash): 503
+  Gemini 오류(gemini-3.7-flash): 429
+[대본] 영화 소식 4개 작성
+  Gemini 오류(gemini-3.8-flash): 503
+  Gemini 오류(gemini-3.8-flash): 503
+  Gemini 오류(gemini-3.7-flash): 503
+  Gemini 오류(gemini-3.7-flash): 429
+  Gemini 오류(gemini-3.6-flash): 503
+  [검수] 수정: 특히 2028년 아카데미 시상식은 100주년을 맞이해 특별한 행사로 진행될 예정이래요. → 특히 2028년 아카데미 시상식은 100주년을 맞이한다고 해요.
+[검수] 문제 문장 1개 처리, 남은 뉴스 4개
+  Gemini 재시도(gemini-3.8-flash, 1): The read operation timed out
+  Gemini 오류(gemini-3.8-flash): 429
+  Gemini 오류(gemini-3.7-flash): 429
+  Gemini 오류(gemini-3.7-flash): 429
+  [날짜 검수] 제외: 미디어완 기업 인수 라이온스게이트 합병 (2027년 국제 영화 및 방송 시장 전망을 분석한 기획 기사입니다.)
+  [날짜 검수] 제외: 시상식 시즌 일정 2027년 스케줄 공개 (향후 시상식 일정을 정리하고 모아놓은 캘린더 정리 기사입니다.)
+[날짜 검수] 남은 뉴스 2개
+대본 AI 실패(1회차): 검수 후 뉴스가 너무 적음
+  Gemini 오류(gemini-3.8-flash): 429
+  Gemini 오류(gemini-3.8-flash): 429
+  Gemini 오류(gemini-3.7-flash): 429
+  Gemini 오류(gemini-3.7-flash): 503
+  Gemini 오류(gemini-3.6-flash): 503
+[대본] 영화 소식 4개 작성
+  Gemini 오류(gemini-3.8-flash): 429
+  Gemini 오류(gemini-3.8-flash): 503
+  Gemini 재시도(gemini-3.7-flash, 1): The read operation timed out
+  Gemini 오류(gemini-3.7-flash): 429
+[검수] 문제 문장 0개 처리, 남은 뉴스 4개
+  Gemini 오류(gemini-3.8-flash): 429
+  Gemini 오류(gemini-3.8-flash): 429
+  Gemini 오류(gemini-3.7-flash): 429
+  Gemini 오류(gemini-3.7-flash): 429
+  [날짜 검수] 제외: 미디어완-라이언스게이트 20억 달러 합병설 (2027년 업계 전망을 다룬 기획성 기사입니다.)
+  [날짜 검수] 제외: 영화 '웨어울프' 피 30리터 사용 (영화 특수분장 비하인드 및 인터뷰 내용을 다룬 기사입니다.)
+  [날짜 검수] 제외: 2027년 영화 시상식 주요 일정 확정 (시상식 시즌 일정을 종합해 제공하는 캘린더 정리 기사입니다.)
+[날짜 검수] 남은 뉴스 1개
+대본 AI 실패(2회차): 검수 후 뉴스가 너무 적음
+  Gemini 오류(gemini-3.8-flash): 429
+  Gemini 오류(gemini-3.8-flash): 429
+  Gemini 오류(gemini-3.7-flash): 429
+  Gemini 오류(gemini-3.7-flash): 429
+  Gemini 오류(gemini-3.6-flash): 429
+  Gemini 오류(gemini-3.6-flash): 429
+  Gemini 오류(gemini-3.5-flash): 429
+[대본] 영화 소식 4개 작성
+  Gemini 오류(gemini-3.8-flash): 429
+  Gemini 오류(gemini-3.8-flash): 503
+  Gemini 오류(gemini-3.7-flash): 429
+  Gemini 오류(gemini-3.7-flash): 429
+  [검수] 수정: 영화계는 100주년을 맞이하는 2028년 아카데미 시상식 준비에 본격적으로 들어간대요. → 2028년 아카데미 시상식은 100주년을 맞이한다고 해요.
+[검수] 문제 문장 1개 처리, 남은 뉴스 4개
+  Gemini 오류(gemini-3.8-flash): 429
+  Gemini 오류(gemini-3.8-flash): 429
+  Gemini 오류(gemini-3.7-flash): 429
+  Gemini 오류(gemini-3.7-flash): 429
+  Gemini 오류(gemini-3.6-flash): 503
+  [날짜 검수] 제외: 미디어완·라이언스게이트 20억 달러 합병 추진 (2027년 미디어 업계 주요 이슈를 전망하는 기획 기사에서 언급된 내용입니다.)
+  [날짜 검수] 제외: 할리우드 주요 시상식 2년 치 일정 확정 (시상식 일정을 종합하여 업데이트한 시상식 캘린더 정리 기사입니다.)
+[날짜 검수] 남은 뉴스 2개
+대본 AI 실패(3회차): 검수 후 뉴스가 너무 적음
