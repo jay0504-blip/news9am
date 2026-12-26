@@ -1,0 +1,180 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        0,
+        17
+      ],
+      "tag": "날씨",
+      "title": "올겨울 최강 한파\n체감 영하 20도",
+      "lines": [
+        {
+          "text": "주말 동안 전국에 올겨울 들어 가장 강한 북극 한파가 찾아왔어요.",
+          "image_queries": [
+            "snowy city street",
+            "cold winter freeze"
+          ]
+        },
+        {
+          "text": "서울 아침 기온이 영하 12도 이하로 떨어지고 체감 온도는 영하 20도까지 내려간대요.",
+          "image_queries": [
+            "thermometer subzero weather",
+            "frozen street"
+          ]
+        },
+        {
+          "text": "서해안과 호남 지방을 중심으로는 당분간 많은 눈이 내릴 것으로 예상돼요.",
+          "image_queries": [
+            "heavy snowfall road",
+            "snow blizzard"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        5,
+        28
+      ],
+      "tag": "국제",
+      "title": "미국 성탄절 폭풍\n항공 대란·정전",
+      "lines": [
+        {
+          "text": "크리스마스 연휴 동안 미국 전역에 기록적인 폭풍우와 폭설이 덮쳤어요.",
+          "image_queries": [
+            "winter storm america",
+            "blizzard city"
+          ]
+        },
+        {
+          "text": "뉴욕 등 주요 도시에서 비행기가 무더기 결항되고 20만 가구가 정전됐대요.",
+          "image_queries": [
+            "airport flight cancel board",
+            "power outage blackout"
+          ]
+        },
+        {
+          "text": "관측 이래 가장 많은 비가 내리면서 홍수와 교통 대란 피해가 이어졌어요.",
+          "image_queries": [
+            "flooded street car",
+            "road closure sign"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        4
+      ],
+      "tag": "국제",
+      "title": "남미 최악 엘니뇨\n페루 산사태 참사",
+      "lines": [
+        {
+          "text": "슈퍼 엘니뇨 현상으로 남미 지역에 폭우와 산사태가 잇따르고 있어요.",
+          "image_queries": [
+            "heavy rain flood",
+            "landslide disaster"
+          ]
+        },
+        {
+          "text": "페루에서는 대형 산사태가 발생해 사망자가 최소 73명으로 늘어났대요.",
+          "image_queries": [
+            "mudslide south america",
+            "disaster rescue scene"
+          ]
+        },
+        {
+          "text": "성탄절에도 실종자를 찾기 위한 수색과 구조 작업이 계속 이어졌어요.",
+          "image_queries": [
+            "search and rescue operation",
+            "flooded village"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        6
+      ],
+      "tag": "경제",
+      "title": "트럼프 반도체 통제\n중국 보복 예고",
+      "lines": [
+        {
+          "text": "트럼프 당선인이 대중국 반도체 수출통제법에 곧 서명하겠다고 밝혔어요.",
+          "image_queries": [
+            "semiconductor microchip",
+            "silicon wafer"
+          ]
+        },
+        {
+          "text": "미국과 중국의 인공지능 기술 격차를 더 벌리겠다는 구상으로 알려졌어요.",
+          "image_queries": [
+            "artificial intelligence server",
+            "technology trade"
+          ]
+        },
+        {
+          "text": "중국 측이 강력한 보복을 예고하면서 양국의 무역 갈등이 다시 고조되고 있어요.",
+          "image_queries": [
+            "container ship port",
+            "international trade concept"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        18
+      ],
+      "tag": "사회",
+      "title": "대학·기업 해킹 범죄\n랜섬웨어 조직원 송환",
+      "lines": [
+        {
+          "text": "국내 대학과 기업 전산망을 마비시켰던 국제 랜섬웨어 조직원이 국내로 송환됐어요.",
+          "image_queries": [
+            "cyber security server",
+            "police airport extradition"
+          ]
+        },
+        {
+          "text": "이들은 해킹 후 비트코인을 요구하며 시스템 720대를 암호화한 혐의를 받고 있어요.",
+          "image_queries": [
+            "computer screen hacking",
+            "bitcoin cryptocurrency"
+          ]
+        },
+        {
+          "text": "경찰은 인터폴 적색수배 5년 만에 피의자 신병을 확보해 수사를 이어가고 있어요.",
+          "image_queries": [
+            "korea police logo",
+            "court handcuff concept"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        7
+      ],
+      "tag": "IT",
+      "title": "네덜란드 메타 AI안경\n판매 중단 조치",
+      "lines": [
+        {
+          "text": "네덜란드 당국이 메타의 스마트 AI 안경에 대해 판매 중단 명령을 내렸어요.",
+          "image_queries": [
+            "smart glasses device",
+            "wearable technology"
+          ]
+        },
+        {
+          "text": "안경에 탑재된 카메라와 AI 기능이 사생활을 침해할 위험이 크다는 이유예요.",
+          "image_queries": [
+            "privacy concern concept",
+            "camera lens privacy"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "전국에 올겨울 최강 북극 한파가 찾아와 서울 체감 기온이 영하 20도까지 떨어지고 서해안에는 많은 눈이 내리겠어요."
+}
