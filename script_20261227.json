@@ -1,0 +1,143 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        16
+      ],
+      "tag": "안보",
+      "title": "핵잠수함 건조 절차 착수\n미국과 핵연료 협의",
+      "lines": [
+        {
+          "text": "이 대통령이 원자력 추진 잠수함 건조 절차를 이미 시작했다고 밝혔어요.",
+          "image_queries": [
+            "submarine military",
+            "nuclear submarine naval"
+          ]
+        },
+        {
+          "text": "잠수함에 쓰일 핵연료를 도입하기 위해 미국 측과 관련 절차를 협의 중이라고 전했답니다.",
+          "image_queries": [
+            "naval shipyard",
+            "submarine dock"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        2
+      ],
+      "tag": "국제",
+      "title": "성탄 휴전 끝나자마자\n키이우에 미사일 공격",
+      "lines": [
+        {
+          "text": "러시아가 성탄절 48시간 휴전이 끝나자마자 우크라이나 키이우를 공격했어요.",
+          "image_queries": [
+            "Kyiv cityscape skyline",
+            "missile smoke"
+          ]
+        },
+        {
+          "text": "현지에서는 이번 공습에 북한산 미사일도 사용된 것으로 파악하고 있어요.",
+          "image_queries": [
+            "missile launch military",
+            "damaged building rubble"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        3
+      ],
+      "tag": "국제",
+      "title": "미 공중급유기 전진 배치\n쿠바 앞바다 군사 긴장",
+      "lines": [
+        {
+          "text": "미국의 공중급유기 19대가 플로리다로 이동하고 헬기 탑재 군함이 쿠바 앞바다에 접근했어요.",
+          "image_queries": [
+            "aerial refueling aircraft",
+            "military aircraft flight"
+          ]
+        },
+        {
+          "text": "쿠바 공격 가능성에 대한 우려가 커지자 미 공화당 일각에서도 제동을 걸고 나섰대요.",
+          "image_queries": [
+            "naval warship ocean",
+            "US Navy ship sea"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        28
+      ],
+      "tag": "경제",
+      "title": "러시아산 LNG 빗장\n운반선 입항 서둘러",
+      "lines": [
+        {
+          "text": "유럽연합이 1월 1일부터 러시아산 액화천연가스 수입 차단에 나서기로 했어요.",
+          "image_queries": [
+            "LNG tanker ship",
+            "liquefied natural gas terminal"
+          ]
+        },
+        {
+          "text": "제재를 앞두고 러시아 운반선들이 서둘러 유럽 항구로 향하면서 병목 현상까지 빚어지고 있대요.",
+          "image_queries": [
+            "cargo port terminal",
+            "lng carrier ocean"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        20
+      ],
+      "tag": "안보",
+      "title": "끊어진 다리 1시간 만에\n신형 전술교량 개발 완료",
+      "lines": [
+        {
+          "text": "끊어진 다리를 1시간 만에 다시 연결하는 국산 '전술교량-II'가 개발되었어요.",
+          "image_queries": [
+            "military bridge vehicle",
+            "armored vehicle road"
+          ]
+        },
+        {
+          "text": "무거운 K-2 전차도 거뜬히 건널 수 있어서 군 기동력이 크게 향상될 것으로 기대된대요.",
+          "image_queries": [
+            "battle tank exercise",
+            "military tactical vehicle"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        17
+      ],
+      "tag": "사회",
+      "title": "올해 마지막 로또 1등\n15명 각각 20억 원",
+      "lines": [
+        {
+          "text": "제1256회 로또복권 추첨에서 1등 당첨번호 6개를 모두 맞힌 당첨자가 15명 나왔어요.",
+          "image_queries": [
+            "lottery ticket machine",
+            "money cash korean won"
+          ]
+        },
+        {
+          "text": "1등 당첨금은 각각 약 20억 1천만 원씩 돌아가게 되었답니다.",
+          "image_queries": [
+            "banknotes money bundle",
+            "financial economy cash"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "광주와 전남 지역에는 시간당 5cm 안팎의 강한 눈이 쏟아져 최고 10에서 20cm 이상의 폭설이 내릴 것으로 보여 빙판길 조심하셔야겠어요."
+}
