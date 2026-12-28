@@ -1,0 +1,95 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        12
+      ],
+      "tag": "국제",
+      "title": "트럼프 반도체 법안\n서명 거부 파장",
+      "lines": [
+        {
+          "text": "트럼프 미국 대통령 당선인이 대중 반도체 수출통제법에 서명을 거부하겠다고 밝혔어요.",
+          "image_queries": [
+            "semiconductor microchip silicon",
+            "Capitol Hill Washington DC"
+          ]
+        },
+        {
+          "text": "해당 법안이 자칫 3차 세계대전을 부를 수도 있다며 강하게 비판했는데요.",
+          "image_queries": [
+            "semiconductor microchip silicon",
+            "Capitol Hill Washington DC"
+          ]
+        },
+        {
+          "text": "다만 거부권을 직접 행사하지 않고 법안이 자연 발효되도록 둘 것으로 알려졌습니다.",
+          "image_queries": [
+            "semiconductor microchip silicon",
+            "Capitol Hill Washington DC"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        10
+      ],
+      "tag": "국제",
+      "title": "성탄 휴전 끝나자\n러 우크라 공방 격화",
+      "lines": [
+        {
+          "text": "성탄절 한시적 휴전이 끝나자마자 러시아와 우크라이나의 공격이 다시 격화됐어요.",
+          "image_queries": [
+            "drone sky danger",
+            "night sky explosions"
+          ]
+        },
+        {
+          "text": "러시아의 공습으로 우크라이나에서 12명이 사망하는 인명 피해가 발생했습니다.",
+          "image_queries": [
+            "drone sky danger",
+            "night sky explosions"
+          ]
+        },
+        {
+          "text": "우크라이나 역시 자국산 미사일을 섞어 쏘며 러시아 내부 군수 공장을 타격했습니다.",
+          "image_queries": [
+            "drone sky danger",
+            "night sky explosions"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        11
+      ],
+      "tag": "국제",
+      "title": "이스라엘 공습\n헤즈볼라 사령관 사망",
+      "lines": [
+        {
+          "text": "이스라엘군이 레바논 지역을 공습해 헤즈볼라의 핵심 군사령관을 제거했다고 발표했어요.",
+          "image_queries": [
+            "Lebanon landscape city",
+            "smoke rising skyline"
+          ]
+        },
+        {
+          "text": "이스라엘은 사령관 제거에 이어 레바논 동부 지역에 연쇄 공습을 이어갔는데요.",
+          "image_queries": [
+            "Lebanon landscape city",
+            "smoke rising skyline"
+          ]
+        },
+        {
+          "text": "이란 정부는 이번 공습을 명백한 테러 행위라며 강력히 규탄했습니다.",
+          "image_queries": [
+            "Lebanon landscape city",
+            "smoke rising skyline"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "월요일인 오늘 낮부터는 기온이 다소 올라 간신히 영상권을 회복하겠지만, 녹은 눈이 얼어붙는 살얼음에 주의해야 해요."
+}
