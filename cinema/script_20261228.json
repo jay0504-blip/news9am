@@ -1,0 +1,220 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        0,
+        1
+      ],
+      "tag": "영화인",
+      "title": "엠마 왓슨\\n옥스퍼드 석사 졸업",
+      "lines": [
+        {
+          "text": "배우 엠마 왓슨이 옥스퍼드 대학교에서 문예창작 석사 학위를 공식 취득했대요.",
+          "image_queries": [
+            "University of Oxford",
+            "Bodleian Library"
+          ],
+          "people": [
+            "Emma Watson"
+          ]
+        },
+        {
+          "text": "왓슨은 졸업 사진과 함께 자신의 시를 연재할 개인 뉴스레터 개설을 알렸어요.",
+          "image_queries": [
+            "University of Oxford",
+            "Oxford University Press"
+          ],
+          "people": [
+            "Emma Watson"
+          ]
+        },
+        {
+          "text": "영화 '작은 아씨들' 이후 활동을 쉬어 온 그녀는 학생의 삶에서 큰 희망을 얻었대요.",
+          "image_queries": [
+            "University of Oxford",
+            "Bodleian Library"
+          ],
+          "people": [
+            "Emma Watson",
+            "Greta Gerwig"
+          ]
+        }
+      ],
+      "films": [
+        "Little Women"
+      ]
+    },
+    {
+      "source_ids": [
+        2,
+        16,
+        24
+      ],
+      "tag": "업계",
+      "title": "디즈니 전세계\\n60억 달러 돌파",
+      "lines": [
+        {
+          "text": "월트 디즈니 스튜디오가 올해 전 세계 박스오피스 매출 60억 달러를 돌파했대요.",
+          "image_queries": [
+            "Walt Disney Studios Burbank",
+            "El Capitan Theatre"
+          ],
+          "people": []
+        },
+        {
+          "text": "올해 영화 배급사 중 최초의 기록이며 디즈니 통산 여섯 번째 대기록이래요.",
+          "image_queries": [
+            "Walt Disney Studios Burbank",
+            "Dolby Theatre"
+          ],
+          "people": []
+        },
+        {
+          "text": "전 세계 15억 달러를 넘긴 '어벤져스: 둠스데이'와 10억 달러를 돌파한 '토이 스토리 5'가 흥행을 이끌었대요.",
+          "image_queries": [
+            "El Capitan Theatre",
+            "Dolby Theatre"
+          ],
+          "people": []
+        }
+      ],
+      "films": [
+        "Avengers: Doomsday",
+        "Toy Story 5"
+      ]
+    },
+    {
+      "source_ids": [
+        5,
+        21
+      ],
+      "tag": "개봉",
+      "title": "샤룩 칸 신작 '킹'\\n종교 논란에 편집",
+      "lines": [
+        {
+          "text": "인도 톱스타 샤룩 칸 주연의 블록버스터 '킹'에서 특정 격투 장면이 전격 삭제됐대요.",
+          "image_queries": [
+            "Kolkata cinema",
+            "Mumbai film city"
+          ],
+          "people": [
+            "Shah Rukh Khan"
+          ]
+        },
+        {
+          "text": "힌두교 여신 분장을 한 전투 장면에 대해 우익 종교 단체의 거센 반발이 일어났대요.",
+          "image_queries": [
+            "Kolkata cinema",
+            "film studio Mumbai"
+          ],
+          "people": [
+            "Shah Rukh Khan",
+            "Siddharth Anand"
+          ]
+        },
+        {
+          "text": "제작진은 논란이 된 3분 분량을 즉각 편집해 뺀 수정본으로 극장 상영을 이어가고 있대요.",
+          "image_queries": [
+            "Mumbai film city",
+            "Kolkata cinema"
+          ],
+          "people": [
+            "Shah Rukh Khan",
+            "Siddharth Anand"
+          ]
+        }
+      ],
+      "films": [
+        "King"
+      ]
+    },
+    {
+      "source_ids": [
+        4,
+        25
+      ],
+      "tag": "박스오피스",
+      "title": "루카 구아다니노\\n'아티피셜' 매진 돌풍",
+      "lines": [
+        {
+          "text": "루카 구아다니노 감독의 신작 영화 '아티피셜'이 북미 제한 상영에서 매진 돌풍을 일으켰대요.",
+          "image_queries": [
+            "movie theater marquee",
+            "AMC Theatres"
+          ],
+          "people": [
+            "Luca Guadagnino"
+          ]
+        },
+        {
+          "text": "단 5개 극장에서 개봉해 스크린당 평균 9만 1천 달러가 넘는 높은 흥행 수익을 올렸대요.",
+          "image_queries": [
+            "movie theater marquee",
+            "Regal Cinemas"
+          ],
+          "people": [
+            "Luca Guadagnino"
+          ]
+        },
+        {
+          "text": "오픈AI 창립 실화를 다룬 이 작품은 관객들의 폭발적인 반응 속에 1월 8일 확대 개봉한대요.",
+          "image_queries": [
+            "AMC Theatres",
+            "Regal Cinemas"
+          ],
+          "people": [
+            "Luca Guadagnino"
+          ]
+        }
+      ],
+      "films": [
+        "Artificial"
+      ]
+    },
+    {
+      "source_ids": [
+        14,
+        23
+      ],
+      "tag": "개봉",
+      "title": "칸 황금종려상\\n'피오르' 2월 개봉",
+      "lines": [
+        {
+          "text": "올해 칸 영화제 황금종려상을 수상한 화제작 '피오르'가 내년 2월 국내 개봉한대요.",
+          "image_queries": [
+            "Palais des Festivals et des Congres",
+            "Busan Cinema Center"
+          ],
+          "people": [
+            "Sebastian Stan"
+          ]
+        },
+        {
+          "text": "칸에서 박찬욱 감독이 수상작을 직접 호명해 큰 주목을 받았던 영화예요.",
+          "image_queries": [
+            "Palais des Festivals et des Congres",
+            "Cannes Croisette"
+          ],
+          "people": [
+            "Park Chan-wook",
+            "Sebastian Stan"
+          ]
+        },
+        {
+          "text": "할리우드 배우 세바스찬 스탠이 주연을 맡아 밀도 높은 연기를 선보인 작품이래요.",
+          "image_queries": [
+            "Palais des Festivals et des Congres",
+            "Busan Cinema Center"
+          ],
+          "people": [
+            "Sebastian Stan"
+          ]
+        }
+      ],
+      "films": [
+        "Fjord"
+      ]
+    }
+  ],
+  "weather": ""
+}
