@@ -1,0 +1,75 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        14,
+        16
+      ],
+      "tag": "경제",
+      "title": "미 쿠바 공습 파장\n증시 하락·엔저 심화",
+      "lines": [
+        {
+          "text": "미국의 쿠바 공습과 반도체 규제 여파로 뉴욕증시 나스닥 지수가 0.4% 하락했습니다.",
+          "image_queries": [
+            "New York Stock Exchange",
+            "Japanese yen currency notes"
+          ]
+        },
+        {
+          "text": "지정학적 불안감이 커지며 엔·달러 환율이 163엔에 근접하는 등 엔화 약세도 이어졌대요.",
+          "image_queries": [
+            "New York Stock Exchange",
+            "Japanese yen currency notes"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        3
+      ],
+      "tag": "법원",
+      "title": "헌재, 조희대 탄핵\n회피 없이 진행 결정",
+      "lines": [
+        {
+          "text": "헌법재판소가 조희대 대법원장 탄핵 심판을 재판관 회피 없이 진행하기로 결정했어요.",
+          "image_queries": [
+            "Constitutional Court of Korea",
+            "gavel judge courtroom"
+          ]
+        },
+        {
+          "text": "조 대법원장 측도 재판관 기피 신청을 하지 않기로 하며 9인 체제 정면 승부에 나섰습니다.",
+          "image_queries": [
+            "Constitutional Court of Korea",
+            "gavel judge courtroom"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        12
+      ],
+      "tag": "국제",
+      "title": "푸틴 핀란드 영공 침범\n기술 결함 탓 인정",
+      "lines": [
+        {
+          "text": "푸틴 러시아 대통령이 자국 순항미사일의 핀란드 영공 침범을 공식 인정했습니다.",
+          "image_queries": [
+            "Finland map flag",
+            "cruise missile sky"
+          ]
+        },
+        {
+          "text": "푸틴 대통령은 이번 사건이 의도적인 것이 아니라 기술적 오작동 탓이라고 해명했대요.",
+          "image_queries": [
+            "Finland map flag",
+            "cruise missile sky"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "오늘 출근길은 영하권 추위와 빙판길을 주의하셔야겠고, 내일 아침엔 기온이 마이너스 12도까지 떨어질 전망이에요."
+}
