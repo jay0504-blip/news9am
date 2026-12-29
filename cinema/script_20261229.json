@@ -1,0 +1,210 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        43
+      ],
+      "tag": "박스오피스",
+      "title": "'듄: 파트 3'\n아이맥스 1억 달러",
+      "lines": [
+        {
+          "text": "영화 '듄: 파트 3'가 개봉 10일 만에 글로벌 아이맥스 매출 1억 달러를 돌파했대요.",
+          "image_queries": [
+            "IMAX theatre auditorium",
+            "Warner Bros Studios Burbank"
+          ],
+          "people": [
+            "Denis Villeneuve"
+          ]
+        },
+        {
+          "text": "이는 '듄' 시리즈 역사상 가장 빠른 속도로 아이맥스 1억 달러를 달성한 신기록이래요.",
+          "image_queries": [
+            "IMAX film projector",
+            "Grauman Chinese Theatre"
+          ],
+          "people": [
+            "Denis Villeneuve"
+          ]
+        },
+        {
+          "text": "전 세계 70밀리미터 아이맥스 극장 대부분이 매진되며 1월까지 예매 흥행을 이어간대요.",
+          "image_queries": [
+            "Movie theater seats",
+            "Lincoln Square IMAX cinema"
+          ],
+          "people": []
+        }
+      ],
+      "films": [
+        "Dune: Part Three"
+      ]
+    },
+    {
+      "source_ids": [
+        11,
+        33
+      ],
+      "tag": "업계",
+      "title": "AI '귀멸의 칼날'\n소니 저작권 삭제",
+      "lines": [
+        {
+          "text": "개인이 인공지능으로 만든 103분 분량의 '귀멸의 칼날' 팬 영화가 전격 삭제됐대요.",
+          "image_queries": [
+            "Computer workstation video editing",
+            "Anime production studio Tokyo"
+          ],
+          "people": []
+        },
+        {
+          "text": "제작자는 5일 동안 2천 달러 상당의 크레딧을 들여 애니메이션을 완성했다고 밝혔어요.",
+          "image_queries": [
+            "Artificial intelligence computer graphics",
+            "Digital art workspace"
+          ],
+          "people": []
+        },
+        {
+          "text": "소니 뮤직 재팬이 저작권 침해를 이유로 엑스와 유튜브의 원본 영상을 모두 내렸대요.",
+          "image_queries": [
+            "Sony Music Entertainment headquarters Tokyo",
+            "Minato ward Tokyo cityscape"
+          ],
+          "people": []
+        }
+      ],
+      "films": [
+        "Demon Slayer: Kimetsu no Yaiba"
+      ]
+    },
+    {
+      "source_ids": [
+        13,
+        20,
+        26,
+        31,
+        36,
+        44,
+        47,
+        49,
+        51
+      ],
+      "tag": "시상식",
+      "title": "영화 '가능한 사랑'\n미국·이탈리아 수상",
+      "lines": [
+        {
+          "text": "한국 영화 '가능한 사랑'이 미국과 이탈리아에서 잇따라 수상 소식을 전해왔대요.",
+          "image_queries": [
+            "Film awards ceremony stage",
+            "Capri island coast"
+          ],
+          "people": [
+            "Lee Chang-dong"
+          ]
+        },
+        {
+          "text": "이탈리아 카프리영화제와 미국 조지아 영화비평가협회에서 국제영화상을 받았대요.",
+          "image_queries": [
+            "Atlanta Georgia downtown skyline",
+            "Cinema auditorium festival"
+          ],
+          "people": [
+            "Lee Chang-dong"
+          ]
+        }
+      ],
+      "films": [
+        "Possible Love"
+      ]
+    },
+    {
+      "source_ids": [
+        0,
+        4
+      ],
+      "tag": "영화인",
+      "title": "네온 성장 이끈\n제프 도이치먼 사임",
+      "lines": [
+        {
+          "text": "인디 영화 배급사 네온의 개국공신인 제프 도이치먼 대표가 10년 만에 사임한대요.",
+          "image_queries": [
+            "Dolby Theatre Hollywood",
+            "Film distributor office building"
+          ],
+          "people": [
+            "Jeff Deutchman",
+            "Tom Quinn"
+          ]
+        },
+        {
+          "text": "그는 재직 기간 동안 '기생충'과 '아노라' 등 아카데미 작품상을 받은 작품들의 개봉을 지켜보았대요.",
+          "image_queries": [
+            "Academy Museum of Motion Pictures",
+            "Palais des Festivals Cannes"
+          ],
+          "people": [
+            "Jeff Deutchman"
+          ]
+        },
+        {
+          "text": "네온의 제작과 구매 부문을 총괄해 온 그는 올해 말을 끝으로 회사를 떠난다고 공식 발표했어요.",
+          "image_queries": [
+            "New York City film office",
+            "Sundance Film Festival Park City"
+          ],
+          "people": [
+            "Jeff Deutchman",
+            "Tom Quinn"
+          ]
+        }
+      ],
+      "films": [
+        "Parasite",
+        "Anora"
+      ]
+    },
+    {
+      "source_ids": [
+        17
+      ],
+      "tag": "OTT",
+      "title": "넷플릭스 신작\n크라이테리온 합류",
+      "lines": [
+        {
+          "text": "넷플릭스의 스페인 영화 '라 볼라 네그라'가 크라이테리온 컬렉션으로 전격 출시된대요.",
+          "image_queries": [
+            "Criterion Collection headquarters New York",
+            "Netflix Los Angeles headquarters"
+          ],
+          "people": [
+            "Javier Ambrossi",
+            "Javier Calvo"
+          ]
+        },
+        {
+          "text": "칸 영화제 감독상을 받은 이 작품은 2027년에 블루레이와 4K 디스크로 선보일 예정이래요.",
+          "image_queries": [
+            "Palais des Festivals et des Congres",
+            "Blu-ray disc manufacture plant"
+          ],
+          "people": [
+            "Javier Ambrossi",
+            "Javier Calvo"
+          ]
+        },
+        {
+          "text": "스트리밍 중심의 넷플릭스 영화가 물리 매체로 출시되는 것은 매우 드문 사례로 손꼽힌대요.",
+          "image_queries": [
+            "Video boutique retail store",
+            "Home theater media library"
+          ],
+          "people": []
+        }
+      ],
+      "films": [
+        "La Bola Negra"
+      ]
+    }
+  ],
+  "weather": ""
+}
