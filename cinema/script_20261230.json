@@ -1,0 +1,118 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        18
+      ],
+      "tag": "업계",
+      "title": "극장서 듣는 해설\n감독 코멘터리 공개",
+      "lines": [
+        {
+          "text": "영화 '어벤져스: 둠스데이'의 감독 음성 해설이 극장 상영 중에 전격 공개된대요.",
+          "image_queries": [
+            "El Capitan Theatre",
+            "movie theater auditorium"
+          ],
+          "people": [
+            "Anthony Russo",
+            "Joe Russo"
+          ]
+        },
+        {
+          "text": "관객들은 이번 주 금요일부터 전용 앱을 통해 루소 형제의 해설을 무료로 들을 수 있어요.",
+          "image_queries": [
+            "cinema projector",
+            "movie theater audience"
+          ],
+          "people": [
+            "Anthony Russo",
+            "Joe Russo"
+          ]
+        },
+        {
+          "text": "마블 영화가 극장에서 상영되는 도중에 감독 코멘터리를 지원하는 것은 이번이 처음이래요.",
+          "image_queries": [
+            "Walt Disney Studios Burbank",
+            "Marvel Studios headquarters"
+          ],
+          "people": []
+        }
+      ],
+      "films": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "source_ids": [
+        49
+      ],
+      "tag": "OTT",
+      "title": "스파이더맨 신작\n넷플릭스 확장판",
+      "lines": [
+        {
+          "text": "전 세계에서 25억 4천만 달러를 번 '스파이더맨: 브랜드 뉴 데이'가 넷플릭스에 상륙했대요.",
+          "image_queries": [
+            "Netflix headquarters",
+            "Los Angeles premiere cinema"
+          ],
+          "people": []
+        },
+        {
+          "text": "이번에 공개된 버전은 극장 개봉판에 새로운 장면들을 더한 특별 확장판이라고 해요.",
+          "image_queries": [
+            "Sony Pictures Studios",
+            "cinema screen"
+          ],
+          "people": [
+            "Sadie Sink"
+          ]
+        },
+        {
+          "text": "역대 박스오피스 3위에 오른 이 작품은 12월 29일부터 스트리밍 서비스를 시작했대요.",
+          "image_queries": [
+            "Netflix Los Angeles",
+            "home theater setup"
+          ],
+          "people": []
+        }
+      ],
+      "films": [
+        "Spider-Man: Brand New Day"
+      ]
+    },
+    {
+      "source_ids": [
+        21,
+        27,
+        33
+      ],
+      "tag": "시상식",
+      "title": "춘사국제영화제\n최명길 특별상 수상",
+      "lines": [
+        {
+          "text": "제30회 춘사국제영화제에서 배우 최명길이 심사위원 특별상을 수상하는 영예를 안았대요.",
+          "image_queries": [
+            "red carpet event",
+            "award ceremony stage"
+          ],
+          "people": [
+            "Choi Myung-gil"
+          ]
+        },
+        {
+          "text": "최명길은 홍상수 감독과의 첫 호흡이자 32년 만의 트로피에 감사하다는 소감을 밝혔어요.",
+          "image_queries": [
+            "film festival stage",
+            "press conference backdrop"
+          ],
+          "people": [
+            "Choi Myung-gil",
+            "Hong Sang-soo"
+          ]
+        }
+      ],
+      "films": []
+    }
+  ],
+  "weather": ""
+}
