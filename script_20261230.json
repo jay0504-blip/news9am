@@ -1,0 +1,120 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        0
+      ],
+      "tag": "안보",
+      "title": "김정은 \"트럼프에 좋은 감정\"\n\"한국은 무조건 배척\"",
+      "lines": [
+        {
+          "text": "북한 김정은 국무위원장이 트럼프 미국 대통령 당선인에게 여전히 좋은 감정을 갖고 있다고 밝혔어요.",
+          "image_queries": [
+            "North Korea flag",
+            "Korean Peninsula map"
+          ]
+        },
+        {
+          "text": "하지만 한국에 대해선 무조건적인 배척 대상이라며 대립적인 태도를 명확히 했습니다.",
+          "image_queries": [
+            "DMZ Korea border",
+            "Korean military exercise"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        13
+      ],
+      "tag": "IT",
+      "title": "구글 최첨단 AI 코드 유출\nFBI 전격 수사 착수",
+      "lines": [
+        {
+          "text": "구글의 차세대 인공지능 모델인 '제미나이 4'의 소스코드가 해킹으로 유출됐대요.",
+          "image_queries": [
+            "Google logo headquarters",
+            "cyber security data server"
+          ]
+        },
+        {
+          "text": "성탄절에 일어난 이번 해킹 사건에 대해 미국 FBI가 본격적인 수사에 나섰습니다.",
+          "image_queries": [
+            "FBI badge building",
+            "hacker computer screen"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        11
+      ],
+      "tag": "국제",
+      "title": "푸틴, 핀란드 영공 침범 인정\n이례적 공식 사과",
+      "lines": [
+        {
+          "text": "러시아 푸틴 대통령이 러시아 미사일의 핀란드 영공 침범 사실을 공식 인정했어요.",
+          "image_queries": [
+            "Finland flag",
+            "Russian missile system"
+          ]
+        },
+        {
+          "text": "푸틴 대통령은 핀란드에 이례적으로 사과의 뜻을 전한 것으로 확인됐습니다.",
+          "image_queries": [
+            "Kremlin Moscow building",
+            "Helsinki cityscape"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        19
+      ],
+      "tag": "연예",
+      "title": "배구여제 김연경\nMBC 연예대상 수상",
+      "lines": [
+        {
+          "text": "배구선수 김연경 씨가 올해 MBC 연예대상에서 대상을 거머쥐었어요.",
+          "image_queries": [
+            "trophy award ceremony",
+            "volleyball court net"
+          ]
+        },
+        {
+          "text": "여성 운동선수가 MBC 연예대상을 수상한 것은 이번이 처음이라고 해요.",
+          "image_queries": [
+            "broadcasting studio camera",
+            "stage spotlight trophy"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        26
+      ],
+      "tag": "생활",
+      "title": "사망자 10명 중 8명 만성질환\n진료비 100조 원 육박",
+      "lines": [
+        {
+          "text": "지난해 우리나라 사망자의 약 80%가 만성질환으로 인해 사망한 것으로 집계됐어요.",
+          "image_queries": [
+            "hospital medical checkup",
+            "health care stethoscope"
+          ]
+        },
+        {
+          "text": "만성질환 관련 건강보험 진료비도 97조 원을 넘어서며 100조 원에 육박했습니다.",
+          "image_queries": [
+            "korean won money",
+            "medical insurance document"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "오늘 아침은 영하권 강추위가 이어지지만 낮부터는 영상권으로 기온이 오르겠어요."
+}
