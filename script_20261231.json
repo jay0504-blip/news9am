@@ -1,0 +1,98 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        13
+      ],
+      "tag": "경제",
+      "title": "12월 소비자물가\n넉 달 만에 반등",
+      "lines": [
+        {
+          "text": "지난 12월 소비자물가 상승률이 2.9%를 기록하며 넉 달 만에 반등했어요.",
+          "image_queries": [
+            "supermarket price tags",
+            "korean won bank notes"
+          ]
+        },
+        {
+          "text": "고유가 여파 등으로 물가가 오르면서 내년 1월에도 높은 오름세가 지속될 전망입니다.",
+          "image_queries": [
+            "gas station fuel pump",
+            "central bank building"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        14
+      ],
+      "tag": "경제",
+      "title": "네이버·두나무\n합병 최종 불허",
+      "lines": [
+        {
+          "text": "공정거래위원회가 네이버와 두나무의 기업결합 신청을 최종 불허 결정했습니다.",
+          "image_queries": [
+            "fair trade commission logo",
+            "corporate office building"
+          ]
+        },
+        {
+          "text": "시장의 독과점을 막기 위한 조치이지만 플랫폼 혁신을 막는다는 우려도 나옵니다.",
+          "image_queries": [
+            "smartphone financial app",
+            "cryptocurrency market graph"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        8,
+        10
+      ],
+      "tag": "국제",
+      "title": "트럼프·푸틴 통화\n내년 평화협상",
+      "lines": [
+        {
+          "text": "트럼프 당선인과 푸틴 대통령이 통화하고 내년 1월 아부다비에서 평화협상을 열기로 했어요.",
+          "image_queries": [
+            "abu dhabi city view",
+            "peace conference hall"
+          ]
+        },
+        {
+          "text": "양국은 새해 휴전을 앞두고 포로 350명씩을 교환했지만 직전까지 공습이 이어졌습니다.",
+          "image_queries": [
+            "military prisoner exchange",
+            "damaged building war"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        12
+      ],
+      "tag": "IT",
+      "title": "구글 AI 코드\n해킹 유출 파문",
+      "lines": [
+        {
+          "text": "구글의 차세대 AI 모델인 제미나이 핵심 설계 코드가 해킹으로 유출됐습니다.",
+          "image_queries": [
+            "server room datacenter",
+            "cybersecurity code lock"
+          ]
+        },
+        {
+          "text": "수조 원이 들어간 첨단 기술 유출 정황에 미국 수사당국이 즉시 수사에 나섰습니다.",
+          "image_queries": [
+            "fbi headquarters building",
+            "computer security concept"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "새해 첫날 전국에 강풍과 폭설, 한파가 예보되어 있으니 해돋이 방문 시 안전에 유의하시기 바랍니다."
+}
