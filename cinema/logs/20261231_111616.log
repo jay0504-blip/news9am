@@ -1,0 +1,63 @@
+시작 2026-12-31 10:44:40 KST, dry_run=False
+[수집] 12/30 21:00~12/31 10:44 사이 영화 소식 60개 (기간 밖 232개, 리뷰·미확인 매체 등 115개 제외)
+[본문] 인터뷰 발언 기사 1개 제외: Law Roach Hasn’t Charged Zendaya in 10 Y
+[본문] 전문지 기사 34개 중 34개 본문 확인
+  사용할 Gemini 모델 순서: ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash']
+  Gemini 재시도(gemini-3.8-flash, 1): The read operation timed out
+[대본] 영화 소식 5개 작성
+  Gemini 재시도(gemini-3.8-flash, 1): The read operation timed out
+  Gemini 재시도(gemini-3.8-flash, 2): The read operation timed out
+  Gemini 오류(gemini-3.7-flash): 503
+  Gemini 오류(gemini-3.7-flash): 503
+  [검수] 수정: 파크 감독은 아드만 애니메이션을 이끌며 오스카상을 여러 차례 수상했대요. → 파크 감독은 오스카상을 수상한 바 있으며 1997년에는 CBE 훈장을 받았대요.
+  [검수] 수정: '로스트 인 더스트'와 '머니볼'을 총괄했고 생전 10억 달러 넘게 기부했대요. → '로스트 인 더스트'와 '머니볼' 등을 제작했고 생전에 8억 5천만 달러 이상, 유산까지 합치면 총 10억 달러 넘게 기부했대요.
+[검수] 문제 문장 2개 처리, 남은 뉴스 5개
+  Gemini 오류(gemini-3.8-flash): 429
+  Gemini 재시도(gemini-3.8-flash, 2): The read operation timed out
+  Gemini 오류(gemini-3.7-flash): 429
+  Gemini 오류(gemini-3.7-flash): 429
+[날짜 검수] 남은 뉴스 5개
+== [1/6] '월레스와 그로밋' 닉 파크 기사 작위
+   사진 후보 4 → 통과 2 → 필요 2
+   사진 후보 5 → 통과 0 → 필요 3
+   사진 후보 5 → 통과 3 → 필요 3
+   [0_1] 같은 뉴스의 사진 재사용 3장
+== [2/6] 명제작자 시드니 키멜 98세 일기로 별세
+   사진 후보 4 → 통과 2 → 필요 3
+   사진 후보 3 → 통과 1 → 필요 3
+   사진 후보 5 → 통과 0 → 필요 4
+   [1_2] 같은 뉴스의 사진 재사용 3장
+== [3/6] '듄: 파트 3' 글로벌 4억 달러 돌파
+   사진 후보 7 → 통과 2 → 필요 2
+   사진 후보 8 → 통과 1 → 필요 3
+   사진 후보 8 → 통과 4 → 필요 3
+== [4/6] 패티 스미스 다큐 2월 전격 극장 개봉
+   인물 확인 안 됨 → 사진 안 씀: Steven Sebring
+   사진 후보 3 → 통과 0 → 필요 2
+   사진 후보 6 → 통과 0 → 필요 3
+   사진 후보 5 → 통과 0 → 필요 3
+   분야별 실사 사진 8장 사용 (개봉)
+   [3_0] 같은 뉴스의 사진 재사용 2장
+   [3_1] 같은 뉴스의 사진 재사용 3장
+   [3_2] 같은 뉴스의 사진 재사용 3장
+== [5/6] 버라이어티 선정 주목할 신예 감독 10인
+   사진 후보 6 → 통과 3 → 필요 3
+   사진 후보 7 → 통과 1 → 필요 2
+   사진 후보 4 → 통과 0 → 필요 3
+   [4_2] 같은 뉴스의 사진 재사용 3장
+== [6/6] 내일 아침 9시에 또 만나요
+   분야별 실사 사진 2장 사용 (영화 소식)
+   [5_0] 같은 뉴스의 사진 재사용 1장
+[영상] 완료 70.9초 (실사 사진 장면 43, 애니메이션 0)
+[점검] 길이 70.9초, 용량 35.9MB, 문제 0개 []
+[표지·카드] 릴스 표지 1장, 카드뉴스 10장
+[업로드] 공개 주소(GitHub Pages) 12개: https://jay0504-blip.github.io/news9am/cinenews/news_20261231_111205.mp4
+[인스타] 게시 준비 완료: 18090588680347882
+[인스타] 카드뉴스 게시 준비 완료 (10장): 18090588953347882
+[대기] 이미 09:00 지남 → 바로 게시
+[게시 완료] https://www.instagram.com/reel/DhmIKYTgdB-/ (11:14:55)
+  게시 재시도 1: 인스타 API 403: {"error":{"message":"Application request limit reached","code":4,"type":"OAuthException","error_subcode":2207051,"is_transient":false,"error_user_msg":"Instagram은 커뮤니티를 보호하기 위해 특정 활동을 제한합니다. 이 조치가 실수라고 생각하는 경우 저희에게 알려주세요.","error_user_title":"행동이 차단되었습니다","fbtrace_id":"AVoToh7XPT0E87gs1Gqy36q"}}
+  게시 재시도 2: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"A1Wq6JKk5ynHPcWPjWYx7tX"}}
+  게시 재시도 3: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"AIaEAS1DHxALIdxr5ErRARW"}}
+  게시 재시도 4: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"A7lQE0wJH_pANIOQGRZ4w-Y"}}
+  게시 재시도 5: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"A3-h4NvcpmxjWydP8tuHBMH"}}

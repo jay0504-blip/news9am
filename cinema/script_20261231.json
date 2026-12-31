@@ -1,0 +1,221 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        8
+      ],
+      "tag": "영화인",
+      "title": "'월레스와 그로밋'\n닉 파크 기사 작위",
+      "lines": [
+        {
+          "text": "'월레스와 그로밋'을 만든 닉 파크 감독이 영국 기사 작위를 받았대요.",
+          "image_queries": [
+            "Aardman Animations",
+            "Buckingham Palace"
+          ],
+          "people": [
+            "Nick Park"
+          ]
+        },
+        {
+          "text": "찰스 3세 국왕의 새해 명예 훈장 목록에 포함되며 정식 기사로 서임됐대요.",
+          "image_queries": [
+            "Buckingham Palace",
+            "London"
+          ],
+          "people": [
+            "Nick Park"
+          ]
+        },
+        {
+          "text": "파크 감독은 오스카상을 수상한 바 있으며 1997년에는 CBE 훈장을 받았대요.",
+          "image_queries": [
+            "Aardman Animations",
+            "Dolby Theatre"
+          ],
+          "people": [
+            "Nick Park"
+          ]
+        }
+      ],
+      "films": []
+    },
+    {
+      "source_ids": [
+        31,
+        46
+      ],
+      "tag": "영화인",
+      "title": "명제작자 시드니 키멜\n98세 일기로 별세",
+      "lines": [
+        {
+          "text": "'크레이지 리치 아시안'을 제작한 시드니 키멜이 98세로 세상을 떠났대요.",
+          "image_queries": [
+            "Beverly Hills",
+            "SK Global Entertainment"
+          ],
+          "people": [
+            "Sidney Kimmel"
+          ]
+        },
+        {
+          "text": "패션 사업 성공 후 제작사 SK 글로벌을 세워 영화 75편을 제작했대요.",
+          "image_queries": [
+            "SK Global Entertainment",
+            "Los Angeles"
+          ],
+          "people": [
+            "Sidney Kimmel"
+          ]
+        },
+        {
+          "text": "'로스트 인 더스트'와 '머니볼' 등을 제작했고 생전에 8억 5천만 달러 이상, 유산까지 합치면 총 10억 달러 넘게 기부했대요.",
+          "image_queries": [
+            "Beverly Hills",
+            "SK Global Entertainment"
+          ],
+          "people": [
+            "Sidney Kimmel"
+          ]
+        }
+      ],
+      "films": [
+        "Crazy Rich Asians",
+        "Hell or High Water"
+      ]
+    },
+    {
+      "source_ids": [
+        25,
+        36,
+        43
+      ],
+      "tag": "박스오피스",
+      "title": "'듄: 파트 3'\n글로벌 4억 달러 돌파",
+      "lines": [
+        {
+          "text": "영화 '듄: 파트 3'가 전 세계 박스오피스 매출 4억 달러를 넘어섰대요.",
+          "image_queries": [
+            "Warner Bros Studios",
+            "IMAX theatre"
+          ],
+          "people": [
+            "Denis Villeneuve",
+            "Timothée Chalamet"
+          ]
+        },
+        {
+          "text": "북미 개봉 13일 만에 4억 5백만 달러를 벌어들이며 전편보다 이틀 빨랐대요.",
+          "image_queries": [
+            "AMC Theatres",
+            "IMAX theatre"
+          ],
+          "people": [
+            "Denis Villeneuve",
+            "Zendaya"
+          ]
+        },
+        {
+          "text": "제작비 2억 7천만 달러가 투입된 이번 완결편은 새해에도 흥행을 이어간대요.",
+          "image_queries": [
+            "Warner Bros Studios",
+            "Legendary Pictures"
+          ],
+          "people": [
+            "Denis Villeneuve"
+          ]
+        }
+      ],
+      "films": [
+        "Dune: Part Three",
+        "Dune: Part Two"
+      ]
+    },
+    {
+      "source_ids": [
+        44,
+        47
+      ],
+      "tag": "개봉",
+      "title": "패티 스미스 다큐\n2월 전격 극장 개봉",
+      "lines": [
+        {
+          "text": "음악 다큐 '패티 스미스: 이어 오브 호시스'가 내년 2월 극장에 걸린대요.",
+          "image_queries": [
+            "Magnolia Pictures",
+            "Angelika Film Center"
+          ],
+          "people": [
+            "Steven Sebring"
+          ]
+        },
+        {
+          "text": "북미 배급사 매그놀리아가 판권을 샀고 전설적인 앨범 투어 실황을 담았대요.",
+          "image_queries": [
+            "Magnolia Pictures",
+            "New York City"
+          ],
+          "people": [
+            "Steven Sebring"
+          ]
+        },
+        {
+          "text": "스티븐 세브링 감독이 연출을 맡았으며 북미에서 2월 12일 개봉한대요.",
+          "image_queries": [
+            "Angelika Film Center",
+            "Magnolia Pictures"
+          ],
+          "people": [
+            "Steven Sebring"
+          ]
+        }
+      ],
+      "films": [
+        "Patti Smith: Year Of Horses"
+      ]
+    },
+    {
+      "source_ids": [
+        16
+      ],
+      "tag": "업계",
+      "title": "버라이어티 선정\n주목할 신예 감독 10인",
+      "lines": [
+        {
+          "text": "미국 매체 버라이어티가 2027년에 주목할 영화감독 열 명을 발표했대요.",
+          "image_queries": [
+            "Variety",
+            "Palm Springs International Film Festival"
+          ],
+          "people": []
+        },
+        {
+          "text": "'옵세션'의 커리 바커와 '백룸'의 케인 파슨스 등이 명단에 이름을 올렸대요.",
+          "image_queries": [
+            "Variety",
+            "Los Angeles"
+          ],
+          "people": [
+            "Curry Barker",
+            "Kane Parsons"
+          ]
+        },
+        {
+          "text": "이들은 내년 1월 8일 팜스프링스 국제영화제 기념행사에 공식 초청받았대요.",
+          "image_queries": [
+            "Palm Springs International Film Festival",
+            "Palm Springs"
+          ],
+          "people": [
+            "Curry Barker"
+          ]
+        }
+      ],
+      "films": [
+        "Obsession",
+        "Backrooms"
+      ]
+    }
+  ],
+  "weather": ""
+}
