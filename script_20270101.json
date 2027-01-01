@@ -1,0 +1,144 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        13
+      ],
+      "tag": "경제",
+      "title": "지난해 수출 사상 최대\n반도체 월 700억 돌파",
+      "lines": [
+        {
+          "text": "지난해 연간 수출액이 1조 1931억 달러로 사상 최대치를 기록했어요.",
+          "image_queries": [
+            "container ship port",
+            "cargo terminal"
+          ]
+        },
+        {
+          "text": "특히 12월 반도체 수출은 745억 달러를 찍으며 월간 기준 처음으로 700억 달러를 넘어섰대요.",
+          "image_queries": [
+            "semiconductor wafer silicon",
+            "microchip circuit board"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        10,
+        14
+      ],
+      "tag": "국제",
+      "title": "이란 공습설에 유가 급등\n뉴욕증시 나흘째 하락",
+      "lines": [
+        {
+          "text": "미국의 이란 군사작전 재개 검토 소식이 전해지며 국제유가가 6% 급등했어요.",
+          "image_queries": [
+            "oil refinery flames",
+            "pumpjack oil field"
+          ]
+        },
+        {
+          "text": "중동 긴장 고조와 인플레이션 우려로 뉴욕증시 3대 지수는 나흘 연속 하락 마감했대요.",
+          "image_queries": [
+            "Wall street stock exchange",
+            "stock market board"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        16
+      ],
+      "tag": "생활",
+      "title": "새해 첫날 기름값 변화\n휘발유 최고가격제 해제",
+      "lines": [
+        {
+          "text": "새해 첫날부터 휘발유에 적용되던 석유 최고가격제가 공식 해제되었어요.",
+          "image_queries": [
+            "gas station fuel pump",
+            "petrol station nozzle"
+          ]
+        },
+        {
+          "text": "공급가가 안정세를 보인 덕분인데, 경유와 등유에 대한 최고가격제는 계속 연장된대요.",
+          "image_queries": [
+            "fuel nozzle filling car",
+            "gas station sign"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        7
+      ],
+      "tag": "사회",
+      "title": "캄보디아 구금 공무원\n18일 만에 석방 결정",
+      "lines": [
+        {
+          "text": "계절근로자 도입차 캄보디아에 갔다 구금됐던 경주시 공무원과 통역사가 풀려났어요.",
+          "image_queries": [
+            "Gyeongju City Hall",
+            "Phnom Penh street"
+          ]
+        },
+        {
+          "text": "인신매매 혐의 등으로 구금된 지 18일 만이며, 현지에서 불구속 상태로 재판을 받게 된대요.",
+          "image_queries": [
+            "courtroom trial gavel",
+            "law court building"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        11
+      ],
+      "tag": "국제",
+      "title": "러·우 새해 임시 휴전\n역대 최대 포로 교환",
+      "lines": [
+        {
+          "text": "러시아와 우크라이나가 새해를 맞아 48시간 임시 휴전에 들어갔어요.",
+          "image_queries": [
+            "Kyiv city view",
+            "Ukraine winter snow"
+          ]
+        },
+        {
+          "text": "개전 이후 최대 규모인 총 3,404명의 전쟁 포로 맞교환도 무사히 마무리되었대요.",
+          "image_queries": [
+            "prisoner exchange bus",
+            "military border checkpoint"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        5
+      ],
+      "tag": "사회",
+      "title": "영하 15도 한파 뚫고\n광화문·보신각 인파",
+      "lines": [
+        {
+          "text": "새해를 맞는 자정 보신각 제야의 종 타종 행사가 서울 도심에서 열렸어요.",
+          "image_queries": [
+            "Bosingak bell Seoul",
+            "Bosingak pavilion"
+          ]
+        },
+        {
+          "text": "영하 15도 안팎의 강추위 속에서도 광화문 일대에 1만 명이 넘는 시민들이 모여 새해를 축하했대요.",
+          "image_queries": [
+            "Gwanghwamun square winter",
+            "Seoul night street crowd"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "새해 첫날인 오늘은 전국 대부분 지역에 영하권 한파가 닥치고 전남과 광주, 제주 등에는 눈 소식이 있으니 옷차림 든든히 하세요."
+}
