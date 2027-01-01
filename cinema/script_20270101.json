@@ -1,0 +1,164 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        17,
+        39
+      ],
+      "tag": "업계",
+      "title": "영화사 A24\nLA 고전 극장 매입",
+      "lines": [
+        {
+          "text": "독립 영화 제작사 A24가 로스앤젤레스의 역사적인 '로스 펠리즈 3' 극장을 인수했대요.",
+          "image_queries": [
+            "Los Angeles cinema theatre",
+            "Vermont Avenue Los Angeles"
+          ],
+          "people": []
+        },
+        {
+          "text": "1935년에 처음 문을 연 이 극장은 2027년 가을까지 운영된 뒤 리모델링에 들어간대요.",
+          "image_queries": [
+            "Vermont Avenue Los Angeles",
+            "Los Angeles cinema theatre"
+          ],
+          "people": []
+        },
+        {
+          "text": "A24는 기존 상영관 공간을 보수해 영화 상영과 함께 다양한 라이브 공연도 개최할 계획이래요.",
+          "image_queries": [
+            "Los Angeles cinema theatre",
+            "Cherry Lane Theatre"
+          ],
+          "people": []
+        }
+      ],
+      "films": []
+    },
+    {
+      "source_ids": [
+        9
+      ],
+      "tag": "업계",
+      "title": "밥 아이거 전 CEO\n디즈니 이사회 이탈",
+      "lines": [
+        {
+          "text": "디즈니의 밥 아이거 전 최고경영자가 이사회를 떠나며 52년간의 여정을 공식 마무리했대요.",
+          "image_queries": [
+            "The Walt Disney Company headquarters",
+            "Burbank California"
+          ],
+          "people": [
+            "Bob Iger"
+          ]
+        },
+        {
+          "text": "밥 아이거의 이사회 이사 자리는 월마트 전 최고경영자인 더그 맥밀런이 이어받기로 했대요.",
+          "image_queries": [
+            "The Walt Disney Company headquarters",
+            "Burbank California"
+          ],
+          "people": [
+            "Bob Iger"
+          ]
+        },
+        {
+          "text": "디즈니는 후임 조시 다마로 대표와 그의 리더십 팀 체제 아래 미래를 긍정적으로 바라보고 있대요.",
+          "image_queries": [
+            "The Walt Disney Company headquarters",
+            "Burbank California"
+          ],
+          "people": [
+            "Bob Iger"
+          ]
+        }
+      ],
+      "films": []
+    },
+    {
+      "source_ids": [
+        41
+      ],
+      "tag": "박스오피스",
+      "title": "'듄: 파트 3'\n중국 개봉 흥행 1위",
+      "lines": [
+        {
+          "text": "논란 끝에 중국에서 개봉한 영화 '듄: 파트 3'가 새해 첫날 박스오피스 1위에 올랐대요.",
+          "image_queries": [
+            "Shanghai movie theater",
+            "Beijing cinema"
+          ],
+          "people": [
+            "Denis Villeneuve",
+            "Timothée Chalamet"
+          ]
+        },
+        {
+          "text": "개봉 첫날 3천90만 위안의 수익을 올렸으며 현지 극장에서 5만 5천 회 이상 편성됐대요.",
+          "image_queries": [
+            "Shanghai movie theater",
+            "Beijing cinema"
+          ],
+          "people": []
+        },
+        {
+          "text": "의상 디자이너의 발언으로 시사회가 취소되는 등 진통을 겪었으나 정상 상영을 시작했대요.",
+          "image_queries": [
+            "Beijing cinema",
+            "Shanghai movie theater"
+          ],
+          "people": [
+            "Denis Villeneuve"
+          ]
+        }
+      ],
+      "films": [
+        "Dune: Part Three"
+      ]
+    },
+    {
+      "source_ids": [
+        5,
+        12,
+        13,
+        18,
+        24,
+        28,
+        49,
+        50
+      ],
+      "tag": "박스오피스",
+      "title": "'어벤져스: 둠스데이'\n새해 첫날 500만 돌파",
+      "lines": [
+        {
+          "text": "영화 '어벤져스: 둠스데이'가 개봉 17일 만에 국내 누적 관객 수 500만 명을 돌파했대요.",
+          "image_queries": [
+            "CGV cinema Yongsan",
+            "AMC Theatres"
+          ],
+          "people": []
+        },
+        {
+          "text": "새해 첫날 500만 고지를 넘은 이 작품은 북미에서도 13일 만에 7억 달러를 벌어들였대요.",
+          "image_queries": [
+            "AMC Theatres",
+            "CGV cinema Yongsan"
+          ],
+          "people": []
+        },
+        {
+          "text": "이는 북미 박스오피스 사상 최단기간 7억 달러 돌파 기록과 타이를 이룬 놀라운 성과래요.",
+          "image_queries": [
+            "AMC Theatres",
+            "Hollywood Walk of Fame"
+          ],
+          "people": []
+        }
+      ],
+      "films": [
+        "Avengers: Doomsday"
+      ]
+    }
+  ],
+  "weather": ""
+}

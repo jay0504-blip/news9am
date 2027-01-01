@@ -1,0 +1,57 @@
+시작 2027-01-01 10:55:51 KST, dry_run=False
+[수집] 12/31 21:00~01/01 10:55 사이 영화 소식 53개 (기간 밖 284개, 리뷰·미확인 매체 등 94개 제외)
+[본문] 전문지 기사 26개 중 26개 본문 확인
+  사용할 Gemini 모델 순서: ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash']
+  Gemini 오류(gemini-3.8-flash): 503
+  Gemini 오류(gemini-3.8-flash): 503
+  Gemini 오류(gemini-3.7-flash): 503
+  Gemini 오류(gemini-3.7-flash): 503
+[대본] 영화 소식 5개 작성
+  Gemini 재시도(gemini-3.8-flash, 1): The read operation timed out
+  Gemini 오류(gemini-3.8-flash): 503
+  Gemini 재시도(gemini-3.7-flash, 1): The read operation timed out
+  Gemini 오류(gemini-3.7-flash): 503
+  [검수] 수정: 후임인 조시 다마로 대표 체제로 전환한 디즈니는 경영진 재편을 차근차근 이어가고 있대요. → 디즈니는 후임 조시 다마로 대표와 그의 리더십 팀 체제 아래 미래를 긍정적으로 바라보고 있대요.
+[검수] 문제 문장 1개 처리, 남은 뉴스 5개
+  Gemini 오류(gemini-3.8-flash): 503
+  [날짜 검수] 제외: '가위손' 각본가 캐롤라인 톰슨 별세 (사망 시점이 12월 29일(화요일)로 며칠 전 일어난 사건의 뒤늦은 부고 발표)
+[날짜 검수] 남은 뉴스 4개
+== [1/5] 영화사 A24 LA 고전 극장 매입
+   사진 후보 3 → 통과 0 → 필요 3
+   사진 후보 3 → 통과 0 → 필요 3
+   사진 후보 5 → 통과 2 → 필요 3
+   [0_0] 같은 뉴스의 사진 재사용 2장
+   [0_1] 같은 뉴스의 사진 재사용 2장
+== [2/5] 밥 아이거 전 CEO 디즈니 이사회 이탈
+   인물 확인 안 됨 → 사진 안 씀: Bob Iger
+   사진 후보 3 → 통과 0 → 필요 3
+   사진 후보 5 → 통과 2 → 필요 3
+   사진 후보 3 → 통과 0 → 필요 3
+   [1_0] 같은 뉴스의 사진 재사용 2장
+   [1_2] 같은 뉴스의 사진 재사용 2장
+== [3/5] '듄: 파트 3' 중국 개봉 흥행 1위
+   사진 후보 8 → 통과 1 → 필요 3
+   사진 후보 8 → 통과 1 → 필요 3
+   사진 후보 8 → 통과 3 → 필요 3
+== [4/5] '어벤져스: 둠스데이' 새해 첫날 500만 돌파
+   사진 후보 0 → 통과 0 → 필요 3
+   사진 후보 4 → 통과 3 → 필요 3
+   사진 후보 1 → 통과 0 → 필요 3
+   [3_0] 같은 뉴스의 사진 재사용 3장
+   [3_2] 같은 뉴스의 사진 재사용 3장
+== [5/5] 내일 아침 9시에 또 만나요
+   분야별 실사 사진 2장 사용 (영화 소식)
+   [4_0] 같은 뉴스의 사진 재사용 1장
+[영상] 완료 65.8초 (실사 사진 장면 37, 애니메이션 0)
+[점검] 길이 65.8초, 용량 33.8MB, 문제 0개 []
+[표지·카드] 릴스 표지 1장, 카드뉴스 8장
+[업로드] 공개 주소(GitHub Pages) 10개: https://jay0504-blip.github.io/news9am/cinenews/news_20270101_111534.mp4
+[인스타] 게시 준비 완료: 18090887483347882
+[인스타] 카드뉴스 게시 준비 완료 (8장): 18090888002347882
+[대기] 이미 09:00 지남 → 바로 게시
+[게시 완료] https://www.instagram.com/reel/DhotXhIhDaj/ (11:18:13)
+  게시 재시도 1: 인스타 API 403: {"error":{"message":"Application request limit reached","code":4,"type":"OAuthException","error_subcode":2207051,"is_transient":false,"error_user_msg":"Instagram은 커뮤니티를 보호하기 위해 특정 활동을 제한합니다. 이 조치가 실수라고 생각하는 경우 저희에게 알려주세요.","error_user_title":"행동이 차단되었습니다","fbtrace_id":"AD9xNsRSFFz7qpsGtDXb8-d"}}
+  게시 재시도 2: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"Aia8ki4h8kd9KwBHRplVbxg"}}
+  게시 재시도 3: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"AV1Kn6nG9HNnY4m_S8EM8qm"}}
+  게시 재시도 4: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"AGF1r9-P0VLxmPNnnC6wa-5"}}
+  게시 재시도 5: 인스타 API 400: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207085,"is_transient":false,"error_user_msg":"내부 서버 오류가 발생했습니다. 나중에 다시 시도해주세요.","error_user_title":"일반 내부 오류","fbtrace_id":"ALOai5IEYhpdABpf-5dCi6i"}}
