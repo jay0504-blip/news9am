@@ -1,0 +1,142 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        6
+      ],
+      "tag": "박스오피스",
+      "title": "2026 북미 극장가\n106억 달러 돌파",
+      "lines": [
+        {
+          "text": "2026년 북미 박스오피스가 총 106억 달러의 매출을 기록했대요.",
+          "image_queries": [
+            "Los Angeles movie theater",
+            "Box office marquee"
+          ],
+          "people": []
+        },
+        {
+          "text": "이는 전년 대비 17% 상승한 수치로, 팬데믹 이후 최고 실적이래요.",
+          "image_queries": [
+            "Movie theater interior",
+            "Cinema projector"
+          ],
+          "people": []
+        },
+        {
+          "text": "디즈니가 24억 달러를 벌어들이며 배급사 1위 자리를 지켰대요.",
+          "image_queries": [
+            "Walt Disney Studios Burbank",
+            "Hollywood movie premiere"
+          ],
+          "people": []
+        }
+      ],
+      "films": []
+    },
+    {
+      "source_ids": [
+        14
+      ],
+      "tag": "박스오피스",
+      "title": "마블 영화 흥행\n글로벌 44억 달러",
+      "lines": [
+        {
+          "text": "마블 스튜디오가 2026년 한 해 동안 44억 달러를 벌어들였대요.",
+          "image_queries": [
+            "Marvel Studios logo",
+            "El Capitan Theatre"
+          ],
+          "people": []
+        },
+        {
+          "text": "'어벤져스: 둠스데이'와 '스파이더맨' 신작의 연속 흥행이 실적을 이끌었대요.",
+          "image_queries": [
+            "Movie premiere billboard",
+            "IMAX theater screen"
+          ],
+          "people": []
+        }
+      ],
+      "films": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "source_ids": [
+        4,
+        11
+      ],
+      "tag": "한국영화",
+      "title": "'신병 더 무비'\n극장가 다크호스",
+      "lines": [
+        {
+          "text": "영화 '신병 더 무비'가 신작 가운데 다크호스로 빠르게 떠올랐대요.",
+          "image_queries": [
+            "CGV movie theater",
+            "Seoul cinema hall"
+          ],
+          "people": []
+        },
+        {
+          "text": "회차당 관객 수가 수지의 '실조찬'보다 1.7배 높으며 박스오피스 3위에 올랐대요.",
+          "image_queries": [
+            "Cinema audience Korea",
+            "Movie box office counter"
+          ],
+          "people": []
+        },
+        {
+          "text": "이번 활약에 힘입어 한국 영화의 극장가 점유율도 35%에 육박했대요.",
+          "image_queries": [
+            "South Korea movie theater",
+            "Lotte Cinema entrance"
+          ],
+          "people": []
+        }
+      ],
+      "films": []
+    },
+    {
+      "source_ids": [
+        15
+      ],
+      "tag": "제작",
+      "title": "와이클레프 진\n아이티 영화 제작",
+      "lines": [
+        {
+          "text": "힙합 그룹 푸지의 와이클레프 진이 영화 제작자로 전격 합류했대요.",
+          "image_queries": [
+            "Tribeca Film Festival",
+            "Recording studio mixing console"
+          ],
+          "people": [
+            "Wyclef Jean"
+          ]
+        },
+        {
+          "text": "아이티에서 촬영된 '더 트로픽 선 앤 히스 아이즈'의 제작 총괄을 맡았대요.",
+          "image_queries": [
+            "Cap-Haitien Haiti landscape",
+            "Film set camera"
+          ],
+          "people": [
+            "Stevenson Jean"
+          ]
+        },
+        {
+          "text": "이 작품은 아프리카 국제영화제에서 남우주연상 등 3관왕을 차지했대요.",
+          "image_queries": [
+            "Film festival award trophy",
+            "Independent film screening"
+          ],
+          "people": []
+        }
+      ],
+      "films": [
+        "The Tropic Sun and His Eyes"
+      ]
+    }
+  ],
+  "weather": ""
+}
