@@ -1,0 +1,120 @@
+{
+  "stories": [
+    {
+      "source_ids": [
+        3
+      ],
+      "tag": "국제",
+      "title": "이란의 보복 공습\n두바이서도 폭발음",
+      "lines": [
+        {
+          "text": "미국과 이스라엘의 공습에 맞서 이란이 미군 기지와 이스라엘을 향해 대규모 보복 공격에 나섰어요.",
+          "image_queries": [
+            "Middle East military base",
+            "missile defense system"
+          ]
+        },
+        {
+          "text": "아랍에미리트 두바이에서도 폭발음이 들리는 등 중동 지역의 군사적 긴장이 최고조로 치닫고 있대요.",
+          "image_queries": [
+            "Dubai skyline night",
+            "smoke explosion city"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        2
+      ],
+      "tag": "국제",
+      "title": "쿠바 공습 시설 공개\n방어용 드론 제조 주장",
+      "lines": [
+        {
+          "text": "쿠바 정부가 미국의 공습을 받은 현장을 외신기자단에게 전격 공개하며 피해 상황을 알렸어요.",
+          "image_queries": [
+            "Havana Cuba streets",
+            "destroyed warehouse building"
+          ]
+        },
+        {
+          "text": "현장에는 공중드론 30대 등이 있었으며, 해당 드론은 공격용이 아닌 단순 방어용이었다고 강조했대요.",
+          "image_queries": [
+            "military drone surveillance",
+            "press conference microphone"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        7
+      ],
+      "tag": "사회",
+      "title": "제주 해안 덮친 기름\n성산까지 방제 확대",
+      "lines": [
+        {
+          "text": "진도 해상 선박 사고로 유출된 기름이 해류를 타고 제주 해안가까지 넓게 밀려왔어요.",
+          "image_queries": [
+            "ocean oil spill sea",
+            "Jeju Island coastline"
+          ]
+        },
+        {
+          "text": "방제 작업이 성산까지 확대된 가운데 제주 해안에서 기름 제거 작업에 구슬땀을 흘리고 있대요.",
+          "image_queries": [
+            "oil spill coastal cleanup",
+            "volunteers cleaning coast"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        1
+      ],
+      "tag": "사회",
+      "title": "캄보디아 구금 공무원\n18일 만에 석방",
+      "lines": [
+        {
+          "text": "계절근로자를 데리러 캄보디아에 갔다가 인신매매 혐의로 구금됐던 경주시 공무원이 풀려났어요.",
+          "image_queries": [
+            "Phnom Penh Cambodia",
+            "Gyeongju city hall"
+          ]
+        },
+        {
+          "text": "18일 만에 석방됐지만 현지 재판은 계속 이어질 예정이래요.",
+          "image_queries": [
+            "courthouse building exterior",
+            "international airport terminal"
+          ]
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        18
+      ],
+      "tag": "스포츠",
+      "title": "엄지성 리그 8호 골\n5경기 연속 포인트",
+      "lines": [
+        {
+          "text": "잉글랜드 스완지 시티의 엄지성 선수가 새해 첫 경기에서 감아차기 슛으로 리그 8호 골을 터뜨렸어요.",
+          "image_queries": [
+            "football stadium match floodlights",
+            "Swansea City stadium exterior"
+          ]
+        },
+        {
+          "text": "최근 5경기 연속 공격포인트를 올리며 팀의 3대1 완승을 이끌었고 현지에서도 뜨거운 찬사가 이어졌대요.",
+          "image_queries": [
+            "soccer ball in goal net",
+            "football player celebrating stadium"
+          ]
+        }
+      ]
+    }
+  ],
+  "weather": "새해 첫 주말 서울 아침 기온이 영하 10도까지 떨어지는 등 강추위가 이어지고 충청과 호남, 제주에는 많은 눈이 내려요."
+}
